@@ -1,0 +1,16 @@
+{
+  "raw_root": "/path/to/wind_data/raw_data",
+  "synth_root": "/path/to/wind_data/synth_data",
+  "parquet_root": "/path/to/wind_data/parquet_data",
+  "bin_root": "/path/to/wind_data/bin_data",
+  "preflight_cache_root": "/path/to/wind_data/backtest_cache",
+  "bad_trade_id_dates": [
+    "20240206",
+    "20240208",
+    "20240228",
+    "20240617",
+    "20241205",
+    "20241206",
+    "20250307"
+  ]
+}

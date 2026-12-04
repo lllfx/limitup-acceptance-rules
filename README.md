@@ -13,6 +13,7 @@ A language model proposes feature expressions for a forecaster of Chinese A-shar
 | `experiments/limitup_pilot/` | event construction, label contract, Alpha158 factors, the confirmability pilot (Section 4 of the paper) |
 | `experiments/limitup_tick/` | reader, checks and fill simulation for the limit-price tape; buying-decision evaluation (Section 5) |
 | `experiments/limitup_loop/` | the expression language, proposers, loop, acceptance rules, sealed evaluation, known-truth calibration, audits (Sections 6–7, appendices) |
+| `engine/` | C++ program and Python driver that build the limit-price tape from order and trade ticks |
 | `recap/metrics/` | shared decision metrics |
 | `docs/limitup/*.md` | every registered plan, its results report, deviations and reviews, in the order they were written |
 | `docs/limitup/data_audit/` | run ledgers, LLM request/response records, manifests, input hashes and audit outputs |
@@ -36,7 +37,7 @@ This takes under a minute. The synthetic data plant an effect of the first-seal 
 ## Data
 
 - Daily bars, limit prices and limit-up lists: [Tushare Pro](https://tushare.pro) (`experiments/exp0_timersi_ashare/scripts/download_tushare.py`, needs your own `TUSHARE_TOKEN`).
-- Shenzhen order and trade ticks: Wind. The limit-price tape is produced from them by a C++ order-book engine written by the first author. The full engine is not part of this repository; the engine sources and patches reviewed for this study (tape export, order injection, replay scheduling) are kept under `docs/limitup/data_audit/` as review evidence, and the tape format is documented in `docs/limitup/LIMIT_TAPE_FORMAT_20261114.md`.
+- Shenzhen order and trade ticks: Wind. The limit-price tape is produced from them by the C++ program in `engine/` (see `engine/README.md`), extracted from the first author's order-book code base and checked to regenerate the study's tapes byte for byte. The order-injection replay used for the 200-stock-day cross-check is part of a larger simulator and is not included; its sources and patches as reviewed during the study are kept under `docs/limitup/data_audit/`.
 
 Neither source may be redistributed. Files of the original runs that contain vendor prices, volumes or tick-derived quantities are therefore not published; they are listed in `EXCLUDED.tsv`, and every committed input hash is kept, so a holder of the same data can check that a rebuild matches.
 
