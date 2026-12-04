@@ -36,7 +36,7 @@ This takes under a minute. The synthetic data plant an effect of the first-seal 
 ## Data
 
 - Daily bars, limit prices and limit-up lists: [Tushare Pro](https://tushare.pro) (`experiments/exp0_timersi_ashare/scripts/download_tushare.py`, needs your own `TUSHARE_TOKEN`).
-- Shenzhen order and trade ticks: Wind. The limit-price tape is produced from them by a C++ order-book engine that is not part of this repository; its output format is documented in `docs/limitup/LIMIT_TAPE_FORMAT_20261114.md`.
+- Shenzhen order and trade ticks: Wind. The limit-price tape is produced from them by a C++ order-book engine written by the first author. The full engine is not part of this repository; the engine sources and patches reviewed for this study (tape export, order injection, replay scheduling) are kept under `docs/limitup/data_audit/` as review evidence, and the tape format is documented in `docs/limitup/LIMIT_TAPE_FORMAT_20261114.md`.
 
 Neither source may be redistributed. Files of the original runs that contain vendor prices, volumes or tick-derived quantities are therefore not published; they are listed in `EXCLUDED.tsv`, and every committed input hash is kept, so a holder of the same data can check that a rebuild matches.
 

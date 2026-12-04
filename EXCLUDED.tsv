@@ -4,14 +4,8 @@ docs/limitup/data_audit/decision_tape_002_20261117/fills_2024_2025.csv.gz	contai
 docs/limitup/data_audit/determinism_001_20261115/predictions.npz	model prediction array (regenerable)
 docs/limitup/data_audit/determinism_001_20261115/test_events.csv.gz	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_002_validation_20261114/qc_bad_stock_days.csv	contains vendor prices/volumes
-docs/limitup/data_audit/limit_tape_003_review_20261114/limit_tape_dump_main.cpp.source.gz	C++ order-book engine source (ownership to confirm)
-docs/limitup/data_audit/limit_tape_004_validation_20261114/clock_model.cpp.source.gz	C++ order-book engine source (ownership to confirm)
-docs/limitup/data_audit/limit_tape_004_validation_20261114/injection_replay.cpp.source.gz	C++ order-book engine source (ownership to confirm)
 docs/limitup/data_audit/limit_tape_004_validation_20261114/injection_requests_200.csv	contains vendor prices/volumes
-docs/limitup/data_audit/limit_tape_004_validation_20261114/limit_tape_dump_main.cpp.source.gz	C++ order-book engine source (ownership to confirm)
-docs/limitup/data_audit/limit_tape_004_validation_20261114/replay_scheduler.cpp.source.gz	C++ order-book engine source (ownership to confirm)
 docs/limitup/data_audit/limit_tape_004_validation_20261114/undetermined_requests.csv	contains vendor prices/volumes
-docs/limitup/data_audit/limit_tape_2024_001_review_20261116/cpp_export_changes_e5f6192.patch.gz	C++ order-book engine source (ownership to confirm)
 docs/limitup/data_audit/limit_tape_2024_001_review_20261116/days_2024.csv.gz	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_2024_001_review_20261116/days_2024_reconciled.csv.gz	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_2024_001_review_20261116/record_no_continuous_seal.csv	contains vendor prices/volumes
@@ -19,12 +13,10 @@ docs/limitup/data_audit/limit_tape_2024_001_review_20261116/validation/fills.csv
 docs/limitup/data_audit/limit_tape_2025_001_review_20261117/days_2025.csv.gz	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_2025_001_review_20261117/record_no_continuous_seal.csv	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_2025_001_review_20261117/validation/fills.csv.gz	contains vendor prices/volumes
-docs/limitup/data_audit/limit_tape_injection_004_review_20261115/cpp_changed_sources.tar.gz	C++ order-book engine source (ownership to confirm)
-docs/limitup/data_audit/limit_tape_injection_004_review_20261115/cpp_tracked_worktree.patch.gz	C++ order-book engine source (ownership to confirm)
 docs/limitup/data_audit/limit_tape_injection_004_review_20261115/injection_results_200.csv	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_injection_004_review_20261115/injection_results_diag.csv	contains vendor prices/volumes
 docs/limitup/data_audit/limit_tape_injection_004_review_20261115/own_fills_all.csv	contains vendor prices/volumes
-docs/limitup/data_audit/limit_tape_injection_004_review_20261115/per_run_proofs.tar.gz	C++ order-book engine source (ownership to confirm)
+docs/limitup/data_audit/limit_tape_injection_004_review_20261115/per_run_proofs.tar.gz	replay run outputs (may hold tick-derived quantities)
 docs/limitup/data_audit/loop_A_001_20261116/official_pricing_public.html.gz	third-party web page snapshot
 docs/limitup/data_audit/price_alignment_2020_2025_mismatches.csv.gz	contains vendor prices/volumes
 docs/limitup/data_audit/szmain_scope_preflight_20261114/decision_dropped_not_10pct.csv	contains vendor prices/volumes
