@@ -1,0 +1,79 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 8,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 43,
+ "rejected": {
+  "feature is constant on the training events": 3,
+  "feature is missing on more than 95% of the training events": 1,
+  "invalid expression": 1
+ },
+ "head": [
+  "slog(fd_amount / float_mv * 1000)",
+  "slog(fd_amount / (amount * 1000))",
+  "streak - dmean(streak)",
+  "rank(streak)",
+  "(streak <= 1) * 1",
+  "log((mkt_u + 1) / (mkt_z + 1))",
+  "log((mkt_u + 1) / (mkt_z + 1)) - log((mkt_u_prev + 1) / (mkt_z_prev + 1))",
+  "log(1 + fd_amount) - dmean(log(1 + fd_amount))",
+  "log(1 + fd_amount) - log_amt20",
+  "slog(fd_amount / total_mv * 1000)",
+  "float_mv / total_mv",
+  "clip(gap_open, -0.1, 0.2) * (streak >= 2)",
+  "(gap_open > 0.05) * 1"
+ ],
+ "spend_usd": 0.27539600000000003,
+ "seconds": 423.66802740097046,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "slog(fd_amount / float_mv * 1000)",
+    "slog(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.0034981020696410368
+  },
+  "naive": {
+   "features": [
+    "slog(fd_amount / float_mv * 1000)",
+    "slog(fd_amount / (amount * 1000))",
+    "streak - dmean(streak)",
+    "rank(streak)",
+    "(streak <= 1) * 1",
+    "log((mkt_u + 1) / (mkt_z + 1))",
+    "log((mkt_u + 1) / (mkt_z + 1)) - log((mkt_u_prev + 1) / (mkt_z_prev + 1))",
+    "log(1 + fd_amount) - dmean(log(1 + fd_amount))",
+    "log(1 + fd_amount) - log_amt20",
+    "slog(fd_amount / total_mv * 1000)",
+    "float_mv / total_mv",
+    "clip(gap_open, -0.1, 0.2) * (streak >= 2)",
+    "(gap_open > 0.05) * 1"
+   ],
+   "promo_gain_over_root": 0.00660981193401746
+  },
+  "ttest": {
+   "features": [
+    "slog(fd_amount / float_mv * 1000)",
+    "slog(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.0034981020696410368
+  },
+  "sign": {
+   "features": [
+    "slog(fd_amount / float_mv * 1000)",
+    "slog(fd_amount / (amount * 1000))",
+    "streak - dmean(streak)",
+    "rank(streak)",
+    "(streak <= 1) * 1",
+    "log((mkt_u + 1) / (mkt_z + 1))",
+    "log((mkt_u + 1) / (mkt_z + 1)) - log((mkt_u_prev + 1) / (mkt_z_prev + 1))",
+    "log(1 + fd_amount) - dmean(log(1 + fd_amount))",
+    "log(1 + fd_amount) - log_amt20"
+   ],
+   "promo_gain_over_root": 0.005244876395495842
+  }
+ }
+}

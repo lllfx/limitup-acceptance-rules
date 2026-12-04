@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_sealed_7ccae98/experiments/limitup_loop/promo_decomp.py",
+    "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache"
+  ],
+  "started_at_utc": "2026-11-17T09:36:24.826914+00:00",
+  "no_fits": true,
+  "development_cache_only": true,
+  "returncode": 0,
+  "finished_at_utc": "2026-11-17T09:36:27.752116+00:00"
+}

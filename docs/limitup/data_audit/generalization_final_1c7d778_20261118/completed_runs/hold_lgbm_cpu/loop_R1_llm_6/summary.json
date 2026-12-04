@@ -1,0 +1,105 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 6,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 46,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "fd_amount / float_mv",
+  "fd_amount / (amount * 1000)",
+  "rank(float_mv)",
+  "rank(turnover_ratio)",
+  "float_mv / total_mv",
+  "limit_times",
+  "rank(limit_times)",
+  "low / up_limit",
+  "(open / up_limit) * first_secs",
+  "rank(fd_amount / float_mv)",
+  "rank(first_secs)",
+  "rank(fd_amount / (amount * 1000))",
+  "log(close)",
+  "rank(close)"
+ ],
+ "spend_usd": 0.26164,
+ "seconds": 736.1815707683563,
+ "sigma0": 0.00012653615789129337,
+ "deployed": {
+  "F": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "rank(float_mv)",
+    "rank(turnover_ratio)",
+    "float_mv / total_mv",
+    "limit_times",
+    "rank(limit_times)",
+    "low / up_limit",
+    "(open / up_limit) * first_secs",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.012003236786564906
+  },
+  "naive": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "rank(float_mv)",
+    "rank(turnover_ratio)",
+    "float_mv / total_mv",
+    "limit_times",
+    "rank(limit_times)",
+    "low / up_limit",
+    "(open / up_limit) * first_secs",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))",
+    "log(close)",
+    "rank(close)"
+   ],
+   "promo_gain_over_root": 0.013017493996207816
+  },
+  "ttest": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "rank(float_mv)",
+    "rank(turnover_ratio)",
+    "float_mv / total_mv",
+    "limit_times",
+    "rank(limit_times)",
+    "low / up_limit",
+    "(open / up_limit) * first_secs",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.012003236786564906
+  },
+  "sign": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "rank(float_mv)",
+    "rank(turnover_ratio)",
+    "float_mv / total_mv",
+    "limit_times",
+    "rank(limit_times)",
+    "low / up_limit",
+    "(open / up_limit) * first_secs",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))",
+    "log(close)",
+    "rank(close)"
+   ],
+   "promo_gain_over_root": 0.013017493996207816
+  }
+ }
+}

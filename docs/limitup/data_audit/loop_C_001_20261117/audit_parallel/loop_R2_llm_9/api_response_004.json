@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch82qCJCZazgs1kyFbt1w",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"mkt_regime_change\", \"rationale\": \"Change in market-wide limit-up sentiment from t-1 to t shifts next-day continuation odds.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"log((mkt_u+1)/(mkt_u_prev+1))\"}, {\"name\": \"break_delta\", \"expr\": \"mkt_break - mkt_break_prev\"}]},\n{\"name\": \"last_seal_timing\", \"rationale\": \"Late resealing after board openings signals weak conviction compared with an early firm seal.\", \"features\": [{\"name\": \"reseal_late\", \"expr\": \"(last_secs - 34200) * (open_times > 0)\"}, {\"name\": \"rank_last\", \"expr\": \"rank(last_secs)\"}]},\n{\"name\": \"open_position_in_limit\", \"rationale\": \"Where the open and low sit inside the limit range measures intraday strength, and the vendor/streak mismatch captures broken-then-resumed runs.\", \"features\": [{\"name\": \"open_pos\", \"expr\": \"(open - pre_close) / (up_limit - pre_close)\"}, {\"name\": \"low_pos\", \"expr\": \"(low - pre_close) / (up_limit - pre_close)\"}, {\"name\": \"lt_minus_streak\", \"expr\": \"limit_times - streak\"}]},\n{\"name\": \"streak_peer_relative_seal\", \"rationale\": \"Seal strength ranked against market leaders matters most for high-streak names.\", \"features\": [{\"name\": \"seal_rank_x_streakrank\", \"expr\": \"rank(fd_to_cap) * rank(streak)\"}, {\"name\": \"fd_to_cap_vs_max\", \"expr\": \"fd_to_cap / (dmax(fd_to_cap) + 1e-12)\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"One-price (open = high = low) limit boards with tiny turnover tend to continue.\", \"features\": [{\"name\": \"one_word\", \"expr\": \"(low >= up_limit - 0.005) * 1\"}, {\"name\": \"range_pct\", \"expr\": \"(high - low) / pre_close\"}]},\n{\"name\": \"turnover_vs_history_rank\", \"rationale\": \"Cross-sectional rank of the volume surge separates crowded boards from quiet ones.\", \"features\": [{\"name\": \"rank_vol_surge\", \"expr\": \"rank(log(amount * 1000 + 1) - log_amt20)\"}, {\"name\": \"turn_x_open\", \"expr\": \"turnover_ratio * (open_times + 1)\"}]},\n{\"name\": \"risk_adjusted_move\", \"rationale\": \"A limit-up that is large relative to the stock's normal volatility indicates genuine news rather than noise.\", \"features\": [{\"name\": \"pct_over_vol\", \"expr\": \"pct_chg / (vol20 * 100 + 0.01)\"}, {\"name\": \"ret20_rank\", \"expr\": \"rank(ret20)\"}]},\n{\"name\": \"seal_vs_turnover_board\", \"rationale\": \"Seal amount relative to day turnover, normalized within the day and by board type, reflects queue dominance.\", \"features\": [{\"name\": \"rank_fd_to_amount\", \"expr\": \"rank(fd_to_amount)\"}, {\"name\": \"fd_amt_board\", \"expr\": \"slog(fd_to_amount) * (1 + board20 + board30)\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 4672,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1121,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

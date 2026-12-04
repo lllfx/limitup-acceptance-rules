@@ -1,0 +1,30 @@
+{
+  "stock_days": 6059,
+  "request_2023_rows": 6059,
+  "exact_request_coverage": true,
+  "missing_request_keys": [],
+  "all_identity_and_input_prices_match": true,
+  "required_day_fields_issues": [],
+  "file_sizes": {
+    "day_files": 6059,
+    "day_bytes": 8109112,
+    "tape_files": 6059,
+    "tape_bytes": 1406809199
+  },
+  "request_sha256": "561533d95a6df90fae61f8442092ef8652e43c01cbc2f97af787bc26eccc6aad",
+  "nonzero_first_seal_days": 6051,
+  "open_at_limit_days": 587,
+  "source_qc_counts": {
+    "ok": 5887,
+    "bad": 172
+  },
+  "source_qc_reasons": {
+    "": 5887,
+    "crossed_bid|snap_tol1s<0.95": 19,
+    "crossed_bid": 2,
+    "unknown_ref": 65,
+    "unknown_ref|snap_tol1s<0.95": 14,
+    "unknown_ref|crossed_bid": 6,
+    "unknown_ref|crossed_bid|snap_tol1s<0.95": 66
+  }
+}

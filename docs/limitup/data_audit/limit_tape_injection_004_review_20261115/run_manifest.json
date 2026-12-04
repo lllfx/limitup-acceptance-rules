@@ -1,0 +1,42 @@
+{
+ "engine_mode": "raw_after_timestamp",
+ "binary": "/data/paper3/new_stock_c/build/backtest_v2",
+ "binary_sha256": "a79ef862a0e49aa07b5d71d2aeb32cc77c484b4dee085a5bbbb920cedcbdb540",
+ "repo_head": "d9566cb96c2cc5835c760bb69b490daa322850ae",
+ "repo_dirty_files": [
+  "M CMakeLists.txt",
+  " M src/apps/backtest_v2_main.cpp",
+  " M src/backtest_v2/clock_model.cpp",
+  " M src/backtest_v2/clock_model.h",
+  " M src/backtest_v2/injection_replay.cpp",
+  " M src/backtest_v2/injection_replay.h",
+  " M src/backtest_v2/order_injection.cpp",
+  " M src/backtest_v2/order_injection.h",
+  "?? data/",
+  "?? docs/limit_tape_format.md",
+  "?? src/backtest_core/limit_tape_dump_main.cpp",
+  "?? tools/limit_tape_export.py",
+  "?? tools/limit_tape_injection_check.py"
+ ],
+ "repo_diff_sha256": "ba15c4f9c8a1d477661cecfb4828ab51ce0f726bcb11c57a5db172f1d65b2910",
+ "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+ "glibc": "glibc 2.39",
+ "requests": "/data/paper3/limitup_pilot/tick_tape_validation_004/evidence/injection_requests_200.csv",
+ "requests_sha256": "94c398bb597f86eeb6ec3adb38f08219a86acc8dc49dbc1e5102858b5ab9c9f7",
+ "n_requests": 200,
+ "base_config": "/data/paper3/limitup_pilot/tick_tape_validation_004/evidence/injection_smoke_config.json",
+ "base_config_sha256": "ea05d54a860964e13377a627b54f03737fce22273c5003d63726477044e45534",
+ "parquet_root": "/data/paper3/new_stock_c/data/wind_data/parquet_data",
+ "time_model": {
+  "trigger": "timer at request arrival_time (already = first_seal_time + 50ms, lunch-shifted)",
+  "latency_ns": "market_delivery/strategy_compute/order_uplink = 0, no jitter",
+  "placement": "raw_after_timestamp: after all events in the arrival timestamp's 10ms bucket",
+  "cancel": "none; unfilled remainder expires at end of day"
+ },
+ "elapsed_s": 90.8,
+ "ok": 200,
+ "errors": 0,
+ "filled_100": 144,
+ "partial": 0,
+ "error_rows": []
+}

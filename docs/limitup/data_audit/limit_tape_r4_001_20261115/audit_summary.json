@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "issues": [],
+  "r3_rows": 19688,
+  "r4_rows": 19688,
+  "unchanged_rows": 19666,
+  "changed_rows": 22,
+  "changed_columns": [
+    "filled",
+    "fill_kind"
+  ],
+  "mechanical_preview_matches": true,
+  "undetermined_total": 102,
+  "undetermined_by_kind": {
+    "undetermined": 80,
+    "undetermined_after_queue_empty": 22
+  },
+  "reused_independent_cpp_records": 200,
+  "reused_first_fill_times": 144,
+  "no_cpp_run": true,
+  "no_model_or_decision_run": true
+}

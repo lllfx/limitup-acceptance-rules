@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7tUaZdBkNoaqFMT8tuj",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_strength\", \"rationale\": \"Seal amount relative to float market value and to day turnover measures how strongly buyers hold the board.\", \"features\": [\n{\"name\": \"fd_over_fmv\", \"expr\": \"fd_amount / float_mv\"},\n{\"name\": \"fd_over_amount\", \"expr\": \"fd_amount / (amount * 1000)\"}]},\n{\"name\": \"seal_timing\", \"rationale\": \"Early first seals, late last seals and few board openings indicate strong demand.\", \"features\": [\n{\"name\": \"first_secs\", \"expr\": \"first_secs\"},\n{\"name\": \"last_minus_first\", \"expr\": \"last_secs - first_secs\"},\n{\"name\": \"open_times\", \"expr\": \"open_times\"}]},\n{\"name\": \"consecutive_boards\", \"rationale\": \"The streak height and how it ranks within the day capture leader status among limit-up stocks.\", \"features\": [\n{\"name\": \"limit_times\", \"expr\": \"limit_times\"},\n{\"name\": \"limit_times_rank\", \"expr\": \"rank(limit_times)\"},\n{\"name\": \"is_day_leader\", \"expr\": \"limit_times >= dmax(limit_times)\"}]},\n{\"name\": \"market_sentiment\", \"rationale\": \"Market-wide counts of sealed and broken boards, and their change from yesterday, set the next-day continuation base rate.\", \"features\": [\n{\"name\": \"mkt_break\", \"expr\": \"mkt_break\"},\n{\"name\": \"mkt_u_chg\", \"expr\": \"slog(mkt_u - mkt_u_prev)\"},\n{\"name\": \"mkt_break_chg\", \"expr\": \"mkt_break - mkt_break_prev\"}]},\n{\"name\": \"turnover_size\", \"rationale\": \"Turnover ratio and float size relative to same-day peers capture how much the stock was churned and how easily it moves.\", \"features\": [\n{\"name\": \"turnover_ratio\", \"expr\": \"turnover_ratio\"},\n{\"name\": \"turnover_z\", \"expr\": \"zscore(turnover_ratio)\"},\n{\"name\": \"log_fmv_rank\", \"expr\": \"rank(float_mv)\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"One-price boards (low equal to the limit) and the open gap distinguish untradeable strength from intraday pulls.\", \"features\": [\n{\"name\": \"one_word\", \"expr\": \"low >= up_limit * 0.999\"},\n{\"name\": \"open_gap\", \"expr\": \"open / pre_close - 1\"},\n{\"name\": \"low_dip\", \"expr\": \"low / pre_close - 1\"}]},\n{\"name\": \"seal_rank_cross\", \"rationale\": \"Ranking seal strength against same-day limit-up peers normalizes for regime.\", \"features\": [\n{\"name\": \"fd_fmv_rank\", \"expr\": \"rank(fd_amount / float_mv)\"},\n{\"name\": \"first_secs_rank\", \"expr\": \"rank(first_secs)\"}]},\n{\"name\": \"limit_share_volume\", \"rationale\": \"The share of turnover done at the limit price, and turnover relative to recent volume, reveal how distributed the trading was.\", \"features\": [\n{\"name\": \"limit_amt_share\", \"expr\": \"limit_amount / (amount * 1000)\"},\n{\"name\": \"vol_vs_ma5\", \"expr\": \"turnover_ratio * a_VMA5\"},\n{\"name\": \"n_sealed_before\", \"expr\": \"n_sealed_before\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2312,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1137,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

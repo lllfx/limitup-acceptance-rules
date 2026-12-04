@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch81BjPnga2KwdX5j3Npb",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"streak_market_context\", \"rationale\": \"A stock's height relative to how crowded the market is at its streak level may signal leadership versus follower status.\", \"features\": [{\"name\": \"streak_over_mean\", \"expr\": \"streak - dmean(streak)\"}, {\"name\": \"streak_x_break\", \"expr\": \"streak * mkt_break\"}]},\n{\"name\": \"market_momentum\", \"rationale\": \"The change in limit-up count and break rate from day t-1 captures whether speculative sentiment is heating or cooling.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"log((mkt_u+1)/(mkt_u_prev+1))\"}, {\"name\": \"mkt_break_delta\", \"expr\": \"mkt_break - mkt_break_prev\"}]},\n{\"name\": \"seal_strength_rank\", \"rationale\": \"Seal size relative to same-day peers normalizes for market-wide liquidity.\", \"features\": [{\"name\": \"rank_fd_to_cap\", \"expr\": \"rank(fd_to_cap)\"}, {\"name\": \"rank_fd_to_amount\", \"expr\": \"rank(fd_to_amount)\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"A one-price board (low at the limit) has different continuation odds from a board that traded through the day.\", \"features\": [{\"name\": \"one_word\", \"expr\": \"(low >= up_limit*0.999) * 1\"}, {\"name\": \"low_to_limit\", \"expr\": \"low/up_limit - 1\"}]},\n{\"name\": \"volume_surge\", \"rationale\": \"Day-t turnover relative to the 20-day average, ranked against peers, flags a crowded handover versus a quiet seal.\", \"features\": [{\"name\": \"amt_surge\", \"expr\": \"log(amount*1000+1) - log_amt20\"}, {\"name\": \"rank_turnover\", \"expr\": \"rank(turnover_ratio)\"}]},\n{\"name\": \"early_seal_rank\", \"rationale\": \"How early a stock sealed compared with same-day peers and the vendor's consecutive-limit count indicate leadership.\", \"features\": [{\"name\": \"rank_first_secs\", \"expr\": \"rank(first_secs)\"}, {\"name\": \"rank_limit_times\", \"expr\": \"rank(limit_times)\"}]},\n{\"name\": \"seal_x_streak\", \"rationale\": \"Seal strength matters more at higher streaks, where the board is contested, so an interaction may help the trees.\", \"features\": [{\"name\": \"fdcap_x_streak\", \"expr\": \"slog(fd_to_cap*1000) * streak\"}, {\"name\": \"open_times_x_streak\", \"expr\": \"open_times * streak\"}]},\n{\"name\": \"size_relative\", \"rationale\": \"Small caps relative to the day's limit-up cohort tend to continue more often, and the board-type-adjusted cap rank may capture this.\", \"features\": [{\"name\": \"cap_z\", \"expr\": \"zscore(log_float_cap)\"}, {\"name\": \"float_share\", \"expr\": \"float_mv / total_mv\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3257,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1009,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

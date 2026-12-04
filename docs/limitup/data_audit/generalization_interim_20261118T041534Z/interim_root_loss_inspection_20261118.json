@@ -1,0 +1,1522 @@
+[
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2023,
+    "mean": 0.7762470697091854,
+    "min": 0.04068521554194936,
+    "max": 5.08276819216156,
+    "q99": 4.377095732775471,
+    "loss_above_5_fraction": 0.00011410314924691921,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/058a87d5913c872374cf_2023.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2024,
+    "mean": 0.8156096579717567,
+    "min": 0.039994413174575284,
+    "max": 5.086395905870688,
+    "q99": 4.551881937122656,
+    "loss_above_5_fraction": 0.00011426612580700451,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/058a87d5913c872374cf_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2025,
+    "mean": 0.7789194187514292,
+    "min": 0.03875712970079168,
+    "max": 7.176663145158602,
+    "q99": 4.386092874943728,
+    "loss_above_5_fraction": 0.000392875851231011,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/058a87d5913c872374cf_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2024,
+    "mean": 0.521353270657709,
+    "min": 0.04546514594903347,
+    "max": 3.040275651989372,
+    "q99": 2.409888007710363,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/c22c56f5d5c7e5c8d20b_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2025,
+    "mean": 0.4878764631861398,
+    "min": 0.05634206666417978,
+    "max": 2.8183104705405473,
+    "q99": 2.191017737216535,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/c22c56f5d5c7e5c8d20b_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2024,
+    "mean": 1.906927935778189,
+    "min": 0.009925516941833768,
+    "max": 11.595137053695442,
+    "q99": 9.139155876116353,
+    "loss_above_5_fraction": 0.12340741587156487,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/1c80ad6c9a57da4e787b_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2025,
+    "mean": 0.7500828298470739,
+    "min": 0.04532662792044268,
+    "max": 5.004469857768702,
+    "q99": 4.3742773869287355,
+    "loss_above_5_fraction": 6.547930853850184e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/1c80ad6c9a57da4e787b_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2024,
+    "mean": 0.9589524567132335,
+    "min": 0.03403662787785659,
+    "max": 5.289416506639013,
+    "q99": 4.606850180416533,
+    "loss_above_5_fraction": 0.0005713306290350225,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/16ff0eb31f7ab5426d0c_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2025,
+    "mean": 2.306778564434002,
+    "min": 0.044474048827314386,
+    "max": 7.015718341859854,
+    "q99": 5.683348419839462,
+    "loss_above_5_fraction": 0.03169198533263489,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/16ff0eb31f7ab5426d0c_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2024,
+    "mean": 2.0495786009030685,
+    "min": 0.010605491215348976,
+    "max": 11.591357671523351,
+    "q99": 9.724417135706558,
+    "loss_above_5_fraction": 0.1413471976232646,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/6cab62160eb1eb69eeaf_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2025,
+    "mean": 0.9711547298901612,
+    "min": 0.048899915984594595,
+    "max": 4.905652416023205,
+    "q99": 4.4001760459214525,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/6cab62160eb1eb69eeaf_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2024,
+    "mean": 0.5207557301706977,
+    "min": 0.04559589778386122,
+    "max": 3.0230983913745666,
+    "q99": 2.3932440467014318,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/5a5f160ed59e0c1fc69d_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2025,
+    "mean": 0.4878038802823975,
+    "min": 0.05800908650465919,
+    "max": 2.8034238832267357,
+    "q99": 2.1968962917831485,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/5a5f160ed59e0c1fc69d_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2024,
+    "mean": 1.97861983539234,
+    "min": 0.017493276702773657,
+    "max": 9.366365354645012,
+    "q99": 9.042364363332078,
+    "loss_above_5_fraction": 0.1442609838313432,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/49adb112cb7b00ac950a_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2025,
+    "mean": 0.4880082323336932,
+    "min": 0.057261080227856295,
+    "max": 2.823684497408059,
+    "q99": 2.199913868224059,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/49adb112cb7b00ac950a_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2024,
+    "mean": 0.5208745735650099,
+    "min": 0.04701588616300466,
+    "max": 3.006975188770668,
+    "q99": 2.3871827928167195,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/cd0d2ab5fc04b4450fcf_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2025,
+    "mean": 0.5100351700574235,
+    "min": 0.03744170994995883,
+    "max": 3.5677115383842697,
+    "q99": 2.4035216529554138,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/cd0d2ab5fc04b4450fcf_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2024,
+    "mean": 1.8787756379906402,
+    "min": 0.01935149861066658,
+    "max": 9.475177784340257,
+    "q99": 9.017494860138923,
+    "loss_above_5_fraction": 0.12317888361995087,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/50c600f01722660a2b09_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R1",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2025,
+    "mean": 1.9779789865695305,
+    "min": 0.023816670384850722,
+    "max": 9.277127628024603,
+    "q99": 9.006890967686747,
+    "loss_above_5_fraction": 0.15151911995809325,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/50c600f01722660a2b09_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2023,
+    "mean": 0.45375583274736236,
+    "min": 0.018750489776289243,
+    "max": 3.6648612618002803,
+    "q99": 2.4779045362803114,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/a5f928e28c25c4893b43_2023.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2024,
+    "mean": 0.5180306852587383,
+    "min": 0.018241377749357586,
+    "max": 3.6752746814410058,
+    "q99": 2.7778563366178104,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/a5f928e28c25c4893b43_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2025,
+    "mean": 0.472978559643593,
+    "min": 0.02567494854264003,
+    "max": 3.284987018523496,
+    "q99": 2.3482592759569414,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/a5f928e28c25c4893b43_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2024,
+    "mean": 0.5188118468738431,
+    "min": 0.020565500640561514,
+    "max": 3.6072332793748147,
+    "q99": 2.785154511719893,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/a088b1e71aa0131fc227_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2025,
+    "mean": 0.4736920168413231,
+    "min": 0.027770603204455253,
+    "max": 3.5000364799239554,
+    "q99": 2.3451216488457223,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/a088b1e71aa0131fc227_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2024,
+    "mean": 0.5191283510729849,
+    "min": 0.020973100362769625,
+    "max": 3.7329372483254097,
+    "q99": 2.769430981117795,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/d34f82e7932e4f3029f3_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2025,
+    "mean": 0.47480530691015077,
+    "min": 0.02432408294140127,
+    "max": 3.374835222979074,
+    "q99": 2.3967066227966383,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/d34f82e7932e4f3029f3_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2024,
+    "mean": 0.922701254112252,
+    "min": 0.01819646782807232,
+    "max": 5.695672142344906,
+    "q99": 4.759098586186896,
+    "loss_above_5_fraction": 0.004799177283894189,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/46855f1fb33b893c48bf_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2025,
+    "mean": 0.5100133861755659,
+    "min": 0.023157212519196325,
+    "max": 4.0921100658677805,
+    "q99": 2.326013800482396,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/46855f1fb33b893c48bf_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2024,
+    "mean": 1.009248848838537,
+    "min": 0.012793085722211222,
+    "max": 7.460273992600735,
+    "q99": 6.510522725819858,
+    "loss_above_5_fraction": 0.02451008398560247,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/120c56cff41b335b3972_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2025,
+    "mean": 0.874682323146958,
+    "min": 0.019053451168559457,
+    "max": 5.399424414968259,
+    "q99": 4.61583199087214,
+    "loss_above_5_fraction": 0.0008512310110005239,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/120c56cff41b335b3972_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2024,
+    "mean": 0.5183395414653365,
+    "min": 0.020847160188540066,
+    "max": 3.6385027585781566,
+    "q99": 2.7686372827596957,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/6a653db7b8c1658b8705_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2025,
+    "mean": 0.47296136779106007,
+    "min": 0.02468137625893286,
+    "max": 3.3212883096203214,
+    "q99": 2.351074941280089,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/6a653db7b8c1658b8705_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2024,
+    "mean": 0.5433616608038372,
+    "min": 0.01870542333848653,
+    "max": 3.8100996954065094,
+    "q99": 3.0133183381319966,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/5f9be0050b0d4fdc233c_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2025,
+    "mean": 0.47318738678231353,
+    "min": 0.02526507472592293,
+    "max": 3.2810494976943154,
+    "q99": 2.339274808802208,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/5f9be0050b0d4fdc233c_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2024,
+    "mean": 1.2117287545945137,
+    "min": 0.01607876231233913,
+    "max": 5.678687475687997,
+    "q99": 4.894788311283027,
+    "loss_above_5_fraction": 0.006913100611323773,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/249075120af406c7f3e6_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2025,
+    "mean": 0.9262892522255327,
+    "min": 0.02207016144088078,
+    "max": 5.380992639806922,
+    "q99": 4.448192028522368,
+    "loss_above_5_fraction": 0.00045835515976951286,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/249075120af406c7f3e6_2025.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2024,
+    "mean": 2.26991574534141,
+    "min": 0.01969623775400505,
+    "max": 5.003540843067434,
+    "q99": 3.6544929836828266,
+    "loss_above_5_fraction": 5.7133062903502255e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/635c6fe67a173c114afe_2024.npy"
+  },
+  {
+    "model": "lgbm",
+    "root": "R2",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2025,
+    "mean": 0.4766583878454495,
+    "min": 0.028794720190335077,
+    "max": 4.1831637753133375,
+    "q99": 2.3502781630168816,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm/cache/635c6fe67a173c114afe_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2023,
+    "mean": 0.46706784844103777,
+    "min": 0.010658543774800359,
+    "max": 3.780670389180552,
+    "q99": 2.4668251718031695,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/761b36bd90f1fc4cae26_2023.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2024,
+    "mean": 0.542254911618399,
+    "min": 0.009148940819382759,
+    "max": 4.08346140801992,
+    "q99": 2.6965635139567414,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/761b36bd90f1fc4cae26_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2025,
+    "mean": 0.49874689719270465,
+    "min": 0.015746011751856963,
+    "max": 3.9221538101947324,
+    "q99": 2.5188520009094955,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/761b36bd90f1fc4cae26_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2024,
+    "mean": 0.5475700525166158,
+    "min": 0.0125428105658486,
+    "max": 4.469040248614793,
+    "q99": 2.694753510694596,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/d37454cfd057f6520465_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2025,
+    "mean": 0.4978097649373144,
+    "min": 0.012161679377194236,
+    "max": 3.9051508844425626,
+    "q99": 2.443006179978072,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/d37454cfd057f6520465_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2024,
+    "mean": 0.5438504824719194,
+    "min": 0.0094999533084246,
+    "max": 4.52331892864782,
+    "q99": 2.794080739631669,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/ad1da92677c752ae8677_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2025,
+    "mean": 0.5004155876433822,
+    "min": 0.008333507139517188,
+    "max": 4.091631489615881,
+    "q99": 2.5044827180298523,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/ad1da92677c752ae8677_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2024,
+    "mean": 0.5479120973673304,
+    "min": 0.009915964939820401,
+    "max": 4.24275242211293,
+    "q99": 2.863372584195478,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/3e2bb5d2858f61b38d58_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2025,
+    "mean": 0.49935433337781837,
+    "min": 0.010706582336638038,
+    "max": 4.3196635119860725,
+    "q99": 2.486547091791942,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/3e2bb5d2858f61b38d58_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2024,
+    "mean": 0.5432935956923539,
+    "min": 0.010743243707169342,
+    "max": 3.9515758216507217,
+    "q99": 2.80667659118314,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/dcef82bf769286b2a1d6_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2025,
+    "mean": 0.5004147234600032,
+    "min": 0.01738451599832106,
+    "max": 3.8791796332252346,
+    "q99": 2.4658582788091072,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/dcef82bf769286b2a1d6_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2024,
+    "mean": 0.5433585289781537,
+    "min": 0.009367740418562738,
+    "max": 4.440361423791034,
+    "q99": 2.7887746138106477,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/2170f4932c92fec9a0e4_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2025,
+    "mean": 0.5009499323924583,
+    "min": 0.012299812640887137,
+    "max": 3.9707964313619564,
+    "q99": 2.5437120017814934,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/2170f4932c92fec9a0e4_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2024,
+    "mean": 0.5428714288198211,
+    "min": 0.010910883010525552,
+    "max": 4.126042766240899,
+    "q99": 2.6450096662429963,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/f550fad154bf1be013ce_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2025,
+    "mean": 0.5005946402494876,
+    "min": 0.013293404180231224,
+    "max": 3.970720768771495,
+    "q99": 2.499242317512323,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/f550fad154bf1be013ce_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2024,
+    "mean": 0.5408143673212199,
+    "min": 0.013844385581623764,
+    "max": 4.11932001772806,
+    "q99": 2.641100659438777,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a53e1ded366822db5022_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2025,
+    "mean": 0.5000587929417372,
+    "min": 0.009839403876087088,
+    "max": 3.6410066361105735,
+    "q99": 2.411950463825445,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a53e1ded366822db5022_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2024,
+    "mean": 0.5396217335674018,
+    "min": 0.012869226543139722,
+    "max": 3.9996570631751376,
+    "q99": 2.735571294296164,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/dbd84991ca6170da5a96_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R1",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2025,
+    "mean": 0.49855538159989454,
+    "min": 0.010748442701389471,
+    "max": 3.9619212751265565,
+    "q99": 2.460379901411113,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/dbd84991ca6170da5a96_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2023,
+    "mean": 0.4587757123751924,
+    "min": 0.004453188965554027,
+    "max": 3.885553541958823,
+    "q99": 2.507186418089058,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/b0e6fc95151beb401e1a_2023.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2024,
+    "mean": 0.5548709461718997,
+    "min": 0.002458394621702495,
+    "max": 5.442486254916484,
+    "q99": 3.173783031566492,
+    "loss_above_5_fraction": 0.00011426612580700451,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/b0e6fc95151beb401e1a_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "year": 2025,
+    "mean": 0.49373973023637857,
+    "min": 0.006354851870485861,
+    "max": 4.16388839259738,
+    "q99": 2.700206673277847,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/b0e6fc95151beb401e1a_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2024,
+    "mean": 0.5529205813440987,
+    "min": 0.002913808802811683,
+    "max": 5.259819815612131,
+    "q99": 3.1410356608049814,
+    "loss_above_5_fraction": 0.00017139918871050678,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/e8ab387de0d3720f950d_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 1,
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "year": 2025,
+    "mean": 0.4935989160012883,
+    "min": 0.003233887044865382,
+    "max": 4.405994085929047,
+    "q99": 2.6701003341864658,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/e8ab387de0d3720f950d_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2024,
+    "mean": 0.5528259501708992,
+    "min": 0.0014923661432668938,
+    "max": 5.124213976534982,
+    "q99": 3.186847846005145,
+    "loss_above_5_fraction": 0.00011426612580700451,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a77f16419912d4471e11_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 2,
+    "seeds": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "year": 2025,
+    "mean": 0.49304322719774907,
+    "min": 0.004543555677746161,
+    "max": 4.490587845946514,
+    "q99": 2.6964121794653026,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a77f16419912d4471e11_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2024,
+    "mean": 0.5533174068775015,
+    "min": 0.0038191195256650733,
+    "max": 5.283149400837493,
+    "q99": 3.173452970862213,
+    "loss_above_5_fraction": 0.00017139918871050678,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/e9fdf666e7a22386f5a3_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 3,
+    "seeds": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "year": 2025,
+    "mean": 0.49490709754213863,
+    "min": 0.0036242466948747214,
+    "max": 4.349556028819543,
+    "q99": 2.727909789641549,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/e9fdf666e7a22386f5a3_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2024,
+    "mean": 0.5587886393248991,
+    "min": 0.0028651504399153766,
+    "max": 5.980101714550054,
+    "q99": 3.3214487644626134,
+    "loss_above_5_fraction": 0.00028566531451751126,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/66a48910a96801f44663_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 4,
+    "seeds": [
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "year": 2025,
+    "mean": 0.4954559040932119,
+    "min": 0.004672524277135594,
+    "max": 4.274788174915559,
+    "q99": 2.739602776438102,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/66a48910a96801f44663_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2024,
+    "mean": 0.5533837368190183,
+    "min": 0.003871573651459335,
+    "max": 5.260453131513327,
+    "q99": 3.1838513579862244,
+    "loss_above_5_fraction": 5.7133062903502255e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/136bec1d71c9bf86c9d9_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 5,
+    "seeds": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "year": 2025,
+    "mean": 0.49571133567719033,
+    "min": 0.007209708339172618,
+    "max": 4.230537404961125,
+    "q99": 2.755437861113376,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/136bec1d71c9bf86c9d9_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2024,
+    "mean": 0.5552574782035928,
+    "min": 0.0031597074291622044,
+    "max": 5.550690664582703,
+    "q99": 3.1809520100083772,
+    "loss_above_5_fraction": 5.7133062903502255e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/d66d8d4ace219d816f23_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 6,
+    "seeds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "year": 2025,
+    "mean": 0.49409601260219194,
+    "min": 0.0033023544825199263,
+    "max": 5.055997989448725,
+    "q99": 2.7224461796435744,
+    "loss_above_5_fraction": 6.547930853850184e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/d66d8d4ace219d816f23_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2024,
+    "mean": 0.5503571700826024,
+    "min": 0.003681193384933488,
+    "max": 5.034644818045317,
+    "q99": 3.0686475568473432,
+    "loss_above_5_fraction": 5.7133062903502255e-05,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/5e34c8b4e45ad2a010f2_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 7,
+    "seeds": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "year": 2025,
+    "mean": 0.492792121635364,
+    "min": 0.006437477620576887,
+    "max": 4.325913333271631,
+    "q99": 2.6274857021673976,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/5e34c8b4e45ad2a010f2_2025.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2024,
+    "mean": 0.5509946629239736,
+    "min": 0.0030881779522859724,
+    "max": 5.270561060099068,
+    "q99": 3.1468665214801548,
+    "loss_above_5_fraction": 0.00011426612580700451,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a4a8a0c4a2c9455446a6_2024.npy"
+  },
+  {
+    "model": "mlp",
+    "root": "R2",
+    "group": 8,
+    "seeds": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "year": 2025,
+    "mean": 0.49377369323383574,
+    "min": 0.004869229589294835,
+    "max": 4.150890759438036,
+    "q99": 2.6844694085668483,
+    "loss_above_5_fraction": 0.0,
+    "nonfinite": 0,
+    "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache/a4a8a0c4a2c9455446a6_2025.npy"
+  }
+]

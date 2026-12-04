@@ -1,0 +1,16 @@
+{
+  "read_table_and_initialize": 1.1772985057905316,
+  "build_matrix": 0.2015275121666491,
+  "slice_once": 0.03268565097823739,
+  "preprocessing_once": 0.7542003407143056,
+  "mlp_batch_graph_0": 4.235062241088599,
+  "mlp_batch_graph_1": 1.2194161522202194,
+  "lgbm_ordinary_cuda_0": 3.6102566001936793,
+  "lgbm_ordinary_cuda_1": 3.3513855091296136,
+  "train_rows": 69841,
+  "test_rows": 15272,
+  "features": 177,
+  "gpu_physical": 4,
+  "peak_rss_kib": 2021200,
+  "purpose": "Timing only, no scores, no caches, no proposal selection"
+}

@@ -1,0 +1,435 @@
+{
+ "stock_days": 6059,
+ "failed_checks": 48,
+ "problems": [
+  {
+   "trade_date": "20230530",
+   "ts_code": "000977.SZ",
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20230530",
+   "ts_code": "002101.SZ",
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20230530",
+   "ts_code": "002229.SZ",
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20230530",
+   "ts_code": "002395.SZ",
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20230913",
+   "ts_code": "000592.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20230913",
+   "ts_code": "003016.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20230914",
+   "ts_code": "002792.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20230914",
+   "ts_code": "002886.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20230925",
+   "ts_code": "000813.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20230925",
+   "ts_code": "001282.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231009",
+   "ts_code": "002369.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231009",
+   "ts_code": "002456.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231009",
+   "ts_code": "002514.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231009",
+   "ts_code": "002922.SZ",
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "000572.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "000632.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "001300.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002103.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002161.SZ",
+   "problems": [
+    "seq not strictly increasing"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002178.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002239.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002400.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002559.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002584.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002703.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002725.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002741.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002786.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002813.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002864.SZ",
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002892.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002983.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "002992.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "003007.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231117",
+   "ts_code": "003019.SZ",
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "001239.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "001269.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002127.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002306.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002494.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002613.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002615.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002748.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002786.SZ",
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002799.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002875.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002878.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "negative quantity",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20231221",
+   "ts_code": "002952.SZ",
+   "problems": [
+    "seq not strictly increasing",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  }
+ ],
+ "fill_rate_by_latency": {
+  "10": 0.8841272760713629,
+  "50": 0.8350193121206547,
+  "200": 0.8258230641898106,
+  "1000": 0.7894059223836675
+ },
+ "fill_kind": {
+  "marketable": 13509,
+  "behind_filled": 4620,
+  "": 3607,
+  "emptied_without_ask": 12
+ }
+}

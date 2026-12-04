@@ -1,0 +1,45 @@
+{
+  "commit": "4a68b1339b1ea793581a7862b0bf80b3cd4ea902",
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_determinism_4a68b13/experiments/limitup_pilot/determinism_check.py",
+    "--raw",
+    "/workspace/public/paper3/data/raw",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/determinism_001"
+  ],
+  "source_sha256": {
+    "experiments/limitup_pilot/determinism_check.py": "ddbff914484e979a40a7c5e7bd325281cbe975bc64a2fd32a143766e9b702aa0",
+    "experiments/limitup_pilot/limitup_pilot.py": "8072ea9b787c900db3a031325c1c3f6b54d509fe7b4aaeda2ee14308a295063a",
+    "experiments/limitup_pilot/decision_pilot.py": "c93416df70d2076cd5aef80fbf84e2e96ef6b91b4adb8ac9a9b58d585dbc4161",
+    "experiments/limitup_pilot/alpha158.py": "7f451fca3a6ab785c964ff04d1cf264415f2ee487cc9c746488d36b723cca724"
+  },
+  "raw_files": 4437,
+  "environment": {
+    "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+    "executable": "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.31",
+    "packages": {
+      "numpy": "1.23.5",
+      "pandas": "1.5.3",
+      "scikit-learn": "1.4.1.post1",
+      "threadpoolctl": "3.3.0"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    },
+    "affinity_cpus": 128
+  },
+  "capture_only": "Original script and original fit function are unchanged. A delegating observer saves return arrays, keys, frame fingerprints, per-fit threads and timing. No additional fit or parameter override.",
+  "purpose": "Exploratory diagnostic only; no frozen outputs touched and no experiment verdict recomputed.",
+  "returncode": 0,
+  "started_at_utc": "2026-11-15T11:33:04.355234+00:00",
+  "finished_at_utc": "2026-11-15T11:42:28.502393+00:00",
+  "elapsed_seconds": 564.1471758009866,
+  "fit_calls": 30,
+  "sources_unchanged": true,
+  "raw_selected_files_stat_unchanged": true,
+  "all_fit_inputs_identical": true
+}

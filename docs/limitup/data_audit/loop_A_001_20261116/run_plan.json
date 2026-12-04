@@ -1,0 +1,59 @@
+{
+  "source_commit": "3a0f00e78bec7b8b38d256e0aa93d254cadd406f",
+  "source_sha256": {
+    "experiments/limitup_loop/core.py": "b8a39288831c77f68e2d5629006d484ffa593061dd19a03655aa23c9c892901d",
+    "experiments/limitup_loop/dsl.py": "305a5e9bd910f959b7b80e44883f843c2e63adcd97396b531461a8938668cae3",
+    "experiments/limitup_loop/proposer.py": "986c2f85dbc26b3ebb0e95b01551c1bec42c449263b0df9c2780b46195615da1",
+    "experiments/limitup_loop/run_loop.py": "2b79878a01c7cf6901c50f5b2ec8ecf81b065278998af9497a50c5977137731b",
+    "experiments/limitup_loop/test_loop.py": "6b58363c538c574e252314b7fbb159fe94a44d07ccd5ee1b9914b342e916ed63",
+    "docs/limitup/LOOP_PLAN_20261115.md": "b45adf3a1e7da2f47ca63dcf9d139d7b15abf3a4bad22b983fca884dfb46d153"
+  },
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/loop_A_runtime_001.py"
+  ],
+  "runtime_instrumentation_sha256": "f8330f23db718bbc12a072a2623747f20e839fbd285eedb0a10dfad7e4f75a7a",
+  "table": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+  "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+  "out": "/workspace/public/paper3/limitup_pilot/loop_A_001",
+  "budget_file": "/workspace/public/paper3/limitup_pilot/loop_budget.json",
+  "budget_cap_usd": 200,
+  "model": "claude-opus-5-5",
+  "official_api": "https://api.anthropic.com/v1/messages",
+  "proxy_enabled": true,
+  "credentials_source": "Private external file; no values recorded",
+  "pricing": {
+    "url": "https://claude.com/pricing",
+    "retrieved_at_utc": "2026-11-15T16:20:52.018813+00:00",
+    "input_usd_per_million_tokens": 4,
+    "output_usd_per_million_tokens": 20
+  },
+  "configuration": {
+    "root": "R1",
+    "proposer": "llm",
+    "run_id": 0,
+    "rounds": 3,
+    "per_round": 8,
+    "no_promotion": true,
+    "n_jobs": 32
+  },
+  "environment": {
+    "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.31",
+    "packages": {
+      "numpy": "1.23.5",
+      "pandas": "1.5.3",
+      "scikit-learn": "1.4.1.post1",
+      "joblib": "1.3.2",
+      "scipy": "1.15.3",
+      "threadpoolctl": "3.3.0"
+    },
+    "pyarrow": "18.1.0 (isolated /tmp/recap_freeze_events_deps)",
+    "thread_environment": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    }
+  },
+  "known_limitation": "Frozen Bench physically loads the full 2020-2025 table and builds split/window metadata; --no-promotion skips all 2024/2025 model scoring, gains and sigma0. A runtime guard forbids losses calls for years other than 2023."
+}

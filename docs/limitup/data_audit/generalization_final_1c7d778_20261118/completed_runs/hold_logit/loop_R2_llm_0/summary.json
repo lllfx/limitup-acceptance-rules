@@ -1,0 +1,89 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 0,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 3,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "slog(fd_to_cap*1000)",
+  "slog(fd_to_amount)",
+  "slog(fd_to_cap*1000)*where(open_times > 0, 0, 1)",
+  "slog(fd_to_amount)*slog(open_times)",
+  "where(low >= up_limit*0.999, 1, 0)",
+  "where(low >= up_limit*0.999, 1, 0)*slog(fd_to_cap*1000)",
+  "up_limit/pre_close - 1",
+  "where(up_limit/pre_close - 1 < 0.07, 1, 0)",
+  "open/up_limit - 1",
+  "gap_open*slog(turnover_ratio)",
+  "where(open >= up_limit*0.999, 1, 0)",
+  "slog(turnover_ratio)*slog(streak)",
+  "where(streak <= 1, 1, 0)*slog(turnover_ratio)"
+ ],
+ "spend_usd": 0.270216,
+ "seconds": 504.786169052124,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_cap*1000)*where(open_times > 0, 0, 1)",
+    "slog(fd_to_amount)*slog(open_times)",
+    "where(low >= up_limit*0.999, 1, 0)",
+    "where(low >= up_limit*0.999, 1, 0)*slog(fd_to_cap*1000)",
+    "up_limit/pre_close - 1",
+    "where(up_limit/pre_close - 1 < 0.07, 1, 0)"
+   ],
+   "promo_gain_over_root": 0.006376203788756331
+  },
+  "naive": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_cap*1000)*where(open_times > 0, 0, 1)",
+    "slog(fd_to_amount)*slog(open_times)",
+    "where(low >= up_limit*0.999, 1, 0)",
+    "where(low >= up_limit*0.999, 1, 0)*slog(fd_to_cap*1000)",
+    "up_limit/pre_close - 1",
+    "where(up_limit/pre_close - 1 < 0.07, 1, 0)"
+   ],
+   "promo_gain_over_root": 0.006376203788756331
+  },
+  "ttest": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_cap*1000)*where(open_times > 0, 0, 1)",
+    "slog(fd_to_amount)*slog(open_times)",
+    "where(low >= up_limit*0.999, 1, 0)",
+    "where(low >= up_limit*0.999, 1, 0)*slog(fd_to_cap*1000)",
+    "up_limit/pre_close - 1",
+    "where(up_limit/pre_close - 1 < 0.07, 1, 0)"
+   ],
+   "promo_gain_over_root": 0.006376203788756331
+  },
+  "sign": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_cap*1000)*where(open_times > 0, 0, 1)",
+    "slog(fd_to_amount)*slog(open_times)",
+    "where(low >= up_limit*0.999, 1, 0)",
+    "where(low >= up_limit*0.999, 1, 0)*slog(fd_to_cap*1000)",
+    "up_limit/pre_close - 1",
+    "where(up_limit/pre_close - 1 < 0.07, 1, 0)",
+    "open/up_limit - 1",
+    "gap_open*slog(turnover_ratio)",
+    "where(open >= up_limit*0.999, 1, 0)",
+    "slog(turnover_ratio)*slog(streak)",
+    "where(streak <= 1, 1, 0)*slog(turnover_ratio)"
+   ],
+   "promo_gain_over_root": 0.004910387231778998
+  }
+ }
+}

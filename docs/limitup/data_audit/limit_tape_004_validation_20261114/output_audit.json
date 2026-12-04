@@ -1,0 +1,29 @@
+{
+  "eligible_stock_days": 5887,
+  "eligible_has_seal": 5461,
+  "eligible_no_seal": 426,
+  "eligible_open_at_limit": 567,
+  "fills_rows": 19688,
+  "fills_stock_days": 4922,
+  "excluded_fills_rows": 0,
+  "undetermined_rows": 80,
+  "undetermined_stock_days": 52,
+  "sample_200_fill_kinds": {
+    "": 56,
+    "behind_filled": 144
+  },
+  "sample_200_filled": {
+    "0": 56,
+    "1": 144
+  },
+  "board_opened_rows": 0,
+  "excluded_by_date": {
+    "20230530": 21,
+    "20230913": 20,
+    "20230914": 19,
+    "20230925": 20,
+    "20231009": 28,
+    "20231117": 34,
+    "20231221": 30
+  }
+}

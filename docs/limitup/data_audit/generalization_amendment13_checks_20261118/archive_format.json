@@ -1,0 +1,7 @@
+{
+  "original_gpu_stderr_sha256": "abf58888cc159670897971052712a5da24e0b6186f0defa0ba128000327cff9d",
+  "raw_file": "transfer_hold_mlp.stderr.log.gz",
+  "display_file": "transfer_hold_mlp.stderr.log",
+  "display_change": "trailing whitespace removed only; compressed original is exact",
+  "reason": "raw traceback trailing spaces failed git diff --check; no experiment or diagnostic was rerun"
+}

@@ -1,0 +1,10 @@
+{
+  "r4_fills": {
+    "path": "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004_r4_001/fills.csv",
+    "bytes": 1328052,
+    "sha256": "cb77ba97ecc54f86e5d17a5db2cd6b55535fd4670c5b0aa9783f2ffcc2ff5734"
+  },
+  "r3_directory": "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004",
+  "cpp_reused_results": "/workspace/public/paper3/limitup_pilot/tick_tape_injection_004_001/injection_results_200.csv",
+  "scope": "2023 only; no C++ or model execution"
+}

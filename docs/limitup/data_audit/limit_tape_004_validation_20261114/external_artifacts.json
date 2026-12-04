@@ -1,0 +1,16 @@
+{
+  "libc": [
+    "glibc",
+    "2.31"
+  ],
+  "injection_binary": "/data/paper3/new_stock_c/build/backtest_v2",
+  "injection_binary_sha256": "d97b7ad9726dc381bde94a38e2f1a84dd2ef9b7538248f6c393013dad35f6af2",
+  "raw_fills": {
+    "path": "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004/fills.csv",
+    "bytes": 1327788,
+    "sha256": "4c987951d3fbcd20d89857f0a51c186a22223c04d0e2465189df0b2f7df08875"
+  },
+  "python_r3_commit": "327b163",
+  "injection_200_status": "NOT_RUN: binary loader incompatibility; exact arrival ordering also requires alignment",
+  "injection_smoke_status": "loader_failed_before_replay"
+}

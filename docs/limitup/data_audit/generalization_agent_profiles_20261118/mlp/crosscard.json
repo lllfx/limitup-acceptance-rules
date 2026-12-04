@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "root": "R1",
+      "year": 2023,
+      "seed": 0,
+      "n": 43575,
+      "d": 158,
+      "physical_gpus": [
+        1,
+        4
+      ],
+      "seconds": [
+        2.1755735189653933,
+        1.1377218458801508
+      ],
+      "max_prediction_diff": 0.0,
+      "bitwise_equal": true
+    },
+    {
+      "root": "R1",
+      "year": 2025,
+      "seed": 4,
+      "n": 69841,
+      "d": 158,
+      "physical_gpus": [
+        1,
+        4
+      ],
+      "seconds": [
+        1.2204046742990613,
+        1.1780759021639824
+      ],
+      "max_prediction_diff": 0.0,
+      "bitwise_equal": true
+    },
+    {
+      "root": "R2",
+      "year": 2023,
+      "seed": 3,
+      "n": 43575,
+      "d": 177,
+      "physical_gpus": [
+        1,
+        4
+      ],
+      "seconds": [
+        0.7877224651165307,
+        0.7864474239759147
+      ],
+      "max_prediction_diff": 0.0,
+      "bitwise_equal": true
+    },
+    {
+      "root": "R2",
+      "year": 2025,
+      "seed": 3,
+      "n": 69841,
+      "d": 177,
+      "physical_gpus": [
+        1,
+        4
+      ],
+      "seconds": [
+        1.1627112780697644,
+        1.1864625248126686
+      ],
+      "max_prediction_diff": 0.0,
+      "bitwise_equal": true
+    }
+  ],
+  "seed_all_two_calls_per_fit_seconds": 1.0452403686940671e-05,
+  "visible_gpus": 2
+}

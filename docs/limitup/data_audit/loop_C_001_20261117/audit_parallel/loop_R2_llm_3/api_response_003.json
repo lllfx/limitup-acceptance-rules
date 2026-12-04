@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch83hEcVqtn1MzbMQkJdH",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"float_share_cap_rank\", \"rationale\": \"The float-to-total ratio and the cap rank came close last round, and a low float share may make a stock easier to seal again.\", \"features\": [{\"name\": \"float_ratio\", \"expr\": \"float_mv / total_mv\"}, {\"name\": \"rank_cap\", \"expr\": \"rank(log_float_cap)\"}]}, {\"name\": \"mkt_regime_change\", \"rationale\": \"Day-over-day change in market limit-up breadth and in the break rate captures shifts in speculative sentiment.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"log((mkt_u + 1) / (mkt_u_prev + 1))\"}, {\"name\": \"break_chg\", \"expr\": \"mkt_break - mkt_break_prev\"}]}, {\"name\": \"seal_strength_vs_day\", \"rationale\": \"Seal amount relative to the day's strongest seal and its z-score show how much a stock is the market leader.\", \"features\": [{\"name\": \"fd_cap_z\", \"expr\": \"zscore(slog(fd_to_cap))\"}, {\"name\": \"fd_amt_rel_max\", \"expr\": \"log(fd_amount + 1) - log(dmax(fd_amount) + 1)\"}]}, {\"name\": \"streak_sentiment_interaction\", \"rationale\": \"Continuation of high-streak names depends on how many boards broke and how many sealed in the market.\", \"features\": [{\"name\": \"streak_x_break_prev\", \"expr\": \"streak * (mkt_break - mkt_break_prev)\"}, {\"name\": \"streak_x_mkt_u_ratio\", \"expr\": \"streak * mkt_u / (mkt_u + mkt_z + 1)\"}]}, {\"name\": \"early_clean_seal_rank\", \"rationale\": \"An early first seal with no reopening, ranked within the day, marks the strongest boards.\", \"features\": [{\"name\": \"first_secs_rank\", \"expr\": \"rank(first_secs + 3600 * open_times)\"}, {\"name\": \"last_minus_first_rank\", \"expr\": \"rank(last_secs - first_secs)\"}]}, {\"name\": \"turnover_rank_streak\", \"rationale\": \"Turnover relative to peers at the same height signals how much the holder base has churned.\", \"features\": [{\"name\": \"turnover_rank\", \"expr\": \"rank(turnover_ratio)\"}, {\"name\": \"turnover_per_streak\", \"expr\": \"turnover_ratio / (streak + 1)\"}]}, {\"name\": \"intraday_vwap_position\", \"rationale\": \"Day turnover per share versus close shows how much volume traded below the limit price.\", \"features\": [{\"name\": \"vwap_to_close\", \"expr\": \"amount * 10 / (vol * close + 1)\"}, {\"name\": \"low_to_limit\", \"expr\": \"low / up_limit\"}]}, {\"name\": \"cap_relative_day\", \"rationale\": \"Float cap relative to the day's average limit-up stock captures whether the stock is a small-cap darling.\", \"features\": [{\"name\": \"cap_minus_mean\", \"expr\": \"log_float_cap - dmean(log_float_cap)\"}, {\"name\": \"amt_rank\", \"expr\": \"rank(amount)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3884,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1068,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

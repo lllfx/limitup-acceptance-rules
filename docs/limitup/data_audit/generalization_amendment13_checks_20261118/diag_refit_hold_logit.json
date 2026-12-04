@@ -1,0 +1,613 @@
+{
+ "task": "hold",
+ "fit": "logit",
+ "seed": 20261117,
+ "models": [
+  {
+   "run": "loop_R2_llm_6",
+   "root": "R2",
+   "n_expressions": 13,
+   "last_expression": "slog(first_secs - 34200) * log(1 + streak)",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 326,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 326,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 308,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 308,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 392,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 392,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  },
+  {
+   "run": "loop_R1_llm_8",
+   "root": "R1",
+   "n_expressions": 11,
+   "last_expression": "pct_chg > 15",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.024445684219013497,
+      "mean_loss_difference": -1.6089712595646066e-05
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.024445684219013497,
+      "mean_loss_difference": -1.6089712595646066e-05
+     },
+     "columns_not_bit_identical": 2,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 347,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 347,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0733751973236747,
+      "mean_loss_difference": -0.0001390727928409774
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0733751973236747,
+      "mean_loss_difference": -0.0001390727928409774
+     },
+     "columns_not_bit_identical": 2,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 347,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 347,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.038553676034036144,
+      "mean_loss_difference": -6.717039055725849e-05
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.038553676034036144,
+      "mean_loss_difference": -6.717039055725849e-05
+     },
+     "columns_not_bit_identical": 2,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 388,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 388,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  },
+  {
+   "run": "loop_R1_llm_6",
+   "root": "R1",
+   "n_expressions": 5,
+   "last_expression": "zscore(slog(fd_amount / float_mv * 10000))",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.04592119575440923,
+      "mean_loss_difference": 8.085719793682333e-05
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.04592119575440923,
+      "mean_loss_difference": 8.085719793682333e-05
+     },
+     "columns_not_bit_identical": 1,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 197,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 197,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.04221936707619589,
+      "mean_loss_difference": -2.2424922202723963e-05
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.04221936707619589,
+      "mean_loss_difference": -2.2424922202723963e-05
+     },
+     "columns_not_bit_identical": 1,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 313,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 313,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.08015592129450821,
+      "mean_loss_difference": -7.80589947979582e-06
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.08015592129450821,
+      "mean_loss_difference": -7.80589947979582e-06
+     },
+     "columns_not_bit_identical": 1,
+     "largest_matrix_difference": 3.552713678800501e-15,
+     "iterations_at_limit_500": 351,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 351,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  },
+  {
+   "run": "loop_R1_llm_9",
+   "root": "R1",
+   "n_expressions": 7,
+   "last_expression": "log(1 + open_times)",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 309,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 309,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 359,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 359,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 383,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 383,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  },
+  {
+   "run": "loop_R2_random_1",
+   "root": "R2",
+   "n_expressions": 2,
+   "last_expression": "a_HIGH0*a_VSUMP30",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 201,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 201,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 318,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 318,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "columns_not_bit_identical": 0,
+     "largest_matrix_difference": 0.0,
+     "iterations_at_limit_500": 363,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 363,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  },
+  {
+   "run": "loop_R2_random_1",
+   "root": "R2",
+   "n_expressions": 7,
+   "last_expression": "(a_KUP2-a_IMAX30)/a_MIN30",
+   "years": {
+    "2023": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.015556147951766963,
+      "mean_loss_difference": 3.4590118286215166e-05
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.015556147951766963,
+      "mean_loss_difference": 3.4590118286215166e-05
+     },
+     "columns_not_bit_identical": 3,
+     "largest_matrix_difference": 7.105427357601002e-15,
+     "iterations_at_limit_500": 276,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 276,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2024": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.0445547231832335,
+      "mean_loss_difference": -8.461399808590286e-06
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.0445547231832335,
+      "mean_loss_difference": -8.461399808590286e-06
+     },
+     "columns_not_bit_identical": 3,
+     "largest_matrix_difference": 7.105427357601002e-15,
+     "iterations_at_limit_500": 269,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 269,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    },
+    "2025": {
+     "direct_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "repeat": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "dispatcher_vs_cache": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     },
+     "auditpath_vs_direct": {
+      "max_per_event": 0.03792002018180041,
+      "mean_loss_difference": -5.0540355372996615e-06
+     },
+     "auditpath_vs_cache": {
+      "max_per_event": 0.03792002018180041,
+      "mean_loss_difference": -5.0540355372996615e-06
+     },
+     "columns_not_bit_identical": 3,
+     "largest_matrix_difference": 7.105427357601002e-15,
+     "iterations_at_limit_500": 353,
+     "stopped_at_limit": false,
+     "iterations_at_limit_20000": 353,
+     "converged_fit_vs_direct": {
+      "max_per_event": 0.0,
+      "mean_loss_difference": 0.0
+     }
+    }
+   }
+  }
+ ]
+}

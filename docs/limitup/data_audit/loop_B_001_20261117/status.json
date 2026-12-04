@@ -1,0 +1,102 @@
+{
+  "state": "failed",
+  "pid": null,
+  "updated_at_utc": "2026-11-17T04:21:12.261251+00:00",
+  "completed_runs": 10,
+  "planned_runs": 20,
+  "completed": [
+    {
+      "run": "loop_R1_random_0",
+      "seconds": 683.927458524704,
+      "valid": 35,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_1",
+      "seconds": 582.068204164505,
+      "valid": 39,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_2",
+      "seconds": 592.9004254341125,
+      "valid": 40,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_3",
+      "seconds": 528.9143481254578,
+      "valid": 34,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_4",
+      "seconds": 576.1815984249115,
+      "valid": 39,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_5",
+      "seconds": 609.1485896110535,
+      "valid": 41,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_6",
+      "seconds": 572.2547686100006,
+      "valid": 39,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_7",
+      "seconds": 604.0949213504791,
+      "valid": 40,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_8",
+      "seconds": 567.994687795639,
+      "valid": 38,
+      "returned": 48,
+      "spend_usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_9",
+      "seconds": 647.0742332935333,
+      "valid": 37,
+      "returned": 48,
+      "spend_usd": 0.0
+    }
+  ],
+  "active": [
+    {
+      "run": "loop_R1_llm_0",
+      "calls_logged": 5,
+      "proposals_logged": 32
+    },
+    {
+      "run": "loop_R1_llm_4",
+      "calls_logged": 5,
+      "proposals_logged": 32
+    },
+    {
+      "run": "loop_R1_llm_7",
+      "calls_logged": 5,
+      "proposals_logged": 32
+    }
+  ],
+  "stage_B_budget": {
+    "usd": 0,
+    "calls": 0
+  },
+  "stage_A_usd": 0.11047599999999999,
+  "combined_usd": 0.11047599999999999
+}

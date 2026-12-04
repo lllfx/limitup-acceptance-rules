@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "primary_score": "payoff",
+  "year": 2023,
+  "primary_scenario": "ms50_und0",
+  "z_ms50_und0": 2.1845479907699277,
+  "z_ms50_und1": 2.134339138313333,
+  "one_year_verdict": "有选择价值的迹象",
+  "registered_next_step": "按登记稿可准备其余年份带子，但正式导出前先冻结 C++ 运行版本；本次不执行 C++。",
+  "uses_full_precision_z": true,
+  "no_rerun_or_tuning": true,
+  "raw_tape_order_stock_days": 4922,
+  "events_daily_sample": 5602,
+  "events_with_tape_order": 4906,
+  "events_without_tape_order": 696,
+  "tape_order_keys_not_in_daily_test_sample": 16,
+  "derived_sealed_share_without_tape_order": 0.7959770114942529,
+  "undetermined_in_test": {
+    "10": 15,
+    "50": 26,
+    "200": 24,
+    "1000": 23
+  },
+  "main_contract_market": {
+    "name": "szmain",
+    "kept": 54222,
+    "dropped_other_board": 66133,
+    "dropped_not_10pct_limit": 133
+  },
+  "fills_sha256": "cb77ba97ecc54f86e5d17a5db2cd6b55535fd4670c5b0aa9783f2ffcc2ff5734"
+}

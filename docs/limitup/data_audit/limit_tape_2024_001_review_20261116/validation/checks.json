@@ -1,0 +1,1777 @@
+{
+ "rules": "r4",
+ "stock_days": 11322,
+ "excluded": 903,
+ "failed_checks_raw": 643,
+ "failed_checks_eligible": 0,
+ "problems": [
+  {
+   "trade_date": "20240219",
+   "ts_code": "000628.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "001229.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002012.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002185.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002301.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002362.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002467.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240219",
+   "ts_code": "002899.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240808",
+   "ts_code": "000011.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240808",
+   "ts_code": "000404.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240808",
+   "ts_code": "000901.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240808",
+   "ts_code": "002491.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20240808",
+   "ts_code": "002651.SZ",
+   "excluded": true,
+   "problems": [
+    "negative quantity",
+    "F/C/X row refers to an order without an A row",
+    "F/C/X row precedes the A row of its order",
+    "limit_bid_qty differs from the sum of order remainders"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000001.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000007.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000010.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000021.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000025.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000027.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000034.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000036.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000050.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000058.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000065.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000066.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000069.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000301.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000415.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000532.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000539.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000547.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000568.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000571.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000581.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000590.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000592.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000629.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000632.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000633.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000651.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000657.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000659.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000672.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000683.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000697.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000709.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000713.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000718.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000725.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000738.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000751.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000756.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000768.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000776.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000777.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000788.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000793.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000803.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000812.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000818.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000820.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000828.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000831.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000833.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000837.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000838.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000858.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000898.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000900.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000901.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000910.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000917.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000919.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000921.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000923.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000928.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000930.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000932.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000936.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000948.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000951.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000953.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000959.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000969.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000981.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000997.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "000999.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001205.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001206.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001228.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001255.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001258.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001270.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001277.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001283.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001300.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001301.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001306.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001308.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001309.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001311.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001313.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001330.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001339.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001359.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001367.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001368.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001378.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001380.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001696.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "001896.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002006.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002008.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002010.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002012.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002015.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002021.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002022.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002025.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002026.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002030.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002031.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002035.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002042.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002048.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002049.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002050.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002053.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002061.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002062.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002064.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002065.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002068.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002069.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002072.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002073.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002075.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002077.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002080.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002081.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002082.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002084.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002085.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002088.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002090.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002094.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002095.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002097.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002098.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002099.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002105.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002106.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002107.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002108.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002109.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002110.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002115.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002116.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002120.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002121.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002122.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002125.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002127.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002130.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002131.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002132.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002135.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002137.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002138.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002139.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002140.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002142.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002144.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002145.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002146.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002148.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002149.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002150.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002151.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002152.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002154.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002156.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002157.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002158.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002160.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002161.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002164.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002165.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002166.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002167.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002169.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002170.SZ",
+   "excluded": true,
+   "problems": [
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002171.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002172.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002174.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002175.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002176.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002177.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002179.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  },
+  {
+   "trade_date": "20241008",
+   "ts_code": "002180.SZ",
+   "excluded": true,
+   "problems": [
+    "X row inside continuous trading",
+    "queue left at the close but close price is below the limit"
+   ]
+  }
+ ],
+ "fill_rate_by_latency": {
+  "10": {
+   "n": 8063,
+   "undetermined": 42,
+   "lower": 0.7462482946793997,
+   "upper": 0.751457273967506
+  },
+  "50": {
+   "n": 8063,
+   "undetermined": 37,
+   "lower": 0.7291330770184795,
+   "upper": 0.7337219397246683
+  },
+  "200": {
+   "n": 8063,
+   "undetermined": 47,
+   "lower": 0.7235520277812229,
+   "upper": 0.7293811236512464
+  },
+  "1000": {
+   "n": 8063,
+   "undetermined": 53,
+   "lower": 0.7123899293067096,
+   "upper": 0.7189631650750341
+  }
+ },
+ "fill_kind": {
+  "behind_filled": 23474,
+  "": 8599,
+  "undetermined": 133,
+  "undetermined_after_queue_empty": 46
+ }
+}

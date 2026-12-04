@@ -1,0 +1,19 @@
+{
+  "pid": 2828726,
+  "started_at_utc": "2026-11-17T08:38:59.979858+00:00",
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "-u",
+    "/tmp/recap_order_recheck_8512bff/experiments/limitup_loop/recheck_order.py",
+    "--runs",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001",
+    "--table",
+    "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+    "--cache",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_cache",
+    "--new-cache",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001_recheck/cache",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001_recheck/recheck.json"
+  ]
+}

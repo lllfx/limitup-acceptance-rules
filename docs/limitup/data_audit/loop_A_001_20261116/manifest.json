@@ -1,0 +1,86 @@
+{
+  "README.md": {
+    "bytes": 204,
+    "sha256": "d93a7f344b571ed3d341fbd04a4892609d52a96a431c88daae12e9e2b3675dc5"
+  },
+  "REPORT.md": {
+    "bytes": 6394,
+    "sha256": "b2a381e5b438bc8ee104ffe586e9a81230dfa338e7b57f2b3bd662bd43f15921"
+  },
+  "TERMINAL.md": {
+    "bytes": 909,
+    "sha256": "c1ac26eaa2de87ffd35f218822a27e128d9daab40287c8148bed8d2007e21586"
+  },
+  "api_response_001.json": {
+    "bytes": 3279,
+    "sha256": "a2b6b654e3548f364b07245d7f6ac094843b57b7b9a8a75731e3c5fef71250eb"
+  },
+  "api_response_002.json": {
+    "bytes": 3178,
+    "sha256": "1542022027bd2e24527b918655d168075b375278e123cb4f0dfd2a805bb929d9"
+  },
+  "api_response_003.json": {
+    "bytes": 5830,
+    "sha256": "37ce5aff946feca8a1ebddf70133be99852810172a79f73e8ae37fef6a3166f1"
+  },
+  "audit_loop_A_001.py": {
+    "bytes": 5335,
+    "sha256": "c9195306f085d37260694690e24032ad7e10c353a1790750131f3d48b23a1fa2"
+  },
+  "audit_summary.json": {
+    "bytes": 11400,
+    "sha256": "06f36c5817c8971efeb17f8ce95dbf662f5bb287e316b3c7efd61fb66440e041"
+  },
+  "budget_snapshot.json": {
+    "bytes": 65,
+    "sha256": "498ae2ca79c35c75855ee7b0372bf845a5ef0d5d0c77b63b4e85242686d29c34"
+  },
+  "execution.json": {
+    "bytes": 2960,
+    "sha256": "8607bc736e8e8eb1dc1f0e4875447a95f3a7162d3eaccbe2791e41c609059456"
+  },
+  "ledger.jsonl": {
+    "bytes": 36229,
+    "sha256": "6e3dfa8319e606d744c38e56d3642ce8875774241b8133e57ce36f1699368bbd"
+  },
+  "loop_A_runtime_001.py": {
+    "bytes": 5865,
+    "sha256": "f8330f23db718bbc12a072a2623747f20e839fbd285eedb0a10dfad7e4f75a7a"
+  },
+  "official_api_proxy_probe_001.json": {
+    "bytes": 392,
+    "sha256": "16d4dba3aab232e3718102e5c7c473a4a902b0bb4f802d0239223b7fd804441c"
+  },
+  "official_docs.json": {
+    "bytes": 11601,
+    "sha256": "fa59913d6cbdf1bc6347f4194f681baf506da46494e85e3a27d9b79a9019ddbc"
+  },
+  "official_pricing_public.html.gz": {
+    "bytes": 268207,
+    "sha256": "c89e49d7fdfc6c1d91dbf5107ee3de55b8c93a682f5f854494bffc20e31d453c"
+  },
+  "probe_loop_A_proxy_001.py": {
+    "bytes": 1609,
+    "sha256": "a055c4f53280ef08ab4c2cc353ed9ecfc6a357ff715cb8585acd9519c2937d15"
+  },
+  "report_loop_A_001.py": {
+    "bytes": 7117,
+    "sha256": "a44ddd9189236ece8321909d6cdd0dbcb33f6257fb9ac775f70eaa958d2c4e43"
+  },
+  "run_loop_A_001.py": {
+    "bytes": 4243,
+    "sha256": "6eb670eed078c745f1a0f06db984007b22741111887f5f74accf2c274db879a6"
+  },
+  "run_plan.json": {
+    "bytes": 2640,
+    "sha256": "fdcca6dc2e2e465aade25eb0e2a0dec6853e4e732ef02f536b069b9b6a35c09b"
+  },
+  "runtime_timings.jsonl": {
+    "bytes": 17682,
+    "sha256": "43978b740156ebf5de8427ee3986ab3e7f19cc213cffa1c79951df77ec2de66e"
+  },
+  "summary.json": {
+    "bytes": 579,
+    "sha256": "c11b7abf7e8d8c0b0d58dd0dbd8f0b8577c3936fd7732026e4b0d6ab1a0b108f"
+  }
+}

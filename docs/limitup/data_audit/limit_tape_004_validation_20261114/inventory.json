@@ -1,0 +1,18 @@
+{
+  "stock_days": 6059,
+  "dates": 242,
+  "min_date": "20230103",
+  "max_date": "20231229",
+  "exact_request_coverage": true,
+  "identity_and_prices_match": true,
+  "sizes": {
+    "day_count": 6059,
+    "day_bytes": 8527970,
+    "tape_count": 6059,
+    "tape_bytes": 1406802754
+  },
+  "seals": {
+    "has_seal": 5623,
+    "open_at_limit": 587
+  }
+}

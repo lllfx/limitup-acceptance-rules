@@ -1,0 +1,14 @@
+{
+  "two_years_ram_seconds": 9.813802672084421,
+  "cache_max_loss_diff_2023": 0.0,
+  "cache_max_loss_diff_2025": 0.0,
+  "old_seconds": [
+    10.55570908403024,
+    8.18088833708316
+  ],
+  "ram_seconds": [
+    10.917392284609377,
+    4.255001991055906
+  ],
+  "purpose": "same real root model, timing and cache refit only; no proposal choice or tuning"
+}

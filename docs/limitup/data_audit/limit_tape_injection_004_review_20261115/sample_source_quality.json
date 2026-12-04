@@ -1,0 +1,14 @@
+{
+  "stock_days": 200,
+  "qc_ok": 200,
+  "all_zero_diagnostic_fields": [
+    "src_dup_order_exact",
+    "src_dup_order_conflict",
+    "src_dup_deal_exact",
+    "src_dup_deal_conflict",
+    "ghost_dropped_orders",
+    "ghost_new_dropped",
+    "crossed_unrepaired"
+  ],
+  "dedupe_and_ghost_handling_not_exercised": true
+}

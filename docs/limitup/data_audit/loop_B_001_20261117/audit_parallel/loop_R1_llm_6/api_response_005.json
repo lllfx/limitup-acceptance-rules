@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7uDYQrUvJCJnpFMR1Jf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_timing\", \"rationale\": \"Time of first seal, time held and board openings describe intraday seal strength and have given consistent gains across rounds.\", \"features\": [{\"name\": \"first_secs\", \"expr\": \"first_secs\"}, {\"name\": \"seal_span\", \"expr\": \"last_secs - first_secs\"}, {\"name\": \"open_times\", \"expr\": \"open_times\"}]},\n{\"name\": \"limit_width_open\", \"rationale\": \"Limit width (10% vs 20% boards) and where the open sits within that range separate board types and gap strength.\", \"features\": [{\"name\": \"limit_width\", \"expr\": \"up_limit / pre_close - 1\"}, {\"name\": \"open_pos\", \"expr\": \"(open / pre_close - 1) / (up_limit / pre_close - 1)\"}, {\"name\": \"range_norm\", \"expr\": \"(high - low) / (up_limit - pre_close)\"}]},\n{\"name\": \"volume_surge\", \"rationale\": \"Day-t turnover relative to its own recent volume average marks unusual participation.\", \"features\": [{\"name\": \"to_vma5\", \"expr\": \"turnover_ratio * a_VMA5\"}, {\"name\": \"to_vma20\", \"expr\": \"turnover_ratio * a_VMA20\"}, {\"name\": \"vma_ratio\", \"expr\": \"a_VMA5 / (a_VMA20 + 0.0001)\"}]},\n{\"name\": \"late_seal_strength\", \"rationale\": \"A seal made late in the day or after board openings is weaker for the same seal size.\", \"features\": [{\"name\": \"seal_x_late\", \"expr\": \"fd_amount / float_mv * (54000 - last_secs)\"}, {\"name\": \"rank_last\", \"expr\": \"rank(last_secs)\"}, {\"name\": \"sealratio_per_open\", \"expr\": \"fd_amount / (amount * 1000) / (open_times + 1)\"}]},\n{\"name\": \"amount_rank\", \"rationale\": \"Cross-sectional rank of liquidity captures where today's capital is concentrating.\", \"features\": [{\"name\": \"rank_amount\", \"expr\": \"rank(amount)\"}, {\"name\": \"z_log_amount\", \"expr\": \"zscore(log(amount + 1))\"}, {\"name\": \"rank_amt_float\", \"expr\": \"rank(amount * 1000 / float_mv)\"}]},\n{\"name\": \"seal_rank_open\", \"rationale\": \"Seal strength relative to the day's peers and penalised by board openings.\", \"features\": [{\"name\": \"rank_seal_ratio\", \"expr\": \"rank(fd_amount / (amount * 1000))\"}, {\"name\": \"seal_float_per_open\", \"expr\": \"fd_amount / float_mv / (open_times + 1)\"}, {\"name\": \"rank_first_x_open\", \"expr\": \"rank(first_secs) * (open_times + 1)\"}]},\n{\"name\": \"height_vs_market\", \"rationale\": \"A stock's consecutive-board height relative to market breadth and break rate reflects the speculative climate.\", \"features\": [{\"name\": \"lt_x_break\", \"expr\": \"limit_times * mkt_break\"}, {\"name\": \"lt_rel_max\", \"expr\": \"limit_times / (dmax(limit_times) + 0.0)\"}, {\"name\": \"seal_x_break_prev\", \"expr\": \"fd_amount / float_mv * (1 - mkt_break_prev)\"}]},\n{\"name\": \"momentum_context\", \"rationale\": \"Prior run-up and position within the 60-day range indicate exhaustion versus breakout.\", \"features\": [{\"name\": \"roc20_x_lt\", \"expr\": \"a_ROC20 * limit_times\"}, {\"name\": \"rank_rsv60\", \"expr\": \"rank(a_RSV60)\"}, {\"name\": \"turnover_per_board\", \"expr\": \"turnover_ratio / limit_times\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 5097,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1268,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

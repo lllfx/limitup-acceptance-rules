@@ -1,0 +1,32 @@
+{
+ "task": "hold",
+ "model": "logit",
+ "root": "R2",
+ "perturbed_gains": [
+  2.3805365131157182e-05,
+  0.00012235943049806525,
+  -0.00010205638649924987,
+  -8.922298665181749e-05,
+  -0.00013072560595386675,
+  5.449813181506072e-05,
+  9.507858854659645e-05,
+  -0.00015924444854402366
+ ],
+ "sigma_p": 0.00010510276865325302,
+ "cells": {
+  "llm": {
+   "runs": 10,
+   "sigma0": 0.0,
+   "moved_registered": 10,
+   "moved_with_sigma_p": 10,
+   "ledger_disagrees": []
+  },
+  "random": {
+   "runs": 10,
+   "sigma0": 0.0,
+   "moved_registered": 4,
+   "moved_with_sigma_p": 4,
+   "ledger_disagrees": []
+  }
+ }
+}

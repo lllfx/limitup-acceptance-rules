@@ -1,0 +1,45 @@
+{
+  "rows": 120488,
+  "columns": 381,
+  "event_min_date": "20200102",
+  "event_max_date": "20251230",
+  "unique_date_code": true,
+  "sorted_date_code": true,
+  "no_dates_after_2025": true,
+  "readback_column_hash_mismatches": [
+    "industry",
+    "last_time",
+    "next_px_u"
+  ],
+  "readback_all": "dca1b666babd1bad8423d249b1fc95c31477baf56baf37ee371f6ab42df5435d",
+  "readback_annual_hashes_match": false,
+  "parquet_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+  "decision_order_vs_prior_diagnostic": {
+    "train": {
+      "current_rows": 69964,
+      "prior_rows": 69964,
+      "same_key_set": true,
+      "same_key_order": false
+    },
+    "test": {
+      "current_rows": 15310,
+      "prior_rows": 15310,
+      "same_key_set": true,
+      "same_key_order": true,
+      "max_abs_label_csv_roundtrip_diff": 9.974659986866641e-17
+    }
+  },
+  "serialization_diagnosis": {
+    "industry_and_last_time": "Missing objects read back as None; replacing with np.nan recovers original hashes.",
+    "next_px_u": "Object boolean column reads back as bool; casting to object recovers original hash. The dtype change also adds it to the script numeric-column selection.",
+    "restored_representation_all_columns_match": true,
+    "restored_representation_annual_hashes_match": true,
+    "hold_features_all_match": true,
+    "label_hashes_match": {
+      "cont": true,
+      "next_intraday": true,
+      "hold_ret": true
+    },
+    "original_artifacts_modified": false
+  }
+}

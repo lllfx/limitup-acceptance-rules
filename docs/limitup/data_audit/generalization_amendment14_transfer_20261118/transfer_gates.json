@@ -1,0 +1,29 @@
+{
+  "checked_utc": "2026-11-18T11:33:34.568739+00:00",
+  "diagnostics_already_pushed": {
+    "commit": "ff1477f3ba256d3c363b712533afa13c8428e43c",
+    "archive": "/tmp/recap_generalization_amendment14_results_001/docs/limitup/data_audit/generalization_amendment14_diagnostics_20261118",
+    "pushed_utc": "2026-11-18T11:33:34.562446+00:00"
+  },
+  "criteria_source": "GENERALIZATION_PLAN section 14 step 4",
+  "settings": {
+    "hold_logit": {
+      "direct_equals_cache_per_event": true,
+      "matrix_difference_at_most_1e_12": true,
+      "ledger_disagrees_empty_both_roots": true,
+      "eligible": true,
+      "max_direct_loss_difference": 0.0,
+      "max_matrix_difference": 7.105427357601002e-15,
+      "criteria_source": "GENERALIZATION_PLAN section 14 step 4; no transfer results inspected"
+    },
+    "hold_lgbm_cpu": {
+      "direct_equals_cache_per_event": true,
+      "matrix_difference_at_most_1e_12": true,
+      "ledger_disagrees_empty_both_roots": true,
+      "eligible": true,
+      "max_direct_loss_difference": 0.0,
+      "max_matrix_difference": 4.263256414560601e-14,
+      "criteria_source": "GENERALIZATION_PLAN section 14 step 4; no transfer results inspected"
+    }
+  }
+}

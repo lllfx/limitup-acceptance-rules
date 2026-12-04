@@ -1,0 +1,20 @@
+{
+  "not_committed_to_git": [
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/events_sealed_002/events_sealed.parquet",
+      "bytes": 211101574,
+      "sha256_from_builder": "4befd1e22508abf703279d396f05160ff7402f23f5cecf040e728433dc78f25e",
+      "identity_guard_passed": false
+    },
+    {
+      "path": "/workspace/public/paper3/data/raw_sealed_2026_001",
+      "original_download_preserved": true
+    },
+    {
+      "path": "/workspace/public/paper3/data/raw_sealed_2026_to_20261116_001",
+      "symlink_view_only": true
+    }
+  ],
+  "formal_evaluation_started": false,
+  "knowledge_probe_started": false
+}

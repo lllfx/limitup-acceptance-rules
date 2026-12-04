@@ -1,0 +1,6 @@
+claim,printed,exact_value,z_printed,z_exact,pooling,runs,source_file,json_field
+R1_naive_sealed_gain,0.0115,0.011485431216356328,7.4,7.419882996930072,"R1/LLM/naive, all runs",10,generalization_amendment15_mlp_transfer_20261118/transfer_hold_mlp.json,pooled/R1/llm/naive/all_runs/sealed/full/mean
+R1_naive_llm_minus_random,0.0093,0.009282459395764681,7.7,7.719420535131833,"R1/naive, all LLM minus all random runs",10 vs 10,generalization_amendment15_mlp_transfer_20261118/transfer_hold_mlp.json,contrasts/R1/naive/llm_minus_random/full/mean
+R2_F_sealed_gain,0.0016,0.0015974112889840903,1.4,1.4106671667352326,"R2/LLM/F, moved runs only",4,generalization_amendment15_mlp_transfer_20261118/transfer_hold_mlp.json,pooled/R2/llm/F/moved_runs/sealed/full/mean
+R2_F_promotion_gain,0.0086,0.008609674354278963,,,"R2/LLM/F, moved runs only",4,generalization_amendment15_mlp_transfer_20261118/transfer_hold_mlp.json,pooled/R2/llm/F/moved_runs/promo_gain_mean
+R1_naive_promotion_gain,0.0033,0.003277272201156771,,,"R1/LLM/naive, all runs",10,generalization_amendment15_mlp_transfer_20261118/transfer_hold_mlp.json,pooled/R1/llm/naive/all_runs/promo_gain_mean

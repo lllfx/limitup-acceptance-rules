@@ -1,0 +1,92 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 4,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is identical to an existing base column": 8,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "rank(a_VMA10)",
+  "a_LOW0/dmean(a_LOW0)",
+  "rank(a_RSQR20)-rank(a_IMAX10)",
+  "open_times",
+  "a_IMIN20-low",
+  "a_RANK5/dmean(a_RANK5)",
+  "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+  "(a_CNTP5-a_STD30)/a_VSTD10",
+  "float_mv/a_IMAX10",
+  "a_CORR5/dmean(a_CORR5)",
+  "a_BETA5-a_KUP2",
+  "rank(n_sealed_before)",
+  "rank(a_BETA5)",
+  "limit_times-a_IMXD5"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 576.1815984249115,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "rank(a_VMA10)",
+    "a_LOW0/dmean(a_LOW0)",
+    "rank(a_RSQR20)-rank(a_IMAX10)",
+    "open_times",
+    "a_IMIN20-low",
+    "a_RANK5/dmean(a_RANK5)",
+    "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)"
+   ],
+   "promo_gain_over_root": 0.002705325574948155
+  },
+  "naive": {
+   "features": [
+    "rank(a_VMA10)",
+    "a_LOW0/dmean(a_LOW0)",
+    "rank(a_RSQR20)-rank(a_IMAX10)",
+    "open_times",
+    "a_IMIN20-low",
+    "a_RANK5/dmean(a_RANK5)",
+    "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+    "(a_CNTP5-a_STD30)/a_VSTD10",
+    "float_mv/a_IMAX10",
+    "a_CORR5/dmean(a_CORR5)",
+    "a_BETA5-a_KUP2",
+    "rank(n_sealed_before)",
+    "rank(a_BETA5)",
+    "limit_times-a_IMXD5"
+   ],
+   "promo_gain_over_root": 0.006218462519608972
+  },
+  "ttest": {
+   "features": [
+    "rank(a_VMA10)",
+    "a_LOW0/dmean(a_LOW0)",
+    "rank(a_RSQR20)-rank(a_IMAX10)",
+    "open_times",
+    "a_IMIN20-low"
+   ],
+   "promo_gain_over_root": 0.0025644135941404315
+  },
+  "sign": {
+   "features": [
+    "rank(a_VMA10)",
+    "a_LOW0/dmean(a_LOW0)",
+    "rank(a_RSQR20)-rank(a_IMAX10)",
+    "open_times",
+    "a_IMIN20-low",
+    "a_RANK5/dmean(a_RANK5)",
+    "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+    "(a_CNTP5-a_STD30)/a_VSTD10",
+    "float_mv/a_IMAX10",
+    "a_CORR5/dmean(a_CORR5)",
+    "a_BETA5-a_KUP2",
+    "rank(n_sealed_before)",
+    "rank(a_BETA5)"
+   ],
+   "promo_gain_over_root": 0.005118810614920385
+  }
+ }
+}

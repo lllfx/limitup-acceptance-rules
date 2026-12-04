@@ -1,0 +1,32 @@
+{
+  "source_commit": "8512bffabc3f2f04c8beeacc7606fe9ba079198c",
+  "started_at_utc": "2026-11-17T08:37:21.045538+00:00",
+  "purpose": "Registered order-cache sensitivity recheck along recorded paths",
+  "no_llm_calls": true,
+  "no_2026_market_data": true,
+  "promotion_access": "Verification/sensitivity recheck only; no new proposals",
+  "execution": "B/C parallel; unchanged script defaults; original inputs preserved",
+  "stages": {
+    "B": {
+      "root": "R1",
+      "new_directory": "/workspace/public/paper3/limitup_pilot/loop_B_001_recheck",
+      "ordered_models_to_refit": 4,
+      "expected_cache_files": 12,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T08:40:54.312595+00:00"
+    },
+    "C": {
+      "root": "R2",
+      "new_directory": "/workspace/public/paper3/limitup_pilot/loop_C_001_recheck",
+      "ordered_models_to_refit": 17,
+      "expected_cache_files": 51,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T08:44:43.321195+00:00"
+    }
+  },
+  "original_input_files": 5165,
+  "original_inputs_unchanged": true,
+  "changed_inputs": [],
+  "seconds": 443.09583464218304,
+  "finished_at_utc": "2026-11-17T08:44:44.141373+00:00"
+}

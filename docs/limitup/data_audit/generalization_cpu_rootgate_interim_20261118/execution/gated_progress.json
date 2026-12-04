@@ -1,0 +1,86 @@
+{
+  "at_utc": "2026-11-18T05:36:17.402232+00:00",
+  "status": "running",
+  "completed_random": 70,
+  "planned_random": 80,
+  "eligible_settings": [
+    "hold_lgbm_cpu",
+    "hold_logit",
+    "hold_mlp",
+    "seal_hgb"
+  ],
+  "blocked_settings": [],
+  "voided_setting": "hold_lgbm",
+  "queues": [
+    {
+      "queue": "hold_lgbm_cpu/R1",
+      "complete_runs": 6,
+      "recorded_proposals": 320,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "hold_lgbm_cpu/R2",
+      "complete_runs": 6,
+      "recorded_proposals": 304,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "hold_logit/R1",
+      "complete_runs": 10,
+      "recorded_proposals": 480,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "hold_logit/R2",
+      "complete_runs": 10,
+      "recorded_proposals": 480,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "hold_mlp/R1",
+      "complete_runs": 9,
+      "recorded_proposals": 432,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "hold_mlp/R2",
+      "complete_runs": 9,
+      "recorded_proposals": 440,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "seal_hgb/R1",
+      "complete_runs": 10,
+      "recorded_proposals": 480,
+      "planned_proposals": 480,
+      "gate": "passed"
+    },
+    {
+      "queue": "seal_hgb/R2",
+      "complete_runs": 10,
+      "recorded_proposals": 480,
+      "planned_proposals": 480,
+      "gate": "passed"
+    }
+  ],
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "forbidden_gpus": [
+    5,
+    6,
+    7
+  ],
+  "source_commit": "c9ea23e",
+  "llm": "paused at original first-call validity gate"
+}

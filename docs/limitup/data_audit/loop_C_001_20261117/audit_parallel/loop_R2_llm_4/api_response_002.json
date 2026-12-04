@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7y2r9NBFexVfBnjW6z6",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_rank_within_streak\", \"rationale\": \"Seal strength judged against peers at the same board height may separate leaders from followers better than raw seal strength.\", \"features\": [{\"name\": \"fdcap_minus_dmean\", \"expr\": \"fd_to_cap - dmean(fd_to_cap)\"}, {\"name\": \"fdcap_x_streak\", \"expr\": \"rank(fd_to_cap) * streak\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"One-price limit-up boards (open equals high equals low) behave very differently and are only partly captured by existing columns.\", \"features\": [{\"name\": \"one_word\", \"expr\": \"(low >= up_limit * 0.999) * (open >= up_limit * 0.999)\"}, {\"name\": \"open_to_limit\", \"expr\": \"open / up_limit - 1\"}]},\n{\"name\": \"turnover_relative_history\", \"rationale\": \"Turnover expansion versus the 20-day average, scaled by float cap, signals distribution or accumulation.\", \"features\": [{\"name\": \"amt_vs_hist\", \"expr\": \"log(amount * 1000 + 1) - log_amt20\"}, {\"name\": \"rank_amt_vs_hist\", \"expr\": \"rank(log(amount * 1000 + 1) - log_amt20)\"}]},\n{\"name\": \"market_sentiment_change\", \"rationale\": \"Day-over-day change in the board-break rate captures sentiment momentum relevant to next-day follow-through.\", \"features\": [{\"name\": \"break_delta\", \"expr\": \"mkt_break - mkt_break_prev\"}, {\"name\": \"u_ratio\", \"expr\": \"mkt_u / (mkt_u_prev + 1)\"}]},\n{\"name\": \"first_seal_relative\", \"rationale\": \"Early sealing relative to the day's other boards indicates leadership.\", \"features\": [{\"name\": \"rank_first_secs\", \"expr\": \"rank(first_secs)\"}, {\"name\": \"first_minus_dmin\", \"expr\": \"first_secs - dmin(first_secs)\"}]},\n{\"name\": \"cap_relative_day\", \"rationale\": \"Small caps relative to the day's limit-up pool attract more speculative follow-through.\", \"features\": [{\"name\": \"rank_cap\", \"expr\": \"rank(log_float_cap)\"}, {\"name\": \"cap_x_streak\", \"expr\": \"log_float_cap * streak\"}]},\n{\"name\": \"streak_progression\", \"rationale\": \"Whether today extended a streak or started a new one, and the vendor's limit_times count, distinguish relay boards.\", \"features\": [{\"name\": \"streak_jump\", \"expr\": \"streak - prev_streak\"}, {\"name\": \"limit_times_gap\", \"expr\": \"limit_times - streak\"}]},\n{\"name\": \"seal_intensity_open_times\", \"rationale\": \"Seal strength discounted by board openings captures how solid the close is.\", \"features\": [{\"name\": \"fd_per_open\", \"expr\": \"fd_to_amount / (open_times + 1)\"}, {\"name\": \"zs_fdcap\", \"expr\": \"zscore(slog(fd_to_cap))\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3252,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1035,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

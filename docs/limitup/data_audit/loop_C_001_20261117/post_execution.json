@@ -1,0 +1,29 @@
+{
+  "commands": [
+    {
+      "label": "summary",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/summarize.py",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "R2"
+      ],
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:59:38.484601+00:00",
+      "seconds": 0.054418247658759356
+    },
+    {
+      "label": "headroom",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/headroom.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache"
+      ],
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:59:38.539036+00:00",
+      "seconds": 18.669033255893737
+    }
+  ],
+  "finished_at_utc": "2026-11-17T06:59:57.208082+00:00"
+}

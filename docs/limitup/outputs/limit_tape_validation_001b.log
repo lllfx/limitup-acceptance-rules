@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3802, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 138, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 165, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5745, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 5753, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'upper'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/public/paper3/Recap/experiments/limitup_tick/limit_tape.py", line 150, in <module>
+    main()
+  File "/workspace/public/paper3/Recap/experiments/limitup_tick/limit_tape.py", line 130, in main
+    bad = check_tape(tape, day)
+  File "/workspace/public/paper3/Recap/experiments/limitup_tick/limit_tape.py", line 71, in check_tape
+    if end > 0 and int(day["close_px"]) != int(day["upper"]):
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/series.py", line 981, in __getitem__
+    return self._get_value(key)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/series.py", line 1089, in _get_value
+    loc = self.index.get_loc(label)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/indexes/base.py", line 3804, in get_loc
+    raise KeyError(key) from err
+KeyError: 'upper'

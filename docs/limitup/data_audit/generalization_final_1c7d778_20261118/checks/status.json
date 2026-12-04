@@ -1,0 +1,66 @@
+{
+  "started_utc": "2026-11-18T09:03:45.678655+00:00",
+  "steps": [
+    {
+      "name": "summary_hold_logit_R1",
+      "args": [
+        "summarize.py",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit",
+        "R1"
+      ],
+      "started_utc": "2026-11-18T09:03:45.682135+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T09:03:47.730439+00:00"
+    },
+    {
+      "name": "summary_hold_logit_R2",
+      "args": [
+        "summarize.py",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit",
+        "R2"
+      ],
+      "started_utc": "2026-11-18T09:03:47.730958+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T09:03:49.796018+00:00"
+    },
+    {
+      "name": "headroom_hold_logit",
+      "args": [
+        "headroom.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "hold",
+        "logit"
+      ],
+      "started_utc": "2026-11-18T09:03:49.796498+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T09:03:52.915917+00:00"
+    },
+    {
+      "name": "audit_hold_logit",
+      "args": [
+        "audit_loop.py",
+        "--runs",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "--ordered-ids",
+        "--task",
+        "hold",
+        "--fit",
+        "logit",
+        "--refit",
+        "6"
+      ],
+      "started_utc": "2026-11-18T09:03:52.916767+00:00",
+      "exitcode": 1,
+      "ended_utc": "2026-11-18T09:07:17.207456+00:00"
+    }
+  ],
+  "source_commit": "1c7d778",
+  "status": "stopped_at_check",
+  "error_type": "RuntimeError",
+  "stopped_utc": "2026-11-18T09:07:17.208201+00:00"
+}

@@ -1,0 +1,94 @@
+joblib.externals.loky.process_executor._RemoteTraceback:
+"""
+joblib.externals.loky.process_executor._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/_parallel_backends.py", line 273, in _wrap_func_call
+    return func()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 589, in __call__
+    return [func(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 589, in <listcomp>
+    return [func(*args, **kwargs)
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/core.py", line 104, in _fit
+    p = fit_mlp((A - mu) / sd, y, (B - mu) / sd, seed, root)
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/gpu_models.py", line 144, in fit_mlp
+    step(X[idx],target[idx])
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/gpu_models.py", line 124, in step
+    loss=criterion(model(batch_x),batch_y)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/container.py", line 215, in forward
+    input = module(input)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: CUDA error: operation not permitted when stream is capturing
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 463, in _process_worker
+    r = call_item()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 589, in __call__
+    return [func(*args, **kwargs)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 589, in <listcomp>
+    return [func(*args, **kwargs)
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/sealed_eval.py", line 117, in losses
+    ps = Parallel(n_jobs=5)(delayed(core._fit)(X[tr], y[tr], X[te], s, args.fit, root) for s in seeds)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1952, in __call__
+    return output if self.return_generator else list(output)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1595, in _get_outputs
+    yield from self._retrieve()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1699, in _retrieve
+    self._raise_error_fast()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1734, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 736, in get_result
+    return self._return_or_raise()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 754, in _return_or_raise
+    raise self._result
+RuntimeError: CUDA error: operation not permitted when stream is capturing
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/sealed_eval.py", line 185, in <module>
+    main()
+  File "/tmp/recap_generalization_checks_3b53317/experiments/limitup_loop/sealed_eval.py", line 125, in main
+    out_l = Parallel(n_jobs=max(1, args.n_jobs // 5))(delayed(losses)(root, h) for root, h in keys)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1952, in __call__
+    return output if self.return_generator else list(output)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1595, in _get_outputs
+    yield from self._retrieve()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1699, in _retrieve
+    self._raise_error_fast()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 1734, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 736, in get_result
+    return self._return_or_raise()
+  File "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/parallel.py", line 754, in _return_or_raise
+    raise self._result
+RuntimeError: CUDA error: operation not permitted when stream is capturing
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/joblib/externals/loky/backend/resource_tracker.py:314: UserWarning: resource_tracker: There appear to be 4 leaked semlock objects to clean up at shutdown
+  warnings.warn(

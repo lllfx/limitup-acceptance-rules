@@ -1,0 +1,65 @@
+{
+  "checks": {
+    "request_unique": true,
+    "days_unique": true,
+    "excluded_unique": true,
+    "only_2025": true,
+    "all_produced_requested": true,
+    "physical_day_keys_match": true,
+    "all_tape_pairs_present": true,
+    "isolation_exact_frozen_rule": true,
+    "isolations_all_produced": true,
+    "missing_exact_source_unusable_dates": true,
+    "no_partial_production_on_unusable_dates": true,
+    "request_count_matches_manifest": true,
+    "produced_count_matches_manifest": true,
+    "missing_count_matches_manifest": true
+  },
+  "requested": 9889,
+  "produced": 9843,
+  "source_unusable": 46,
+  "excluded": 644,
+  "eligible": 9199,
+  "qc": {
+    "ok": 9200,
+    "bad": 643
+  },
+  "total_attrition_requested": 0.069774496915765,
+  "isolation_rate_produced": 0.06542720715229097,
+  "no_seal_record_qc_ok": 2,
+  "source_unusable_by_date": {
+    "20250307": 46
+  },
+  "excluded_by_date": {
+    "20251010": 29,
+    "20250813": 49,
+    "20250828": 34,
+    "20250529": 49,
+    "20250829": 22,
+    "20250930": 33,
+    "20251215": 46,
+    "20250818": 65,
+    "20250730": 12,
+    "20250429": 27,
+    "20250822": 31,
+    "20251017": 31,
+    "20250827": 35,
+    "20250909": 31,
+    "20251217": 37,
+    "20250612": 20,
+    "20250801": 29,
+    "20250904": 10,
+    "20250911": 26,
+    "20250428": 28
+  },
+  "input_metadata_sha256": {
+    "/workspace/public/paper3/limitup_pilot/tick_export_2024_2025_001/request_2025.csv": "780de4d1e8215d27b5a68da8db5c0069b80a45de61a1d7504d0a8d6210b2f3d2",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/days_2025.csv": "f02c27f41787a0688a80998acdcc0e95749f3c9f59e388a3a98f9fa79d36c5ce",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/manifest_2025.json": "f0a75455f85398f6b40af8f2a95fefa0c6ab1adb3cf3e0dcd8f3182a42f1ae49",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/excluded_stock_days_2025.csv": "6354faf97df61ad4f3eab810c8c15834719dc2f4e32f35a92211828f3e427cfe"
+  },
+  "cpp_current_commit": "a6b21c8fb64c64dbad02167e34d51267cb384552",
+  "input_files": 19686,
+  "input_bytes": 3187368112,
+  "input_tapes_manifest_sha256": "a6d3c79235b4346d6dad581a741a6139d858ac083af3bf54d3455c701c495092"
+}

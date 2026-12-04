@@ -1,0 +1,1 @@
+Ordinary CUDA learning/cache/device tests: 5 passed. Same-seed LightGBM max loss difference: 2.2601233107266694e-09; PyTorch: 0. CUDA repetition is measured, not asserted deterministic. Formal refit audit tolerance stays 1e-9.

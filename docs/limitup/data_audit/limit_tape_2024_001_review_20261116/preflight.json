@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "request_unique": true,
+    "days_unique": true,
+    "excluded_unique": true,
+    "only_2024": true,
+    "all_produced_requested": true,
+    "physical_day_keys_match": true,
+    "all_tape_pairs_present": true,
+    "isolation_exact_frozen_rule": true,
+    "isolations_all_produced": true,
+    "missing_exact_source_unusable_dates": true,
+    "no_partial_production_on_unusable_dates": true,
+    "request_count_matches_manifest": true,
+    "produced_count_matches_manifest": true,
+    "missing_count_matches_manifest": true
+  },
+  "requested": 12102,
+  "produced": 11322,
+  "source_unusable": 780,
+  "excluded": 903,
+  "eligible": 10419,
+  "qc": {
+    "ok": 10419,
+    "bad": 903
+  },
+  "total_attrition_requested": 0.139067922657412,
+  "isolation_rate_produced": 0.07975622681505035,
+  "no_seal_record_qc_ok": 10,
+  "source_unusable_by_date": {
+    "20240206": 184,
+    "20241206": 90,
+    "20240208": 360,
+    "20240617": 20,
+    "20241205": 82,
+    "20240228": 44
+  },
+  "excluded_by_date": {
+    "20241008": 661,
+    "20240219": 143,
+    "20241119": 71,
+    "20240808": 28
+  },
+  "input_metadata_sha256": {
+    "/workspace/public/paper3/limitup_pilot/tick_export_2024_2025_001/request_2024.csv": "7dbd6cee60010ea8a81acba47b2e187da9ac33bc15930ade2e6d97768df517fe",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2024_001/days_2024.csv": "4ff61728bc907ecff7925d350f157566a941a650f25426838c901823d2a24585",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2024_001/manifest_2024.json": "c3d2769ae6e1bae4c0ea395896dbde51ac122d30eb684b1843177b15c485a379",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2024_001/excluded_stock_days_2024.csv": "f27573dd83e3085a72b50f54fa46f3589d58b36189dee5dbed0121b70261ae74"
+  },
+  "cpp_current_commit": "e5f61929d10cd599a8991e3c4c21e6b451757fa9",
+  "input_files": 22644,
+  "input_bytes": 2807368080,
+  "input_tapes_manifest_sha256": "5e331c2ac0ba226b0e0d32562216407e4479b314e124fb9297e022e9c46e356b"
+}

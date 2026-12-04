@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-17T15:08:19.171495+00:00",
+  "status": "running",
+  "jobs": {
+    "calib_R1": {
+      "pid": 2847153,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.171894+00:00"
+    },
+    "calib_R2": {
+      "pid": 2847154,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.172391+00:00"
+    },
+    "planted_R1_00": {
+      "pid": 2847155,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.173049+00:00"
+    },
+    "planted_R1_10": {
+      "pid": 2847156,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.173585+00:00"
+    },
+    "planted_R1_20": {
+      "pid": 2847157,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.174874+00:00"
+    },
+    "planted_R2_00": {
+      "pid": 2847160,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.175513+00:00"
+    },
+    "planted_R2_10": {
+      "pid": 2847161,
+      "status": "failed",
+      "started_utc": "2026-11-17T15:08:19.176159+00:00",
+      "exitcode": 1,
+      "ended_utc": "2026-11-17T15:11:39.357369+00:00"
+    },
+    "planted_R2_20": {
+      "pid": 2847165,
+      "status": "running",
+      "started_utc": "2026-11-17T15:08:19.177415+00:00"
+    }
+  }
+}

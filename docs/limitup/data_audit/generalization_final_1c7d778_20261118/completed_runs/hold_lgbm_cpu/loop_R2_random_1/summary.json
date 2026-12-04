@@ -1,0 +1,55 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 7,
+  "duplicate of a feature already in the model or in this proposal": 1
+ },
+ "head": [
+  "pre_close/dmean(pre_close)",
+  "a_SUMD20/dmean(a_SUMD20)",
+  "rank(a_RSQR30)-rank(a_CNTD30)",
+  "rank(a_CORR5)",
+  "(a_ROC20-up_limit)/a_QTLD20"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 848.4356508255005,
+ "sigma0": 0.0001562924396025595,
+ "deployed": {
+  "F": {
+   "features": [
+    "pre_close/dmean(pre_close)",
+    "a_SUMD20/dmean(a_SUMD20)"
+   ],
+   "promo_gain_over_root": 0.0016097566246638469
+  },
+  "naive": {
+   "features": [
+    "pre_close/dmean(pre_close)",
+    "a_SUMD20/dmean(a_SUMD20)"
+   ],
+   "promo_gain_over_root": 0.0016097566246638469
+  },
+  "ttest": {
+   "features": [
+    "pre_close/dmean(pre_close)",
+    "a_SUMD20/dmean(a_SUMD20)"
+   ],
+   "promo_gain_over_root": 0.0016097566246638469
+  },
+  "sign": {
+   "features": [
+    "pre_close/dmean(pre_close)",
+    "a_SUMD20/dmean(a_SUMD20)",
+    "rank(a_RSQR30)-rank(a_CNTD30)",
+    "rank(a_CORR5)"
+   ],
+   "promo_gain_over_root": 0.0014023790594416576
+  }
+ }
+}

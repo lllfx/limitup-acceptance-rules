@@ -1,0 +1,228 @@
+{
+  "state": "completed",
+  "updated_at_utc": "2026-11-17T05:12:25.615241+00:00",
+  "completed_runs": 20,
+  "planned_runs": 20,
+  "random_completed": 10,
+  "llm_completed": 10,
+  "completed": [
+    {
+      "run": "loop_R1_llm_0",
+      "proposer": "llm",
+      "run_id": 0,
+      "seconds": 915.8500800132751,
+      "valid": 46,
+      "returned": 48,
+      "usd": 0.26007199999999997
+    },
+    {
+      "run": "loop_R1_llm_1",
+      "proposer": "llm",
+      "run_id": 1,
+      "seconds": 994.6915416717529,
+      "valid": 45,
+      "returned": 48,
+      "usd": 0.26626
+    },
+    {
+      "run": "loop_R1_llm_2",
+      "proposer": "llm",
+      "run_id": 2,
+      "seconds": 989.6804614067078,
+      "valid": 47,
+      "returned": 48,
+      "usd": 0.25098800000000004
+    },
+    {
+      "run": "loop_R1_llm_3",
+      "proposer": "llm",
+      "run_id": 3,
+      "seconds": 885.6158490180969,
+      "valid": 45,
+      "returned": 48,
+      "usd": 0.27106399999999997
+    },
+    {
+      "run": "loop_R1_llm_4",
+      "proposer": "llm",
+      "run_id": 4,
+      "seconds": 893.2823848724365,
+      "valid": 45,
+      "returned": 48,
+      "usd": 0.256344
+    },
+    {
+      "run": "loop_R1_llm_5",
+      "proposer": "llm",
+      "run_id": 5,
+      "seconds": 1135.2937681674957,
+      "valid": 47,
+      "returned": 48,
+      "usd": 0.268548
+    },
+    {
+      "run": "loop_R1_llm_6",
+      "proposer": "llm",
+      "run_id": 6,
+      "seconds": 1032.9839897155762,
+      "valid": 46,
+      "returned": 48,
+      "usd": 0.271812
+    },
+    {
+      "run": "loop_R1_llm_7",
+      "proposer": "llm",
+      "run_id": 7,
+      "seconds": 900.2865903377533,
+      "valid": 46,
+      "returned": 48,
+      "usd": 0.260776
+    },
+    {
+      "run": "loop_R1_llm_8",
+      "proposer": "llm",
+      "run_id": 8,
+      "seconds": 1061.1375272274017,
+      "valid": 47,
+      "returned": 48,
+      "usd": 0.22228
+    },
+    {
+      "run": "loop_R1_llm_9",
+      "proposer": "llm",
+      "run_id": 9,
+      "seconds": 961.621119260788,
+      "valid": 46,
+      "returned": 48,
+      "usd": 0.26538399999999995
+    },
+    {
+      "run": "loop_R1_random_0",
+      "proposer": "random",
+      "run_id": 0,
+      "seconds": 683.927458524704,
+      "valid": 35,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_1",
+      "proposer": "random",
+      "run_id": 1,
+      "seconds": 582.068204164505,
+      "valid": 39,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_2",
+      "proposer": "random",
+      "run_id": 2,
+      "seconds": 592.9004254341125,
+      "valid": 40,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_3",
+      "proposer": "random",
+      "run_id": 3,
+      "seconds": 528.9143481254578,
+      "valid": 34,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_4",
+      "proposer": "random",
+      "run_id": 4,
+      "seconds": 576.1815984249115,
+      "valid": 39,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_5",
+      "proposer": "random",
+      "run_id": 5,
+      "seconds": 609.1485896110535,
+      "valid": 41,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_6",
+      "proposer": "random",
+      "run_id": 6,
+      "seconds": 572.2547686100006,
+      "valid": 39,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_7",
+      "proposer": "random",
+      "run_id": 7,
+      "seconds": 604.0949213504791,
+      "valid": 40,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_8",
+      "proposer": "random",
+      "run_id": 8,
+      "seconds": 567.994687795639,
+      "valid": 38,
+      "returned": 48,
+      "usd": 0.0
+    },
+    {
+      "run": "loop_R1_random_9",
+      "proposer": "random",
+      "run_id": 9,
+      "seconds": 647.0742332935333,
+      "valid": 37,
+      "returned": 48,
+      "usd": 0.0
+    }
+  ],
+  "active": [],
+  "budgets": {
+    "loop_budget_lane_0.json": {
+      "usd": 1.048384,
+      "calls": 24,
+      "in": 95906,
+      "out": 33238
+    },
+    "loop_budget_lane_4.json": {
+      "usd": 0.7967040000000001,
+      "calls": 18,
+      "in": 73191,
+      "out": 25197
+    },
+    "loop_budget_lane_7.json": {
+      "usd": 0.7484399999999999,
+      "calls": 18,
+      "in": 70650,
+      "out": 23292
+    }
+  },
+  "stage_B_usd": 2.593528,
+  "combined_stage_A_B_usd": 2.704004,
+  "lanes": {
+    "a": {
+      "pid": 2794700,
+      "returncode": 0
+    },
+    "b": {
+      "pid": 2794701,
+      "returncode": 0
+    },
+    "c": {
+      "pid": 2794702,
+      "returncode": 0
+    }
+  },
+  "original_driver_execution_exists": true
+}

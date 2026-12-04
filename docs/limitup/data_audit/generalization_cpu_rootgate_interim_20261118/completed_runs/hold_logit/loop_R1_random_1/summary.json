@@ -1,0 +1,101 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 7,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "rank(a_MAX10)-rank(mkt_break_prev)",
+  "zscore(total_mv)",
+  "a_QTLD60/mkt_break",
+  "zscore(last_secs)",
+  "rank(a_CNTP60)",
+  "zscore(high)",
+  "(a_ROC10-a_IMIN30)/a_QTLD5",
+  "a_ROC20-a_MAX5",
+  "a_MAX20*a_SUMN10",
+  "a_CNTD10*a_KSFT2",
+  "a_MIN20-limit_times",
+  "(a_BETA60-total_mv)/a_CORD10",
+  "rank(a_CORR5)-rank(a_IMAX30)",
+  "a_MAX60-a_VSUMN5",
+  "where(a_KMID2>dmean(a_KMID2),open,0)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 472.62357354164124,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "rank(a_CNTP60)",
+    "zscore(high)",
+    "(a_ROC10-a_IMIN30)/a_QTLD5",
+    "a_ROC20-a_MAX5",
+    "a_MAX20*a_SUMN10",
+    "a_CNTD10*a_KSFT2",
+    "a_MIN20-limit_times",
+    "(a_BETA60-total_mv)/a_CORD10"
+   ],
+   "promo_gain_over_root": 0.006621415239026014
+  },
+  "naive": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "rank(a_CNTP60)",
+    "zscore(high)",
+    "(a_ROC10-a_IMIN30)/a_QTLD5",
+    "a_ROC20-a_MAX5",
+    "a_MAX20*a_SUMN10",
+    "a_CNTD10*a_KSFT2",
+    "a_MIN20-limit_times",
+    "(a_BETA60-total_mv)/a_CORD10",
+    "rank(a_CORR5)-rank(a_IMAX30)",
+    "a_MAX60-a_VSUMN5",
+    "where(a_KMID2>dmean(a_KMID2),open,0)"
+   ],
+   "promo_gain_over_root": 0.007629444437718337
+  },
+  "ttest": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "rank(a_CNTP60)",
+    "zscore(high)",
+    "(a_ROC10-a_IMIN30)/a_QTLD5"
+   ],
+   "promo_gain_over_root": 0.004978702107778031
+  },
+  "sign": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "rank(a_CNTP60)",
+    "zscore(high)",
+    "(a_ROC10-a_IMIN30)/a_QTLD5",
+    "a_ROC20-a_MAX5",
+    "a_MAX20*a_SUMN10",
+    "a_CNTD10*a_KSFT2",
+    "a_MIN20-limit_times",
+    "(a_BETA60-total_mv)/a_CORD10"
+   ],
+   "promo_gain_over_root": 0.006621415239026014
+  }
+ }
+}

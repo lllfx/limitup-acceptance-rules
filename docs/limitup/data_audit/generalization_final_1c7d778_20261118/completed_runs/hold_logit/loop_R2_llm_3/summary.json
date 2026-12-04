@@ -1,0 +1,90 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 3,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 2,
+  "invalid expression": 1,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "slog(fd_to_cap*1000)",
+  "slog(fd_to_amount)",
+  "streak >= dmax(streak)",
+  "log(1+streak) - dmean(log(1+streak))",
+  "slog((close - amount*10/vol)/pre_close*100)",
+  "log(close)",
+  "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+  "rank(fd_to_cap) * log(1+streak)",
+  "(up_limit/pre_close - 1) < 0.06",
+  "up_limit/pre_close - 1",
+  "log_float_cap - dmean(log_float_cap)",
+  "log_float_cap * log(1+streak)"
+ ],
+ "spend_usd": 0.307824,
+ "seconds": 426.13386726379395,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "streak >= dmax(streak)",
+    "log(1+streak) - dmean(log(1+streak))",
+    "slog((close - amount*10/vol)/pre_close*100)",
+    "log(close)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "rank(fd_to_cap) * log(1+streak)"
+   ],
+   "promo_gain_over_root": 0.010514697980059797
+  },
+  "naive": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "streak >= dmax(streak)",
+    "log(1+streak) - dmean(log(1+streak))",
+    "slog((close - amount*10/vol)/pre_close*100)",
+    "log(close)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "rank(fd_to_cap) * log(1+streak)",
+    "(up_limit/pre_close - 1) < 0.06",
+    "up_limit/pre_close - 1"
+   ],
+   "promo_gain_over_root": 0.010901613457433719
+  },
+  "ttest": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "streak >= dmax(streak)",
+    "log(1+streak) - dmean(log(1+streak))",
+    "slog((close - amount*10/vol)/pre_close*100)",
+    "log(close)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "rank(fd_to_cap) * log(1+streak)"
+   ],
+   "promo_gain_over_root": 0.010514697980059797
+  },
+  "sign": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "streak >= dmax(streak)",
+    "log(1+streak) - dmean(log(1+streak))",
+    "slog((close - amount*10/vol)/pre_close*100)",
+    "log(close)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "rank(fd_to_cap) * log(1+streak)",
+    "(up_limit/pre_close - 1) < 0.06",
+    "up_limit/pre_close - 1",
+    "log_float_cap - dmean(log_float_cap)",
+    "log_float_cap * log(1+streak)"
+   ],
+   "promo_gain_over_root": 0.009515189000416126
+  }
+ }
+}

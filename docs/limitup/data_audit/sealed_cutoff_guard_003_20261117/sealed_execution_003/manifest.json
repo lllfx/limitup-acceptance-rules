@@ -1,0 +1,119 @@
+{
+  "source_commit": "28301473acd41adeac256025e09cf753ce9d13cf",
+  "formal_evaluation_started": false,
+  "proposed_fix_applied": false,
+  "files": {
+    "CUTOFF_AMENDMENT.json": {
+      "sha256": "f8ebbefaa17eed9505b2fad8309a5b64097f295b0138038f85516a51b21e5236",
+      "bytes": 1192
+    },
+    "REPORT.md": {
+      "sha256": "c1692dc21c3243aeea29d3c988cdf865db64589ec11def800478f702d48af71d",
+      "bytes": 5531
+    },
+    "cutoff_preparation_driver.py": {
+      "sha256": "b81d12b581e85de7c0a9ff45ef8a910d863dfe026ad10307ec422df716a4dce5",
+      "bytes": 2608
+    },
+    "development_guard_diagnosis.json": {
+      "sha256": "5a7615c5446a02b14b460fa7100c03574858cb69e60b36c823053a52194a7c87",
+      "bytes": 9417
+    },
+    "development_guard_diagnosis.py": {
+      "sha256": "be542661101dcccaca8741ccdce880619192bb060c2ec4acada9c913031bb75e",
+      "bytes": 3460
+    },
+    "diagnostic_decision.json": {
+      "sha256": "22606e30dfbaeb6a42f043074e0bb807e84d982dcf3853d24e03adfd3a758ba5",
+      "bytes": 18812
+    },
+    "environment.json": {
+      "sha256": "6f45f59c873762e52470c7586590361ca51e25e7bd1d308b29eff15af9b8bba1",
+      "bytes": 457
+    },
+    "heads_before_evaluation.json": {
+      "sha256": "0950da1976d753f628af925358d2b36501837f2255fe943aa2f2b98bb098c8bf",
+      "bytes": 77455
+    },
+    "inputs_after_preparation.sha256.json.gz": {
+      "sha256": "7f4d697eaa6cdc7020b78780cd7b23539ae27d788627918ba5c7cc973b080cb2",
+      "bytes": 460421
+    },
+    "inputs_before.sha256.json.gz": {
+      "sha256": "ea998dd75e88020b9af8da2197472e084d498448c006d233278b544930e290c1",
+      "bytes": 460410
+    },
+    "preparation.json": {
+      "sha256": "d2085a07469db82bd19af5082438bcc8b4cdc3526875b7404e971debf26c84e3",
+      "bytes": 1988
+    },
+    "preparation_driver.py": {
+      "sha256": "1a76008cc7baee6e96ecf4e6a289df170b0d76d6b58e073b7cb4bfd85db6c381",
+      "bytes": 7016
+    },
+    "prepare_guard_fix.py": {
+      "sha256": "740ad887b2b10084461e7361a3749fd9c4dfaa9dc0292a436dbfdbecdeebc181",
+      "bytes": 4092
+    },
+    "proposed_guard_fix/freeze_events_sealed.py": {
+      "sha256": "49b31388e35b680f83520167c67c1aea49bd5ef89fa71649260f5639c6ea79ce",
+      "bytes": 6193
+    },
+    "proposed_guard_fix/guard_fix.patch": {
+      "sha256": "eaaee4399c247b0b31f77aab2cb202d4b466726264e6e1ff8b9bfe530b9d7828",
+      "bytes": 2659
+    },
+    "proposed_guard_fix/known_answer_checks.json": {
+      "sha256": "ab4cd767cea006fd148612c95544cf2a20a480226762a8a2efed17b332b3d7d8",
+      "bytes": 540
+    },
+    "report_builder.py": {
+      "sha256": "5470e133fa49ca8cf2ec3239cef88a0baad469b59663b43d91e844102cde4800",
+      "bytes": 8011
+    },
+    "source/docs/limitup/SEALED_EVAL_PLAN_20261117.md": {
+      "sha256": "3239870aeb1fdc54526b8ea9bf1430ebeeb69b330ebeb4e6913ba53d778740d0",
+      "bytes": 7572
+    },
+    "source/experiments/limitup_pilot/alpha158.py": {
+      "sha256": "7f451fca3a6ab785c964ff04d1cf264415f2ee487cc9c746488d36b723cca724",
+      "bytes": 6439
+    },
+    "source/experiments/limitup_pilot/diagnose_code_conflict.py": {
+      "sha256": "c8a1de207939276c6b176a405b0cb2b547c8416c2399cead484ceaee8ea0ffc5",
+      "bytes": 1867
+    },
+    "source/experiments/limitup_pilot/freeze_events_sealed.py": {
+      "sha256": "6d54d6a668ed82d052db16c4b3f0a34e6a0c81643c085d2cc1da7c31d3375b45",
+      "bytes": 5454
+    },
+    "source/experiments/limitup_pilot/limitup_pilot.py": {
+      "sha256": "a684c3a547f2428d4a8667728e7fec260149f2b61865c686a317d39167e6486d",
+      "bytes": 29059
+    },
+    "step1_diagnose.md": {
+      "sha256": "0a717ab7822b0d760bd4db4029f48c7d93ea62e3788219b56a3e9e90234933fb",
+      "bytes": 8782
+    },
+    "step1_diagnose.stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "step1_diagnose.stdout.txt": {
+      "sha256": "b1fd9ce48ec664734ba3486af9b532346bbb6ae98ada95973c7d051945a513e1",
+      "bytes": 8677
+    },
+    "step3_build.md": {
+      "sha256": "6edc81f2e3e7edbb2a609a7d465d2b82b0f2404c82e84354966968754f42b26b",
+      "bytes": 7136
+    },
+    "step3_build.stderr.txt": {
+      "sha256": "73770da281756a6ee8076aa1b935382a59952caf5fa9f6f8a52a64f4d860ff5e",
+      "bytes": 6341
+    },
+    "step3_build.stdout.txt": {
+      "sha256": "63d39c9e135acffb244c60f43de4d7ee80d110e939a59e13af4811611e59315d",
+      "bytes": 693
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is constant on the training events": 2,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "log(float_mv)",
+  "log(1 + turnover_ratio)",
+  "rank(turnover_ratio)",
+  "slog(fd_amount / float_mv * 10000)",
+  "slog(fd_amount / (amount * 1000))",
+  "log(1 + limit_times)",
+  "limit_times <= 1",
+  "rank(limit_times)",
+  "rank(-first_secs)",
+  "rank(-last_secs)",
+  "slog((last_secs - first_secs) / 60)",
+  "log(close)",
+  "rank(close)",
+  "((up_limit / pre_close - 1) > 0.15) * log(1 + turnover_ratio)",
+  "((up_limit / pre_close - 1) > 0.15) * log(1 + limit_times)"
+ ],
+ "spend_usd": 0.329056,
+ "seconds": 512.8033313751221,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "log(float_mv)",
+    "log(1 + turnover_ratio)",
+    "rank(turnover_ratio)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(1 + limit_times)",
+    "limit_times <= 1",
+    "rank(limit_times)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "slog((last_secs - first_secs) / 60)",
+    "log(close)",
+    "rank(close)",
+    "((up_limit / pre_close - 1) > 0.15) * log(1 + turnover_ratio)",
+    "((up_limit / pre_close - 1) > 0.15) * log(1 + limit_times)"
+   ],
+   "promo_gain_over_root": 0.009846156049633223
+  },
+  "naive": {
+   "features": [
+    "log(float_mv)",
+    "log(1 + turnover_ratio)",
+    "rank(turnover_ratio)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(1 + limit_times)",
+    "limit_times <= 1",
+    "rank(limit_times)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "slog((last_secs - first_secs) / 60)",
+    "log(close)",
+    "rank(close)",
+    "((up_limit / pre_close - 1) > 0.15) * log(1 + turnover_ratio)",
+    "((up_limit / pre_close - 1) > 0.15) * log(1 + limit_times)"
+   ],
+   "promo_gain_over_root": 0.009846156049633223
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "log(float_mv)",
+    "log(1 + turnover_ratio)",
+    "rank(turnover_ratio)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(1 + limit_times)",
+    "limit_times <= 1",
+    "rank(limit_times)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "slog((last_secs - first_secs) / 60)"
+   ],
+   "promo_gain_over_root": 0.007521138735273845
+  }
+ }
+}

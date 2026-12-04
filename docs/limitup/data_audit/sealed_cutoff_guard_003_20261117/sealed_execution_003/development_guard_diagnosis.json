@@ -1,0 +1,428 @@
+{
+  "scope": "development rows <= 20251231 only; no sealed-period outcome statistics",
+  "changed_rule": false,
+  "additional_fits": false,
+  "frozen_last_day": "20251230",
+  "extra_rows": 77,
+  "extra_by_date": {
+    "20251229": 2,
+    "20251230": 1,
+    "20251231": 74
+  },
+  "extra_label_date_after_development_cutoff": 77,
+  "extra_label_date_in_development": 0,
+  "extra_training_eligible_under_registered_rule": 0,
+  "extra_keys_and_label_dates": [
+    {
+      "trade_date": "20251229",
+      "ts_code": "001331.SZ",
+      "next_date": "20260106"
+    },
+    {
+      "trade_date": "20251229",
+      "ts_code": "600058.SH",
+      "next_date": "20260115"
+    },
+    {
+      "trade_date": "20251230",
+      "ts_code": "605255.SH",
+      "next_date": "20260112"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000026.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000417.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000547.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000559.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000659.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000672.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "000809.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "001231.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "001266.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "001299.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002131.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002151.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002163.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002177.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002208.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002347.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002361.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002413.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002548.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002565.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002634.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002659.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002718.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002735.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002757.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002766.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002792.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002908.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002931.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "002969.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "003009.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "003039.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "003041.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "300058.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "300516.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "300696.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "301042.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "301066.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "301153.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "301232.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "301380.SZ",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600118.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600135.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600266.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600345.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600362.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600363.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600391.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600456.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600498.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600501.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600626.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600629.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600681.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600783.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600843.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600879.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "600973.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "601698.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603130.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603156.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603215.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603272.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603278.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603331.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603344.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603533.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603608.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603626.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603667.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603726.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "603967.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "605003.SH",
+      "next_date": "20260105"
+    },
+    {
+      "trade_date": "20251231",
+      "ts_code": "605338.SH",
+      "next_date": "20260105"
+    }
+  ],
+  "text_columns": {
+    "industry": {
+      "guard_differences": 0,
+      "both_missing_among_differences": 0,
+      "differences_after_missing_normalization": 0,
+      "new_types_on_differences": [],
+      "frozen_types_on_differences": []
+    },
+    "last_time": {
+      "guard_differences": 0,
+      "both_missing_among_differences": 0,
+      "differences_after_missing_normalization": 0,
+      "new_types_on_differences": [],
+      "frozen_types_on_differences": []
+    }
+  },
+  "numeric_columns_checked": 372,
+  "numeric_columns_with_differences": [],
+  "registered_training_identity": {
+    "frozen_rows": 85159,
+    "new_rows": 85159,
+    "keys_identical": true,
+    "numeric_columns_checked": 372,
+    "numeric_mismatches": []
+  },
+  "known_serialization_evidence": "events_frozen_001/REPORT.md: industry and last_time missing objects serialize from NaN to None"
+}

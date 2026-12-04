@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "checks": {
+    "nan_vs_none_text_accepted": true,
+    "changed_text_rejected": true,
+    "missing_vs_literal_nan_rejected": true,
+    "missing_vs_empty_text_rejected": true,
+    "tiny_numeric_change_rejected": true,
+    "same_numeric_nan_accepted": true,
+    "future_only_extra_accepted": true,
+    "settled_extra_rejected": true,
+    "missing_label_date_rejected": true,
+    "empty_extras_accepted": true
+  },
+  "production_source_modified": false,
+  "build_rerun": false,
+  "sealed_evaluation_started": false
+}

@@ -1,0 +1,103 @@
+{
+  "individual_days_checked": 11322,
+  "issues": [],
+  "issue_count": 0,
+  "missing_source_duplicate_counters_rows": 243,
+  "source_duplicate_conflict_stock_days": [],
+  "no_continuous_seal_record_days": [
+    {
+      "trade_date": "20240417",
+      "ts_code": "002501.SZ",
+      "reason": "record_U",
+      "continuous_rows": 49,
+      "min_ask_qty_on_continuous_tape_rows": 2920500,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240927",
+      "ts_code": "000762.SZ",
+      "reason": "record_U",
+      "continuous_rows": 5087,
+      "min_ask_qty_on_continuous_tape_rows": 176003,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "001306.SZ",
+      "reason": "record_U",
+      "continuous_rows": 281,
+      "min_ask_qty_on_continuous_tape_rows": 8454,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "002075.SZ",
+      "reason": "record_U",
+      "continuous_rows": 3220,
+      "min_ask_qty_on_continuous_tape_rows": 651870,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "002272.SZ",
+      "reason": "record_U",
+      "continuous_rows": 6375,
+      "min_ask_qty_on_continuous_tape_rows": 47556,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "002655.SZ",
+      "reason": "record_U",
+      "continuous_rows": 3379,
+      "min_ask_qty_on_continuous_tape_rows": 138700,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "002805.SZ",
+      "reason": "record_U",
+      "continuous_rows": 1094,
+      "min_ask_qty_on_continuous_tape_rows": 56260,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20240930",
+      "ts_code": "002941.SZ",
+      "reason": "record_U",
+      "continuous_rows": 2559,
+      "min_ask_qty_on_continuous_tape_rows": 124200,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20241104",
+      "ts_code": "002500.SZ",
+      "reason": "record_U",
+      "continuous_rows": 0,
+      "min_ask_qty_on_continuous_tape_rows": null,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20241118",
+      "ts_code": "001696.SZ",
+      "reason": "record_U",
+      "continuous_rows": 395,
+      "min_ask_qty_on_continuous_tape_rows": 2093500,
+      "any_seal_row": false,
+      "close_at_limit": true
+    }
+  ],
+  "known_bad_dates_match_2024": true,
+  "raw_ticks_read": false,
+  "cpp_executed": false,
+  "limitations": "Source-root-cause claims and 149-day binary equivalence are not independently reproduced. Individual day and queue tape audits do not reconstruct missing Wind orders."
+}

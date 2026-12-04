@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7y6vh4SdmiGL6LJBEhC",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"seal_abs_size\", \"rationale\": \"Absolute seal size and seal relative to historical turnover capture buying pressure beyond the existing cap-normalized ratios.\", \"features\": [{\"name\": \"log_fd\", \"expr\": \"log(fd_amount + 1)\"}, {\"name\": \"fd_vs_amt20\", \"expr\": \"log(fd_amount + 1) - log_amt20\"}, {\"name\": \"rank_log_fd\", \"expr\": \"rank(log(fd_amount + 1))\"}]}, {\"name\": \"market_momentum\", \"rationale\": \"Day-over-day change in market limit-up breadth and break rate signals sentiment acceleration.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"log((mkt_u + 1) / (mkt_u_prev + 1))\"}, {\"name\": \"mkt_break_delta\", \"expr\": \"mkt_break - mkt_break_prev\"}, {\"name\": \"mkt_z_growth\", \"expr\": \"log((mkt_z + 1) / (mkt_z_prev + 1))\"}]}, {\"name\": \"streak_market_interaction\", \"rationale\": \"High streaks matter more when market breadth is strong; relative rank among sealed boards weighted by sentiment.\", \"features\": [{\"name\": \"streak_x_break\", \"expr\": \"streak * (1 - mkt_break)\"}, {\"name\": \"streak_per_mkt\", \"expr\": \"streak * log(mkt_u + 1)\"}]}, {\"name\": \"cross_sectional_seal_rank\", \"rationale\": \"Within-day ranking of seal strength and seal time identifies the day's leading stocks.\", \"features\": [{\"name\": \"rank_fd_to_cap\", \"expr\": \"rank(fd_to_cap)\"}, {\"name\": \"rank_first_secs\", \"expr\": \"rank(first_secs)\"}, {\"name\": \"rank_fd_streak\", \"expr\": \"rank(fd_to_cap) * rank(streak)\"}]}, {\"name\": \"turnover_relative\", \"rationale\": \"Day turnover versus 20-day average and versus the day's peers measures volume surge which often precedes failure or continuation.\", \"features\": [{\"name\": \"amt_surge\", \"expr\": \"log(amount * 1000 + 1) - log_amt20\"}, {\"name\": \"z_turnover\", \"expr\": \"zscore(turnover_ratio)\"}]}, {\"name\": \"seal_timing_quality\", \"rationale\": \"Late resealing with board openings indicates weak seals; combine opens with seal duration.\", \"features\": [{\"name\": \"seal_span\", \"expr\": \"last_secs - first_secs\"}, {\"name\": \"open_late\", \"expr\": \"open_times * (last_secs - 34200)\"}, {\"name\": \"one_word\", \"expr\": \"(low >= up_limit) * 1\"}]}, {\"name\": \"size_relative\", \"rationale\": \"Float cap relative to the day's limit-up peers captures which stocks attract speculative capital.\", \"features\": [{\"name\": \"rank_cap\", \"expr\": \"rank(log_float_cap)\"}, {\"name\": \"cap_minus_mean\", \"expr\": \"log_float_cap - dmean(log_float_cap)\"}]}, {\"name\": \"streak_continuity\", \"rationale\": \"Whether today's streak extends a touched-but-unsealed prior day and how far stock is from its 60-day high distinguishes fresh breakouts.\", \"features\": [{\"name\": \"streak_jump\", \"expr\": \"streak - prev_streak\"}, {\"name\": \"dist_max60\", \"expr\": \"close / (a_MAX60 * pre_close / pre_close) \"}, {\"name\": \"ret20_rank\", \"expr\": \"rank(ret20)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3260,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1222,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

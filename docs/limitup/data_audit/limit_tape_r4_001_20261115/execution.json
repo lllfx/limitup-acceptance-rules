@@ -1,0 +1,37 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_limit_tape_r4_07dfb63/experiments/limitup_tick/limit_tape.py",
+    "--root",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_004",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004_r4_001",
+    "--exclude",
+    "/tmp/recap_limit_tape_r4_07dfb63/docs/limitup/data_audit/limit_tape_003_review_20261114/excluded_stock_days.csv"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 263.72614047606476,
+  "started_at_utc": "2026-11-14T17:08:25.672917+00:00",
+  "finished_at_utc": "2026-11-14T17:12:49.399055+00:00",
+  "commit": "07dfb63979c6c35355df6c59d4482953abbb86bf",
+  "source_sha256": {
+    "experiments/limitup_tick/limit_tape.py": "d79b841c0b097daf501aecb5ece86a7f4a3e63e97bda87b276d45a39587d3693",
+    "experiments/limitup_tick/test_limit_tape.py": "5cebc78d546439ca7203d059d7ad3dc5d2bb6af72d36a4e16ba9098b114adb86",
+    "docs/limitup/LIMIT_TAPE_FORMAT_20261114.md": "02faf3b7ece70f0d778ec17e0e2f2d067f62f170028d3a5475729e29fd601e51"
+  },
+  "sources_unchanged": true,
+  "exclude_sha256": "286fda917159e305a42a78b6f99823a1f354e12f3fe7360d2455fd13061c1a82",
+  "input_metadata_sha256": {
+    "days_2023.csv": "3c5099ce2d47a916560f4cb20eed6ccdd72e7d8ed5caea5d662738f6affb7703",
+    "manifest_2023.json": "4403f4e6b361eb1a7b8981b9beb21254f96b50c13c06bb0bebad19c547f8dd6d"
+  },
+  "input_metadata_unchanged": true,
+  "day_hashes_match_r3": true,
+  "r3_artifact_sha256_before": {
+    "fills.csv": "4c987951d3fbcd20d89857f0a51c186a22223c04d0e2465189df0b2f7df08875",
+    "checks.json": "b727dd9830fa9451390c5acbfc6dbdc2af629ee0d55ae471b601eed49325b125"
+  },
+  "r3_artifacts_unchanged": true,
+  "known_answer_tests_returncode": 0,
+  "rules_override_provided": false
+}

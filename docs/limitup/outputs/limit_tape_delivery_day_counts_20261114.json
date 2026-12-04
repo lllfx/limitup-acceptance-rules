@@ -1,0 +1,10 @@
+{
+  "stock_days": 6059,
+  "negative_first_touch_seq": 0,
+  "negative_first_seal_seq": 446,
+  "seal_before_0930": 512,
+  "seal_at_or_after_1457": 0,
+  "stale_orders_positive_days": 99,
+  "stale_limit_bid_qty_positive_days": 40,
+  "qc_bad": 161
+}

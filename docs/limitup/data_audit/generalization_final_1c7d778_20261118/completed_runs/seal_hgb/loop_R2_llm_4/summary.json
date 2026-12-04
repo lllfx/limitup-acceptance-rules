@@ -1,0 +1,46 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 4,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 47,
+ "rejected": {
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "log_amt20 - log_float_cap_prev",
+  "a_prev_KUP / (vol20 + 0.005)",
+  "log(pre_close)",
+  "up_limit/pre_close >= a_prev_MAX60"
+ ],
+ "spend_usd": 0.24246399999999999,
+ "seconds": 1077.441146850586,
+ "sigma0": 0.00031028620930443625,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "log_amt20 - log_float_cap_prev",
+    "a_prev_KUP / (vol20 + 0.005)",
+    "log(pre_close)",
+    "up_limit/pre_close >= a_prev_MAX60"
+   ],
+   "promo_gain_over_root": 0.00037867389973600494
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "log_amt20 - log_float_cap_prev",
+    "a_prev_KUP / (vol20 + 0.005)"
+   ],
+   "promo_gain_over_root": -0.00022947919384033646
+  }
+ }
+}

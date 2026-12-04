@@ -1,0 +1,89 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 3,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 1,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "fd_amount / float_mv",
+  "fd_amount / (amount * 1000)",
+  "limit_times",
+  "rank(limit_times)",
+  "limit_times >= dmax(limit_times)",
+  "rank(float_mv)",
+  "float_mv / total_mv",
+  "rank(amount)",
+  "turnover_ratio / limit_times",
+  "open_times * limit_times",
+  "rank(turnover_ratio) - rank(limit_times)",
+  "n_sealed_before",
+  "rank(last_secs)",
+  "first_secs - dmin(first_secs)",
+  "(up_limit - pre_close) / pre_close",
+  "close / (amount * 10 / vol)",
+  "(close - low) / pre_close"
+ ],
+ "spend_usd": 0.27106399999999997,
+ "seconds": 885.6158490180969,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "limit_times >= dmax(limit_times)",
+    "rank(float_mv)",
+    "float_mv / total_mv",
+    "rank(amount)",
+    "turnover_ratio / limit_times",
+    "open_times * limit_times",
+    "rank(turnover_ratio) - rank(limit_times)",
+    "n_sealed_before",
+    "rank(last_secs)",
+    "first_secs - dmin(first_secs)",
+    "(up_limit - pre_close) / pre_close",
+    "close / (amount * 10 / vol)",
+    "(close - low) / pre_close"
+   ],
+   "promo_gain_over_root": 0.010210292111483108
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "limit_times >= dmax(limit_times)",
+    "rank(float_mv)",
+    "float_mv / total_mv",
+    "rank(amount)",
+    "turnover_ratio / limit_times",
+    "open_times * limit_times",
+    "rank(turnover_ratio) - rank(limit_times)",
+    "n_sealed_before",
+    "rank(last_secs)",
+    "first_secs - dmin(first_secs)",
+    "(up_limit - pre_close) / pre_close",
+    "close / (amount * 10 / vol)",
+    "(close - low) / pre_close"
+   ],
+   "promo_gain_over_root": 0.010210292111483108
+  }
+ }
+}

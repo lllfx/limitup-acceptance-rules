@@ -1,0 +1,21 @@
+{
+  "RUN_NOTES.md": "5cf256dd235fec8a784fd6c298286ec5773c0191fdfb61dba238e98602ab860c",
+  "arrival_and_fill_proofs.json.gz": "989ee4f5d3e184b4e3d79d5fa5d509fb80e18e9d198bebf2babd079f4b9eb1e0",
+  "audit.log": "f44d411ba5168761c996330fe4493b05196850b89e5206a95030290eaf9ee075",
+  "audit_delivery.py": "128142ba46a9149aef847b66a6c08862344e8b06f0045e038d4a0a464e261c97",
+  "audit_summary.json": "be8b1130e6ad14f8e2b41a58ac76f385b8ea0facdd3b8faf4b4f01cfc9ce61f8",
+  "board_opened_check.md": "8326e1eb05408b6ed2a012546a0041c5f94cceb7bb136242be04c7381546c5e7",
+  "comparator_report.md": "6dab1fee2ee9359cbfec5769e242073ce86eb1ca7fd292575d4e6b6231eccdb7",
+  "comparison.json": "179d600664b6ec9f7e1d049c368f503a3c53c123e49c412005a7c09988685240",
+  "cpp_changed_sources.tar.gz": "b1785b3aa27cb2e0df5fdc13cbd63c54145c45e13cf5ddb778fba258c9dc8f3e",
+  "cpp_changed_sources_sha256.json": "ae8ffc03eaab21bdf095114619c987282269f03b4a12585fb492129d07062ddf",
+  "cpp_tracked_worktree.patch.gz": "c3e9fd4cb8e828f4d5d1c479ad30cb21b60388959292c2f63db6054c9dbe1ec6",
+  "delivery_hashes.json.gz": "17f2cf5ec13bce3fcd4422b54647f874471ca6a51baa3a8f278e344ec469749f",
+  "injection_results_200.csv": "33ed06507986e321676a18f4af092f5cd310cd2616d351c2aff385d95087b8c0",
+  "injection_results_diag.csv": "d2391a251b8ada1e02f78a03d9048e4d04e0a419238eceffff412daaac277b93",
+  "own_fills_all.csv": "69cd04a766234a642ceed9f0c642647dea741ab8e269ba42ef7836fe8cb5f8ae",
+  "per_run_proofs.tar.gz": "a69f93a5f7d27473ecede0641066b2c9321e2c76abd069776792e6f36725e5a5",
+  "r4_mechanical_impact_preview.json": "7584a33b2780422651376ff445e9e9b45c2c99cf708922d86306ee7dc9882950",
+  "run_manifest.json": "36d7c96bfe6f2aa2b984022f3e9b456dd34808cee07526e9ea8bf47c63d25a7f",
+  "sample_source_quality.json": "5c3a589755c58b9f3cfba6807576aae00d7d613790176f89e0273bf2d3562345"
+}

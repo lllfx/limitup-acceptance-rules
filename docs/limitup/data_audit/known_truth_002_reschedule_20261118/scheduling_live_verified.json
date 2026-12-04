@@ -1,0 +1,61 @@
+{
+  "live": [
+    {
+      "name": "calib_R1",
+      "pid": 2847904,
+      "workers": 16
+    },
+    {
+      "name": "calib_R2",
+      "pid": 2847905,
+      "workers": 16
+    },
+    {
+      "name": "loop_R2_planted00_3",
+      "pid": 2851877,
+      "workers": 16
+    },
+    {
+      "name": "loop_R2_planted10_3",
+      "pid": 2851959,
+      "workers": 16
+    },
+    {
+      "name": "loop_R2_planted20_3",
+      "pid": 2852065,
+      "workers": 16
+    },
+    {
+      "name": "loop_R1_planted00_4",
+      "pid": 2852446,
+      "workers": 8
+    },
+    {
+      "name": "loop_R1_planted10_4",
+      "pid": 2852447,
+      "workers": 8
+    },
+    {
+      "name": "loop_R1_planted20_4",
+      "pid": 2852556,
+      "workers": 8
+    },
+    {
+      "name": "loop_R2_planted00_4",
+      "pid": 2852557,
+      "workers": 8
+    },
+    {
+      "name": "loop_R2_planted10_4",
+      "pid": 2852663,
+      "workers": 8
+    },
+    {
+      "name": "loop_R2_planted20_4",
+      "pid": 2852664,
+      "workers": 8
+    }
+  ],
+  "worker_slots": 128,
+  "prefixes_verified": 44
+}

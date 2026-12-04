@@ -1,0 +1,23 @@
+{
+  "scope": "fresh interpreter with same environment, imports numpy and sklearn; no fits",
+  "pools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 64,
+      "prefix": "libopenblas",
+      "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+      "version": "0.3.20",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 128,
+      "prefix": "libgomp",
+      "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+      "version": null
+    }
+  ]
+}

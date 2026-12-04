@@ -1,0 +1,55 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 8,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is constant on the training events": 2
+ },
+ "head": [
+  "streak / dmax(streak)",
+  "rank(streak)",
+  "rank(fd_to_cap)",
+  "zscore(slog(fd_amount))",
+  "float_mv / (total_mv + 1)",
+  "zscore(turnover_ratio) * slog(streak)",
+  "where(streak <= 1, rank(fd_to_cap) - rank(first_secs), 0)"
+ ],
+ "spend_usd": 0.237156,
+ "seconds": 839.1382195949554,
+ "sigma0": 0.0001562924396025595,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "streak / dmax(streak)",
+    "rank(streak)",
+    "rank(fd_to_cap)",
+    "zscore(slog(fd_amount))",
+    "float_mv / (total_mv + 1)",
+    "zscore(turnover_ratio) * slog(streak)",
+    "where(streak <= 1, rank(fd_to_cap) - rank(first_secs), 0)"
+   ],
+   "promo_gain_over_root": 0.005416605451936908
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "streak / dmax(streak)",
+    "rank(streak)",
+    "rank(fd_to_cap)",
+    "zscore(slog(fd_amount))"
+   ],
+   "promo_gain_over_root": 0.004242660422668794
+  }
+ }
+}

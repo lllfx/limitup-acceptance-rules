@@ -1,0 +1,14 @@
+{
+  "latex_exitcode": 0,
+  "acmart": true,
+  "pdf_pages": 8,
+  "negative_bound_preserved": true,
+  "unresolved_reference_markers": 0,
+  "overfull_hboxes": 0,
+  "remaining_warnings": [
+    "Class acmart Warning: ACM reference format is mandatory for papers over one pag",
+    "Overfull \\vbox (1.16599pt too high) has occurred while \\output is active []",
+    "Output written on main_limitup.pdf (8 pages, 483272 bytes)."
+  ],
+  "no_experiment_rerun": true
+}

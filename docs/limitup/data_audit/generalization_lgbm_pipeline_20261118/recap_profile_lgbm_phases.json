@@ -1,0 +1,14 @@
+[
+  {
+    "dataset_construction_seconds": 2.7038528909906745,
+    "lock_wait_seconds": 0.0003796340897679329,
+    "training_seconds": 0.9611541880294681,
+    "total_seconds": 3.869749166071415
+  },
+  {
+    "dataset_construction_seconds": 2.2018494149670005,
+    "lock_wait_seconds": 0.0002264203503727913,
+    "training_seconds": 0.9494809499010444,
+    "total_seconds": 3.3501297240145504
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_stage_B_808561d/experiments/limitup_tick/decision_tape.py",
+    "--raw",
+    "/workspace/public/paper3/data/raw",
+    "--fills",
+    "/workspace/public/paper3/limitup_pilot/decision_tape_inputs_002/fills_2024_2025.csv",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/decision_tape_002",
+    "--test-years",
+    "2024,2025"
+  ],
+  "source_commit": "808561d4da1fa46d760572b01738069bd110218b",
+  "source_sha256": {
+    "experiments/limitup_tick/decision_tape.py": "d10dafea14bb9ffe64fe9d0d539126862304ec6880de17a48e2d37b6cfcb3136",
+    "experiments/limitup_pilot/decision_pilot.py": "c93416df70d2076cd5aef80fbf84e2e96ef6b91b4adb8ac9a9b58d585dbc4161",
+    "experiments/limitup_pilot/limitup_pilot.py": "8072ea9b787c900db3a031325c1c3f6b54d509fe7b4aaeda2ee14308a295063a",
+    "experiments/limitup_pilot/alpha158.py": "7f451fca3a6ab785c964ff04d1cf264415f2ee487cc9c746488d36b723cca724",
+    "docs/limitup/STAGE2B_TAPE_PLAN_20261115.md": "fdebd6461b0013ac1962761459cefbe4a784167770e4d56c6cb61c500a522b1e"
+  },
+  "same_frozen_sources_as_2023": true,
+  "merged_fills_sha256": "69b1965ee9f704fa88c21360b32b17ad0681de7808ba7aa5c31c9b52e596693b",
+  "merge_manifest": "/workspace/public/paper3/limitup_pilot/decision_tape_inputs_002/merge_manifest.json",
+  "raw_files": 4437,
+  "raw_path": "/workspace/public/paper3/data/raw",
+  "raw_manifest_sha256": "a9609d28d6188d90b697143bf242e52f971d75d0e2263affab63b235886b0d7c",
+  "raw_sha256_match_previous_2023_run": true,
+  "extra_model_seed_cost_or_threshold_options": false,
+  "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+  "packages": {
+    "numpy": "1.23.5",
+    "pandas": "1.5.3",
+    "scikit-learn": "1.4.1.post1"
+  }
+}

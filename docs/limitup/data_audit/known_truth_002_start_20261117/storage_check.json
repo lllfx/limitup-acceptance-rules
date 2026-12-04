@@ -1,0 +1,20 @@
+{
+  "observed_utc": "2026-11-17T15:32:19.871811+00:00",
+  "disks": {
+    "/tmp": {
+      "total_bytes": 11430264012800,
+      "free_bytes": 930436628480
+    },
+    "/dev/shm": {
+      "total_bytes": 68719476736,
+      "free_bytes": 10311876608
+    },
+    "/workspace/public/paper3/limitup_pilot/known_truth_002": {
+      "total_bytes": 15874756399104,
+      "free_bytes": 941267042304
+    }
+  },
+  "actual_worker_temp": "/workspace/public/paper3/limitup_pilot/known_truth_002/joblib_tmp",
+  "initial_inherited_JOBLIB_TEMP_FOLDER": null,
+  "note": "Old ENOSPC was a joblib temporary-storage failure; the shared disk and /tmp had free capacity. Joblib uses /dev/shm by default when available. New worker environment explicitly names shared-disk temporary storage."
+}

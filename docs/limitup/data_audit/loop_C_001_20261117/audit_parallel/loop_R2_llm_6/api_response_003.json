@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch82W6ZdeT2CaA4UgcGAf",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_rank_cap\", \"rationale\": \"Within-day rank of the seal strength relative to float cap separates strong boards from weak ones on that day.\", \"features\": [{\"name\": \"rk_fd_to_cap\", \"expr\": \"rank(fd_to_cap)\"}, {\"name\": \"rk_fd_amount\", \"expr\": \"rank(fd_amount)\"}]},\n{\"name\": \"mkt_momentum\", \"rationale\": \"A change in market sentiment versus the previous day affects next-day continuation.\", \"features\": [{\"name\": \"d_mkt_u\", \"expr\": \"slog(mkt_u - mkt_u_prev)\"}, {\"name\": \"d_break\", \"expr\": \"mkt_break - mkt_break_prev\"}]},\n{\"name\": \"streak_peer_count\", \"rationale\": \"The number of stocks sharing the day's highest streak measures competition for the leader role.\", \"features\": [{\"name\": \"streak_rel_mean\", \"expr\": \"streak - dmean(streak)\"}, {\"name\": \"streak_x_mkt_u\", \"expr\": \"streak / (mkt_u + 1)\"}]},\n{\"name\": \"seal_vs_turnover_intensity\", \"rationale\": \"Seal value relative to the day's amount, compared with the same ratio across the day's other boards, captures relative buying pressure.\", \"features\": [{\"name\": \"fd_amt_rank\", \"expr\": \"rank(fd_to_amount)\"}, {\"name\": \"fd_per_turn\", \"expr\": \"log(fd_amount + 1) - log(amount * 1000 + 1)\"}]},\n{\"name\": \"late_seal_weakness\", \"rationale\": \"Seals made late in the day, relative to other boards that day, signal weak demand.\", \"features\": [{\"name\": \"first_secs_rel\", \"expr\": \"first_secs - dmin(first_secs)\"}, {\"name\": \"late_open\", \"expr\": \"where(last_secs > 50400, 1, 0) + open_times * 0.1\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"One-word boards (open = high = low) and their volume behave differently from other limit-ups.\", \"features\": [{\"name\": \"range_ratio\", \"expr\": \"(high - low) / pre_close\"}, {\"name\": \"low_vs_limit\", \"expr\": \"low / up_limit\"}]},\n{\"name\": \"relative_cap_turnover\", \"rationale\": \"Small caps with high turnover relative to that day's cohort are the speculative favorites.\", \"features\": [{\"name\": \"cap_z\", \"expr\": \"zscore(log_float_cap)\"}, {\"name\": \"turn_over_cap\", \"expr\": \"zscore(turnover_ratio) - zscore(log_float_cap)\"}]},\n{\"name\": \"extension_risk\", \"rationale\": \"Stocks already far above their 20-day range with high volatility are more likely to break the next day.\", \"features\": [{\"name\": \"ret20_rank\", \"expr\": \"rank(ret20)\"}, {\"name\": \"ret20_per_vol\", \"expr\": \"ret20 / (vol20 + 0.001)\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3920,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1012,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

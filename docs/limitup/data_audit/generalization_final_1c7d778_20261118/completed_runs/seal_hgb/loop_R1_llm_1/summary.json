@@ -1,0 +1,75 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is constant on the training events": 3
+ },
+ "head": [
+  "first_secs",
+  "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+  "log_float_cap_prev",
+  "log_amt20",
+  "log_amt20 - log_float_cap_prev",
+  "log(pre_close)",
+  "(up_limit - pre_close) * 100",
+  "n_sealed_before",
+  "n_sealed_before / (maximum(where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200), 60) / 3600)",
+  "ret5",
+  "ret20",
+  "ret5 * (prev_streak + 1)"
+ ],
+ "spend_usd": 0.27172399999999997,
+ "seconds": 962.4261152744293,
+ "sigma0": 0.00010494363074106852,
+ "deployed": {
+  "F": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "naive": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) * 100",
+    "n_sealed_before",
+    "n_sealed_before / (maximum(where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200), 60) / 3600)"
+   ],
+   "promo_gain_over_root": 0.004386217911278274
+  },
+  "ttest": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "sign": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) * 100",
+    "n_sealed_before",
+    "n_sealed_before / (maximum(where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200), 60) / 3600)",
+    "ret5",
+    "ret20",
+    "ret5 * (prev_streak + 1)"
+   ],
+   "promo_gain_over_root": 0.004251977530394734
+  }
+ }
+}

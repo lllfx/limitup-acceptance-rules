@@ -1,0 +1,151 @@
+{
+  "at_utc": "2026-11-18T02:30:39.882132+00:00",
+  "reason": "Verified RAM-sharing optimization and user GPU reservation",
+  "source_before": "b09ca74",
+  "source_after": "67938a5",
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "excluded_gpus": [
+    5,
+    6,
+    7
+  ],
+  "terminated_own_processes": [
+    2880261,
+    2880270,
+    2880271,
+    2880272,
+    2880273,
+    2880274,
+    2880275,
+    2880276,
+    2880277,
+    2880278,
+    2880279,
+    2880513,
+    2880523,
+    2880524,
+    2880525,
+    2880526,
+    2880527,
+    2880528,
+    2880529,
+    2880530,
+    2880531,
+    2880532,
+    2880650,
+    2880661,
+    2880662,
+    2880663,
+    2880664,
+    2880665,
+    2880666,
+    2880667,
+    2880668,
+    2880669,
+    2880670,
+    2880671,
+    2880672,
+    2880673,
+    2880674,
+    2880675,
+    2880676,
+    2880677,
+    2880678,
+    2881304,
+    2881315,
+    2881316,
+    2881317,
+    2881318,
+    2881319,
+    2881320,
+    2881321,
+    2881322,
+    2881323,
+    2881324,
+    2881325,
+    2881326,
+    2881327,
+    2881328,
+    2881329,
+    2881330,
+    2881331,
+    2881332,
+    2881369,
+    2881380,
+    2881381,
+    2881382,
+    2881383,
+    2881384,
+    2881552,
+    2881561,
+    2881562,
+    2881563,
+    2881564,
+    2881565
+  ],
+  "interrupted": [
+    {
+      "run": "hold_logit/loop_R1_random_5",
+      "archived": "interrupted_runs/20261118T023038Z/hold_logit/loop_R1_random_5",
+      "recorded_proposals": 8,
+      "replay_seed": "5"
+    },
+    {
+      "run": "hold_logit/loop_R2_random_5",
+      "archived": "interrupted_runs/20261118T023038Z/hold_logit/loop_R2_random_5",
+      "recorded_proposals": 32,
+      "replay_seed": "5"
+    },
+    {
+      "run": "seal_hgb/loop_R2_random_2",
+      "archived": "interrupted_runs/20261118T023038Z/seal_hgb/loop_R2_random_2",
+      "recorded_proposals": 8,
+      "replay_seed": "2"
+    },
+    {
+      "run": "seal_hgb/loop_R1_random_2",
+      "archived": "interrupted_runs/20261118T023038Z/seal_hgb/loop_R1_random_2",
+      "recorded_proposals": 32,
+      "replay_seed": "2"
+    },
+    {
+      "run": "hold_lgbm/loop_R1_random_1",
+      "archived": "interrupted_runs/20261118T023038Z/hold_lgbm/loop_R1_random_1",
+      "recorded_proposals": 16,
+      "replay_seed": "1"
+    },
+    {
+      "run": "hold_lgbm/loop_R2_random_1",
+      "archived": "interrupted_runs/20261118T023038Z/hold_lgbm/loop_R2_random_1",
+      "recorded_proposals": 16,
+      "replay_seed": "1"
+    },
+    {
+      "run": "hold_mlp/loop_R2_random_0",
+      "archived": "interrupted_runs/20261118T023038Z/hold_mlp/loop_R2_random_0",
+      "recorded_proposals": 8,
+      "replay_seed": "0"
+    },
+    {
+      "run": "hold_mlp/loop_R1_random_0",
+      "archived": "interrupted_runs/20261118T023038Z/hold_mlp/loop_R1_random_0",
+      "recorded_proposals": 8,
+      "replay_seed": "0"
+    }
+  ],
+  "completed_runs_retained": 16,
+  "caches_retained": {
+    "hold_logit": 1260,
+    "seal_hgb": 509,
+    "hold_lgbm": 350,
+    "hold_mlp": 101
+  },
+  "llm": "original first round remains paused; no API call replayed",
+  "new_controller_pid": 2881682
+}

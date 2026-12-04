@@ -1,0 +1,10 @@
+{
+  "both_qc_ok": 5887,
+  "primary_keys_equal_both_qc_ok": true,
+  "fields": [
+    "first_seal_seq",
+    "first_seal_time",
+    "n_tape_A"
+  ],
+  "differences": []
+}

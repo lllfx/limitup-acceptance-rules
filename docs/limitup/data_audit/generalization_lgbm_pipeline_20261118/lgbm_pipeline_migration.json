@@ -1,0 +1,47 @@
+{
+  "at_utc": "2026-11-18T02:54:11.383115+00:00",
+  "source_before": "67938a5",
+  "source_after": "326e240",
+  "interrupted": [
+    {
+      "run": "hold_lgbm/loop_R2_random_2",
+      "archived": "interrupted_runs/lgbm_pipeline_20261118T025410Z/loop_R2_random_2",
+      "recorded_proposals": 8
+    },
+    {
+      "run": "hold_lgbm/loop_R1_random_2",
+      "archived": "interrupted_runs/lgbm_pipeline_20261118T025410Z/loop_R1_random_2",
+      "recorded_proposals": 0
+    }
+  ],
+  "baseline_proposals_by_root": {
+    "R1": 96,
+    "R2": 104
+  },
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "forbidden_gpus": [
+    5,
+    6,
+    7
+  ],
+  "only_lgbm_processes_terminated": [
+    2886542,
+    2886564,
+    2886565,
+    2886566,
+    2886567,
+    2888661,
+    2888684,
+    2888685,
+    2888686,
+    2888687
+  ],
+  "other_model_processes_preserved": true,
+  "completed_runs_retained": 32
+}

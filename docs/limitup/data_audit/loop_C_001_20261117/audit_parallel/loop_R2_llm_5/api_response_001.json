@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7zwzz24L1jFthojeVzP",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"seal_rank_day\", \"rationale\": \"Seal strength relative to same-day peers captures competition for limited speculative capital.\", \"features\": [{\"name\": \"fd_to_cap_rank\", \"expr\": \"rank(fd_to_cap)\"}, {\"name\": \"fd_amount_rank\", \"expr\": \"rank(fd_amount)\"}]}, {\"name\": \"streak_vs_market_height\", \"rationale\": \"A stock's consecutive-board height relative to the day's highest streak marks leadership status, which drives continuation.\", \"features\": [{\"name\": \"streak_minus_dmax\", \"expr\": \"streak - dmax(streak)\"}, {\"name\": \"streak_rank\", \"expr\": \"rank(streak)\"}]}, {\"name\": \"market_sentiment_change\", \"rationale\": \"Changes in limit-up breadth and break rate versus the previous day measure sentiment momentum.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"mkt_u / (mkt_u_prev + 1)\"}, {\"name\": \"mkt_break_diff\", \"expr\": \"mkt_break - mkt_break_prev\"}]}, {\"name\": \"turnover_vs_history\", \"rationale\": \"Today's turnover relative to the 20-day average signals a volume surge versus an orderly lockup.\", \"features\": [{\"name\": \"amt_surge\", \"expr\": \"log(amount * 1000 + 1) - log_amt20\"}, {\"name\": \"turnover_z\", \"expr\": \"zscore(turnover_ratio)\"}]}, {\"name\": \"seal_duration\", \"rationale\": \"Time spent sealed and the lateness of the last reseal show how firmly the board held.\", \"features\": [{\"name\": \"seal_span\", \"expr\": \"last_secs - first_secs\"}, {\"name\": \"late_seal\", \"expr\": \"(last_secs > 52200) * 1\"}]}, {\"name\": \"one_word_board\", \"rationale\": \"One-price boards (open=high=low) and the intraday low dip separate unbroken strength from churned seals.\", \"features\": [{\"name\": \"one_word\", \"expr\": \"(low >= up_limit * 0.999) * 1\"}, {\"name\": \"low_dip\", \"expr\": \"low / pre_close - 1\"}]}, {\"name\": \"cap_relative\", \"rationale\": \"Small caps relative to the day's limit-up cohort tend to attract speculative relay.\", \"features\": [{\"name\": \"cap_rank\", \"expr\": \"rank(log_float_cap)\"}, {\"name\": \"float_share\", \"expr\": \"float_mv / total_mv\"}]}, {\"name\": \"seal_per_turnover_interaction\", \"rationale\": \"Seal value scaled by the day's traded amount, crossed with open_times, captures the quality of buying pressure after the opens.\", \"features\": [{\"name\": \"seal_vs_open\", \"expr\": \"fd_to_amount / (open_times + 1)\"}, {\"name\": \"limit_amt_share\", \"expr\": \"limit_amount / (amount * 1000 + 1)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2629,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 994,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

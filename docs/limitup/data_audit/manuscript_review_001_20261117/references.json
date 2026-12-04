@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-11-17",
+  "qlib": {
+    "source": "https://arxiv.org/abs/2009.11189",
+    "status": 200,
+    "citation_meta": {
+      "citation_title": "Qlib: An AI-oriented Quantitative Investment Platform",
+      "citation_date": "2020/09/22",
+      "citation_online_date": "2020/09/22",
+      "citation_pdf_url": "https://arxiv.org/pdf/2009.11189",
+      "citation_arxiv_id": "2009.11189",
+      "citation_abstract": "Quantitative investment aims to maximize the return and minimize the risk in a sequential trading period over a set of financial instruments. Recently, inspired by rapid development and great potential of AI technologies in generating remarkable innovation in quantitative investment, there has been increasing adoption of AI-driven workflow for quantitative research and practical investment. In the meantime of enriching the quantitative investment methodology, AI technologies have raised new challenges to the quantitative investment system. Particularly, the new learning paradigms for quantitative investment call for an infrastructure upgrade to accommodate the renovated workflow; moreover, the data-driven nature of AI technologies indeed indicates a requirement of the infrastructure with more powerful performance; additionally, there exist some unique challenges for applying AI technologies to solve different tasks in the financial scenarios. To address these challenges and bridge the gap between AI technologies and quantitative investment, we design and develop Qlib that aims to realize the potential, empower the research, and create the value of AI technologies in quantitative investment."
+    },
+    "authors": [
+      "Yang, Xiao",
+      "Liu, Weiqing",
+      "Zhou, Dong",
+      "Bian, Jiang",
+      "Liu, Tie-Yan"
+    ]
+  },
+  "scikit_learn": {
+    "source": "https://www.jmlr.org/papers/v12/pedregosa11a.bib",
+    "status": 200,
+    "publisher_bibtex": "@article{JMLR:v12:pedregosa11a,\n  author  = {Fabian Pedregosa and Ga{{\\\"e}}l Varoquaux and Alexandre Gramfort and Vincent Michel and Bertrand Thirion and Olivier Grisel and Mathieu Blondel and Peter Prettenhofer and Ron Weiss and Vincent Dubourg and Jake Vanderplas and Alexandre Passos and David Cournapeau and Matthieu Brucher and Matthieu Perrot and {{\\'E}}douard Duchesnay},\n  title   = {Scikit-learn: Machine Learning in Python},\n  journal = {Journal of Machine Learning Research},\n  year    = {2011},\n  volume  = {12},\n  number  = {85},\n  pages   = {2825--2830},\n  url     = {http://jmlr.org/papers/v12/pedregosa11a.html}\n}"
+  },
+  "price_limits": {
+    "source": "https://api.crossref.org/works?query.title=Daily%20Price%20Limits%20and%20Destructive%20Market%20Behavior&rows=3",
+    "status": 200,
+    "metadata": {
+      "title": [
+        "Daily price limits and destructive market behavior"
+      ],
+      "author": [
+        {
+          "given": "Ting",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhenyu",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jibao",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wenxi",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Xiong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.1016/j.jeconom.2018.09.014",
+      "publisher": "Elsevier BV",
+      "container-title": [
+        "Journal of Econometrics"
+      ],
+      "volume": "208",
+      "issue": "1",
+      "page": "249-264",
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            1
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1016/j.jeconom.2018.09.014"
+    }
+  }
+}

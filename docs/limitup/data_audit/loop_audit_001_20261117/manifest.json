@@ -1,0 +1,78 @@
+{
+  "PROGRESS.md": {
+    "bytes": 168,
+    "sha256": "48caffb5c25de0db71b74f2445869d94b9ded2e2fe4ffd9698bb8e5c5b343e2f"
+  },
+  "README.md": {
+    "bytes": 1459,
+    "sha256": "f757d3049f4fc5834cff682d18d41d0b66a149369ecf07c52d42ec6cbc15d1d9"
+  },
+  "REPORT.md": {
+    "bytes": 3325,
+    "sha256": "19070458ce5546f74b753b5437d5ad8fd69636054b0c6c09e1f5c3b15faac21f"
+  },
+  "REPORT_SCRIPT_OUTPUT.md": {
+    "bytes": 1725,
+    "sha256": "74d9c3e5873aa404c0c9a7878ab9e0a8479d4cfe2252385a30e504de7601fe5f"
+  },
+  "audit_loop.py": {
+    "bytes": 20387,
+    "sha256": "9d2215e6e597a74e0b47c748bad669624395e9a4747641cba699c1d4b3c15bd7"
+  },
+  "cache_order_review.json": {
+    "bytes": 26001,
+    "sha256": "8c4a4df430c48809d30f451a2f0bc269ef13a94e9622e8502dc93e8f7f995711"
+  },
+  "execution_environment.json": {
+    "bytes": 548,
+    "sha256": "c5ab0d95e39caa6f1167dbd3c6aca2d878070e33faf15f4978f99551d1ea9e72"
+  },
+  "inputs_after.sha256.json.gz": {
+    "bytes": 230178,
+    "sha256": "6d16226d67e57d239e2b4612ed4148fec86b8cafdbd9a84f03373fab65b9f26b"
+  },
+  "inputs_before.sha256.json.gz": {
+    "bytes": 230179,
+    "sha256": "01f182974a245f06d04fd8f5de21b75fee6677fd665e829480e47a6f4b716fea"
+  },
+  "phase_B_AUDIT.md": {
+    "bytes": 2228,
+    "sha256": "36732c2722e71da871fb7578fc03918704daf2377512c8bd02f0cef898c06af7"
+  },
+  "phase_C_AUDIT.md": {
+    "bytes": 1929,
+    "sha256": "41c366a1983319e0e89fe1817fc9d201d110a1a8975450729e10d5e5362c8fa4"
+  },
+  "progress_B.jsonl": {
+    "bytes": 12932,
+    "sha256": "9fd83c85c6e4f8f388f70506f30687513c0cb132a0a8c0f2cc25d7b286220df4"
+  },
+  "progress_C.jsonl": {
+    "bytes": 12278,
+    "sha256": "368d0021a556251098c7f30efe8177e22cfa336e68ddf2cca6cc518a2f5a1f6d"
+  },
+  "recap_loop_audit_observer_001.py": {
+    "bytes": 2407,
+    "sha256": "465c99a429399a272d085e573a5d9faab573a3719d2b6496bec188fce52fab53"
+  },
+  "run_plan.json": {
+    "bytes": 1771,
+    "sha256": "3c8bd58de69f7335efa8af67c03762123ef172ff7861d1bdd49a62fd73c0453b"
+  },
+  "run_recap_loop_audit_001.py": {
+    "bytes": 7916,
+    "sha256": "9596ae9b6ced58ce4f6f85f81e696d419321963fb3e3f1375f6529d52a8cc323"
+  },
+  "status.json": {
+    "bytes": 728,
+    "sha256": "cffcbebee8426fb8226a1d5959ae50513bad761d42f41ca1e8a22b2a95cadf49"
+  },
+  "summary.json": {
+    "bytes": 3250,
+    "sha256": "40773f93855e658336cbaf62b01a24a0f79087d598d28977c823e5c35cf0abd2"
+  },
+  "verification_details.json": {
+    "bytes": 618,
+    "sha256": "10b44de9a4fdef650ccdbe69b7d552a5400efbbd48895fa59d537dc09cfbf536"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/workspace/public/paper3/Recap/experiments/limitup_tick/limit_tape.py",
+    "--root",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_002",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_validation_002"
+  ],
+  "returncode": 0,
+  "started_at_utc": "2026-11-14T13:53:34.469653+00:00",
+  "finished_at_utc": "2026-11-14T13:57:39.694542+00:00",
+  "elapsed_seconds": 245.22488708002493,
+  "base_commit": "e53b3f87c5a5c61d9017f096b49c470ffb8f5eba",
+  "source_sha256": {
+    "docs/limitup/LIMIT_TAPE_FORMAT_20261114.md": "5e73ff9f85229f0d11b60e72986eae0c8acb253326b2cd786d3da867039319ad",
+    "experiments/limitup_tick/limit_tape.py": "9754e3ea89fc5ab4d78ceb8f4e9e14276c6d62999fa939e6c5f294bee9044b90",
+    "experiments/limitup_tick/test_limit_tape.py": "97b2b253807eda8ee2e7a640f630fc9de4c4ba2ac1bf0703e254fa5a577cee58"
+  },
+  "sources_unchanged_during_run": true,
+  "uses_uncommitted_r2_changes": true,
+  "input_metadata_sha256": {
+    "manifest_2023.json": "5000dba72840c9e91a2388b638dd759797bfe99eed8b634408700279ebd412c1",
+    "days_2023.csv": "f2167deb4fd861a598e055f60a2cbc444ce0213e6de6c50e120d199773eba26c"
+  }
+}

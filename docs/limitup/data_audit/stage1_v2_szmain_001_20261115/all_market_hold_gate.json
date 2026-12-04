@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "a_years": [
+    2023,
+    2025
+  ],
+  "b_groups": [
+    "seal_quality",
+    "streak",
+    "alpha158"
+  ],
+  "group_years": {
+    "seal_quality": [
+      2023,
+      2025
+    ],
+    "streak": [
+      2023,
+      2025
+    ],
+    "size": [
+      2023
+    ],
+    "price_history": [],
+    "market": [],
+    "alpha158": [
+      2024,
+      2025
+    ]
+  },
+  "c_years": [
+    2023,
+    2024,
+    2025
+  ],
+  "c_details": [
+    {
+      "year": 2023,
+      "null_mde80": 0.0018490147843239148,
+      "half_max_edit_gain": 0.003154552845122722
+    },
+    {
+      "year": 2024,
+      "null_mde80": 0.0027263750259615854,
+      "half_max_edit_gain": 0.002843582463451948
+    },
+    {
+      "year": 2025,
+      "null_mde80": 0.0011607104693380237,
+      "half_max_edit_gain": 0.005161219755642461
+    }
+  ],
+  "task": "hold",
+  "label": "bin",
+  "rule": "frozen a/b/c, including c in at least two of three years; full-precision JSON"
+}

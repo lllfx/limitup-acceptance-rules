@@ -1,0 +1,42 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 8,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 38,
+ "rejected": {
+  "feature is identical to an existing base column": 10
+ },
+ "head": [
+  "a_MA5-a_VMA20",
+  "zscore(a_MAX60)",
+  "zscore(turnover_ratio)",
+  "total_mv",
+  "where(a_MAX20>dmean(a_MAX20),a_RANK20,0)",
+  "a_STD5/a_HIGH0",
+  "a_KUP/amount",
+  "pre_close/a_WVMA60"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 645.3119645118713,
+ "sigma0": 0.0018508415019754313,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 9,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 46,
+ "rejected": {
+  "feature is constant on the training events": 1,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "log(float_mv)",
+  "log(turnover_ratio + 0.01)",
+  "slog(fd_amount / float_mv * 10000)",
+  "slog(fd_amount / (amount * 1000))",
+  "log(limit_times) * (1 - mkt_break)",
+  "slog(fd_amount / float_mv * 10000) * (1 - mkt_break)",
+  "rank(-first_secs)",
+  "rank(-last_secs)",
+  "rank(last_secs - first_secs)",
+  "zscore(log(turnover_ratio + 0.01))",
+  "slog(fd_amount / (amount * 1000)) * log(turnover_ratio + 0.01)",
+  "log(close)",
+  "rank(close)"
+ ],
+ "spend_usd": 0.286092,
+ "seconds": 457.19241404533386,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "log(float_mv)",
+    "log(turnover_ratio + 0.01)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(limit_times) * (1 - mkt_break)",
+    "slog(fd_amount / float_mv * 10000) * (1 - mkt_break)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "rank(last_secs - first_secs)"
+   ],
+   "promo_gain_over_root": 0.007293308881641803
+  },
+  "naive": {
+   "features": [
+    "log(float_mv)",
+    "log(turnover_ratio + 0.01)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(limit_times) * (1 - mkt_break)",
+    "slog(fd_amount / float_mv * 10000) * (1 - mkt_break)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "rank(last_secs - first_secs)",
+    "zscore(log(turnover_ratio + 0.01))",
+    "slog(fd_amount / (amount * 1000)) * log(turnover_ratio + 0.01)",
+    "log(close)",
+    "rank(close)"
+   ],
+   "promo_gain_over_root": 0.00918894276677407
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "log(float_mv)",
+    "log(turnover_ratio + 0.01)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(limit_times) * (1 - mkt_break)",
+    "slog(fd_amount / float_mv * 10000) * (1 - mkt_break)",
+    "rank(-first_secs)",
+    "rank(-last_secs)",
+    "rank(last_secs - first_secs)"
+   ],
+   "promo_gain_over_root": 0.007293308881641803
+  }
+ }
+}

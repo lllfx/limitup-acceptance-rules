@@ -1,0 +1,84 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 46,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "streak / dmax(streak)",
+  "rank(streak)",
+  "log((mkt_u + 1) / (mkt_u_prev + 1))",
+  "mkt_break - mkt_break_prev",
+  "rank(close)",
+  "(close - open) / pre_close",
+  "turnover_ratio / dmean(turnover_ratio)",
+  "rank(amount)",
+  "last_secs - first_secs",
+  "(last_secs - first_secs) * (open_times > 0)",
+  "rank(fd_to_amount)",
+  "rank(fd_to_cap)"
+ ],
+ "spend_usd": 0.239724,
+ "seconds": 1092.9543793201447,
+ "sigma0": 0.000776220679044542,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "streak / dmax(streak)",
+    "rank(streak)",
+    "log((mkt_u + 1) / (mkt_u_prev + 1))",
+    "mkt_break - mkt_break_prev",
+    "rank(close)",
+    "(close - open) / pre_close",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "rank(amount)",
+    "last_secs - first_secs",
+    "(last_secs - first_secs) * (open_times > 0)",
+    "rank(fd_to_amount)",
+    "rank(fd_to_cap)"
+   ],
+   "promo_gain_over_root": 0.005503284989497057
+  },
+  "ttest": {
+   "features": [
+    "streak / dmax(streak)",
+    "rank(streak)",
+    "log((mkt_u + 1) / (mkt_u_prev + 1))",
+    "mkt_break - mkt_break_prev",
+    "rank(close)",
+    "(close - open) / pre_close",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "rank(amount)",
+    "last_secs - first_secs",
+    "(last_secs - first_secs) * (open_times > 0)"
+   ],
+   "promo_gain_over_root": 0.002457071719564672
+  },
+  "sign": {
+   "features": [
+    "streak / dmax(streak)",
+    "rank(streak)",
+    "log((mkt_u + 1) / (mkt_u_prev + 1))",
+    "mkt_break - mkt_break_prev",
+    "rank(close)",
+    "(close - open) / pre_close",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "rank(amount)",
+    "last_secs - first_secs",
+    "(last_secs - first_secs) * (open_times > 0)",
+    "rank(fd_to_amount)",
+    "rank(fd_to_cap)"
+   ],
+   "promo_gain_over_root": 0.005503284989497057
+  }
+ }
+}

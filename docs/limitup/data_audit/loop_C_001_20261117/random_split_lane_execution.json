@@ -1,0 +1,130 @@
+{
+  "runs": [
+    {
+      "run_id": 5,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_loop.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_5",
+        "--root",
+        "R2",
+        "--proposer",
+        "random",
+        "--run-id",
+        "5",
+        "--n-jobs",
+        "16"
+      ],
+      "pid": 2808995,
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T05:44:58.060966+00:00",
+      "seconds": 1419.3180865128525
+    },
+    {
+      "run_id": 6,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_loop.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_6",
+        "--root",
+        "R2",
+        "--proposer",
+        "random",
+        "--run-id",
+        "6",
+        "--n-jobs",
+        "16"
+      ],
+      "pid": 2812731,
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:08:37.379505+00:00",
+      "seconds": 820.7182604381815
+    },
+    {
+      "run_id": 7,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_loop.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_7",
+        "--root",
+        "R2",
+        "--proposer",
+        "random",
+        "--run-id",
+        "7",
+        "--n-jobs",
+        "16"
+      ],
+      "pid": 2815862,
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:22:18.098613+00:00",
+      "seconds": 839.4104673592374
+    },
+    {
+      "run_id": 8,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_loop.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_8",
+        "--root",
+        "R2",
+        "--proposer",
+        "random",
+        "--run-id",
+        "8",
+        "--n-jobs",
+        "16"
+      ],
+      "pid": 2820150,
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:36:17.509646+00:00",
+      "seconds": 736.2129803658463
+    },
+    {
+      "run_id": 9,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_loop.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_9",
+        "--root",
+        "R2",
+        "--proposer",
+        "random",
+        "--run-id",
+        "9",
+        "--n-jobs",
+        "16"
+      ],
+      "pid": 2822836,
+      "returncode": 0,
+      "started_at_utc": "2026-11-17T06:48:33.723174+00:00",
+      "seconds": 664.4839916466735
+    }
+  ],
+  "finished_at_utc": "2026-11-17T06:59:38.207205+00:00"
+}

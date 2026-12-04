@@ -1,0 +1,12 @@
+{
+  "files": {
+    "prediction_unexpected_drops.csv": "8064f7ece18a17ea3c02fbd83cfc089d77c92a0c6e26436925106ceb9dde75c4",
+    "decision_unexpected_drops.csv": "8064f7ece18a17ea3c02fbd83cfc089d77c92a0c6e26436925106ceb9dde75c4",
+    "decision_dropped_not_10pct.csv": "4537968eea5b4678e9c010f437c6f2238456a9ba4ee9839d58e112bbca9798f5",
+    "summary.json": "af4a44e9093dabc4badde79e98c1fdc510f829f797f691092f10d62644bd0016",
+    "tick_request_crosscheck.json": "4f856f5d2de28c3c34924a672541ca25a6eba3ec3944a65f588de769c3e04e9c",
+    "prediction_dropped_not_10pct.csv": "4537968eea5b4678e9c010f437c6f2238456a9ba4ee9839d58e112bbca9798f5"
+  },
+  "source_commit": "1290b8115dbe6665234e344b611285f951426d30",
+  "no_model_fits": true
+}

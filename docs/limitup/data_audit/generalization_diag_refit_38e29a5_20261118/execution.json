@@ -1,0 +1,31 @@
+{
+  "authorization_commit": "38e29a5",
+  "hold_logit": "pending recheck; transfer not run",
+  "diagnostic": {
+    "branch": "hold_logit_diagnostic",
+    "name": "diag_refit_hold_logit",
+    "command": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "diag_refit.py",
+      "--runs",
+      "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit",
+      "--table",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "--cache",
+      "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+      "--task",
+      "hold",
+      "--fit",
+      "logit",
+      "--refit",
+      "6"
+    ],
+    "started_utc": "2026-11-18T09:42:38.591748+00:00",
+    "stdout": "diag_refit_hold_logit.json",
+    "stderr": "diag_refit_hold_logit.stderr.log",
+    "pid": 2984756,
+    "exitcode": 0,
+    "ended_utc": "2026-11-18T09:53:00.503302+00:00"
+  },
+  "diagnosis": "not interpreted"
+}

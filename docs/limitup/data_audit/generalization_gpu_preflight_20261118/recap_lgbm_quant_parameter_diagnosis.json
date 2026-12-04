@@ -1,0 +1,44 @@
+[
+  {
+    "case": "defaults",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  },
+  {
+    "case": "deterministic_rounding",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  },
+  {
+    "case": "renew_leaf",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  },
+  {
+    "case": "no_minimum",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  },
+  {
+    "case": "one_gpu",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  },
+  {
+    "case": "float32",
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125
+  }
+]

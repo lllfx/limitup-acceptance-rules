@@ -1,0 +1,169 @@
+{
+ "cells": {
+  "R1/llm": {
+   "F": {
+    "runs": 10,
+    "runs_moved": 8,
+    "mean_moves": 0.9,
+    "mean_signal_columns": 0.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.010039916734015643
+   },
+   "naive": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 5.6,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.012458984096889423
+   },
+   "ttest": {
+    "runs": 10,
+    "runs_moved": 8,
+    "mean_moves": 1.0,
+    "mean_signal_columns": 0.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.010039916734015643
+   },
+   "sign": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 4.3,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.012301782716052024
+   },
+   "hac": {
+    "runs": 10,
+    "runs_moved": 9,
+    "mean_moves": 1.3,
+    "mean_signal_columns": 0.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.011085580326643713
+   },
+   "sign_day": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 4.8,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.012430579001070799
+   },
+   "pace_day": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 2.3,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.010612155843528238
+   },
+   "pace_day_l20": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 4.1,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.01178699861421437
+   },
+   "pace_event": {
+    "runs": 10,
+    "runs_moved": 0,
+    "mean_moves": 0.0,
+    "mean_signal_columns": 0.0,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.0
+   },
+   "confirm": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 3.5,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.012455213382550557
+   }
+  },
+  "R1/random": {
+   "F": {
+    "runs": 10,
+    "runs_moved": 6,
+    "mean_moves": 0.7,
+    "mean_signal_columns": 0.5,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.0027253017977572876
+   },
+   "naive": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 4.3,
+    "mean_signal_columns": 1.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.004920652002580841
+   },
+   "ttest": {
+    "runs": 10,
+    "runs_moved": 5,
+    "mean_moves": 0.8,
+    "mean_signal_columns": 0.3,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.002356941644885008
+   },
+   "sign": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 3.8,
+    "mean_signal_columns": 1.3,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.004565358576075529
+   },
+   "hac": {
+    "runs": 10,
+    "runs_moved": 6,
+    "mean_moves": 1.4,
+    "mean_signal_columns": 0.6,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.0031598309910763588
+   },
+   "sign_day": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 3.9,
+    "mean_signal_columns": 1.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.004645191663896579
+   },
+   "pace_day": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 2.1,
+    "mean_signal_columns": 1.0,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.003968927827690668
+   },
+   "pace_day_l20": {
+    "runs": 10,
+    "runs_moved": 10,
+    "mean_moves": 3.0,
+    "mean_signal_columns": 1.4,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.004611149472133025
+   },
+   "pace_event": {
+    "runs": 10,
+    "runs_moved": 7,
+    "mean_moves": 0.7,
+    "mean_signal_columns": 0.7,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.003028957285719438
+   },
+   "confirm": {
+    "runs": 10,
+    "runs_moved": 8,
+    "mean_moves": 2.7,
+    "mean_signal_columns": 0.9,
+    "mean_noise_columns": 0.0,
+    "mean_promo_gain_over_root": 0.004341844809748629
+   }
+  }
+ },
+ "frozen_tests_not_reproduced": []
+}

@@ -1,0 +1,80 @@
+{
+  "purpose": "Verification of stored B/C results, not new proposal evaluation or selection",
+  "source_commit": "1c6f31801e7740e4213223fd5032ebc53c2767b3",
+  "started_at_utc": "2026-11-17T07:24:16.856988+00:00",
+  "refit_per_stage": 12,
+  "audit_default_seed_unchanged": 20261117,
+  "repeated_promotion_access": true,
+  "no_new_selection": true,
+  "no_language_model_calls": true,
+  "no_2026_market_data": true,
+  "concurrency": "B and C independent; auditor fits five single-thread seeds per year",
+  "progress_observer": "sys.settrace in parent process only; no numerical/state mutation",
+  "commands": {
+    "B": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "-u",
+      "/tmp/recap_loop_audit_observer_001.py",
+      "/tmp/recap_loop_audit_1c6f318/experiments/limitup_loop/audit_loop.py",
+      "/workspace/public/paper3/limitup_pilot/loop_audit_001/progress_B.jsonl",
+      "--runs",
+      "/workspace/public/paper3/limitup_pilot/loop_B_001",
+      "--table",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "--cache",
+      "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_cache",
+      "--refit",
+      "12"
+    ],
+    "C": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "-u",
+      "/tmp/recap_loop_audit_observer_001.py",
+      "/tmp/recap_loop_audit_1c6f318/experiments/limitup_loop/audit_loop.py",
+      "/workspace/public/paper3/limitup_pilot/loop_audit_001/progress_C.jsonl",
+      "--runs",
+      "/workspace/public/paper3/limitup_pilot/loop_C_001",
+      "--table",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "--cache",
+      "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_cache",
+      "--refit",
+      "12"
+    ]
+  },
+  "results": {
+    "B": {
+      "returncode": 1,
+      "ledgers": 20,
+      "failed_checks": 3,
+      "notes": [
+        "hold forecast sample: 2023: train 43575, test 8764, 2024: train 52322, test 17503, 2025: train 69841, test 15272",
+        "R1: sigma0 recomputed 0.000282174",
+        "level 2: 842 evaluated proposals recomputed from cached losses, 0 without cache files",
+        "level 3: 12 models refitted from scratch; largest per-event loss difference 0.241"
+      ],
+      "failure_lines": [
+        "loop_R1_llm_3: refit of rank(turnover_ratio) year 2023 differs from the cache by 0.241",
+        "loop_R1_llm_3: refit of rank(turnover_ratio) year 2024 differs from the cache by 0.213",
+        "loop_R1_llm_3: refit of rank(turnover_ratio) year 2025 differs from the cache by 0.151"
+      ]
+    },
+    "C": {
+      "returncode": 0,
+      "ledgers": 20,
+      "failed_checks": 0,
+      "notes": [
+        "hold forecast sample: 2023: train 43575, test 8764, 2024: train 52322, test 17503, 2025: train 69841, test 15272",
+        "R2: sigma0 recomputed 0.000776221",
+        "level 2: 830 evaluated proposals recomputed from cached losses, 0 without cache files",
+        "level 3: 12 models refitted from scratch; largest per-event loss difference 0"
+      ],
+      "failure_lines": []
+    }
+  },
+  "input_files_verified": 4855,
+  "inputs_unchanged": true,
+  "passed": false,
+  "seconds": 587.0316358068958,
+  "finished_at_utc": "2026-11-17T07:34:03.886120+00:00"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "trade_date": "20240206",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20240206/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 62206191,
+    "rows": 7854432,
+    "row_groups": 8,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 7854432,
+    "all_null": true
+  },
+  {
+    "trade_date": "20240208",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20240208/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 69605956,
+    "rows": 8724332,
+    "row_groups": 9,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 8724332,
+    "all_null": true
+  },
+  {
+    "trade_date": "20240228",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20240228/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 21349697,
+    "rows": 2602200,
+    "row_groups": 3,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 2602200,
+    "all_null": true
+  },
+  {
+    "trade_date": "20240617",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20240617/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 8326569,
+    "rows": 1092842,
+    "row_groups": 2,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 1092842,
+    "all_null": true
+  },
+  {
+    "trade_date": "20241205",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20241205/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 66411143,
+    "rows": 8645837,
+    "row_groups": 9,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 8645837,
+    "all_null": true
+  },
+  {
+    "trade_date": "20241206",
+    "file": "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20241206/\u9010\u7b14\u6210\u4ea4.parquet",
+    "bytes": 77238699,
+    "rows": 10193657,
+    "row_groups": 10,
+    "footer_null_count_available": true,
+    "deal_sequence_null_count": 10193657,
+    "all_null": true
+  }
+]

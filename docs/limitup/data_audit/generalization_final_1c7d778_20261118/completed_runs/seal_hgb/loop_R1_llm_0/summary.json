@@ -1,0 +1,70 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 0,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 43,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 3,
+  "feature is constant on the training events": 2
+ },
+ "head": [
+  "first_secs",
+  "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+  "log_float_cap_prev",
+  "log_amt20 - log_float_cap_prev",
+  "log(n_sealed_before + 1)",
+  "log(pre_close)",
+  "log_float_cap_prev - log(pre_close)",
+  "(up_limit / pre_close - a_prev_MIN60) / (a_prev_MAX60 - a_prev_MIN60 + 0.0001)",
+  "(up_limit / pre_close - a_prev_MIN20) / (a_prev_MAX20 - a_prev_MIN20 + 0.0001)"
+ ],
+ "spend_usd": 0.297288,
+ "seconds": 945.3972477912903,
+ "sigma0": 0.00010494363074106852,
+ "deployed": {
+  "F": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "naive": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(n_sealed_before + 1)",
+    "log(pre_close)",
+    "log_float_cap_prev - log(pre_close)",
+    "(up_limit / pre_close - a_prev_MIN60) / (a_prev_MAX60 - a_prev_MIN60 + 0.0001)",
+    "(up_limit / pre_close - a_prev_MIN20) / (a_prev_MAX20 - a_prev_MIN20 + 0.0001)"
+   ],
+   "promo_gain_over_root": 0.004923553178595254
+  },
+  "ttest": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "sign": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(n_sealed_before + 1)",
+    "log(pre_close)",
+    "log_float_cap_prev - log(pre_close)",
+    "(up_limit / pre_close - a_prev_MIN60) / (a_prev_MAX60 - a_prev_MIN60 + 0.0001)",
+    "(up_limit / pre_close - a_prev_MIN20) / (a_prev_MAX20 - a_prev_MIN20 + 0.0001)"
+   ],
+   "promo_gain_over_root": 0.004923553178595254
+  }
+ }
+}

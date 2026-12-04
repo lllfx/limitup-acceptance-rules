@@ -1,0 +1,34 @@
+[
+  {
+    "iteration": 0,
+    "trees": 200,
+    "accuracy": 0.96,
+    "max_prediction_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "seconds": 14.49833684694022
+  },
+  {
+    "iteration": 1,
+    "trees": 200,
+    "accuracy": 0.96,
+    "max_prediction_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "seconds": 6.569049931131303
+  },
+  {
+    "iteration": 2,
+    "trees": 200,
+    "accuracy": 0.96,
+    "max_prediction_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "seconds": 6.405156729742885
+  },
+  {
+    "iteration": 3,
+    "trees": 200,
+    "accuracy": 0.96,
+    "max_prediction_diff": 0.0,
+    "max_loss_diff": 0.0,
+    "seconds": 6.254632480908185
+  }
+]

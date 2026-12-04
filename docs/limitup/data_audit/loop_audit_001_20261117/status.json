@@ -1,0 +1,31 @@
+{
+  "state": "failed",
+  "updated_at_utc": "2026-11-17T07:34:03.886120+00:00",
+  "seconds": 587.0316358068958,
+  "phases": {
+    "B": {
+      "pid": 2825926,
+      "returncode": 1,
+      "refit_models_complete": 12,
+      "last_event": {
+        "event": "audit_finished",
+        "utc": "2026-11-17T07:32:54.802588+00:00",
+        "seconds": 517.2466833437793,
+        "returncode": 1
+      }
+    },
+    "C": {
+      "pid": 2825927,
+      "returncode": 0,
+      "refit_models_complete": 12,
+      "last_event": {
+        "event": "audit_finished",
+        "utc": "2026-11-17T07:33:58.342053+00:00",
+        "seconds": 580.7859099130146,
+        "returncode": 0
+      }
+    }
+  },
+  "passed": false,
+  "inputs_unchanged": true
+}

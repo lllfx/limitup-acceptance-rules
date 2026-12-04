@@ -1,0 +1,100 @@
+{
+  "independent_checks": [
+    {
+      "code": "002115",
+      "event": "2020-01-03",
+      "last_prior_date": "2019-12-18",
+      "local_precise_volume_shares": 31084273,
+      "akshare_eastmoney_volume_shares": "31084300",
+      "difference_shares": "-27",
+      "interpretation": "Same prior trading date; Eastmoney lot volume is integer-rounded; preserve more precise local daily volume"
+    },
+    {
+      "code": "000029",
+      "event": "2020-11-09",
+      "last_prior_date": "2016-09-13",
+      "local_precise_volume_shares": 22065514,
+      "akshare_eastmoney_volume_shares": "22065500",
+      "difference_shares": "14",
+      "interpretation": "Same prior trading date; Eastmoney lot volume is integer-rounded; preserve more precise local daily volume"
+    }
+  ],
+  "suspend_rows": [
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20160914",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20191219",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "002115.SZ",
+      "trade_date": "20191219",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20191231",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "002115.SZ",
+      "trade_date": "20191231",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20200102",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "002115.SZ",
+      "trade_date": "20200102",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "002115.SZ",
+      "trade_date": "20200103",
+      "suspend_timing": "",
+      "suspend_type": "R"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20200103",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20201106",
+      "suspend_timing": "",
+      "suspend_type": "S"
+    },
+    {
+      "ts_code": "000029.SZ",
+      "trade_date": "20201109",
+      "suspend_timing": "",
+      "suspend_type": "R"
+    }
+  ],
+  "suspend_input_sha256": {
+    "/workspace/public/paper3/data/raw/suspend_d/201609.csv.gz": "7c54846b6741e9ca2a9b2646a73deddda60efc8654805d69a33c263e19a343e2",
+    "/workspace/public/paper3/data/raw/suspend_d/201912.csv.gz": "9bb9a02c291bf18da93b964745c688313f96875c7f9c0544f97f25bb48e490e8",
+    "/workspace/public/paper3/data/raw/suspend_d/202001.csv.gz": "c2bd6efba3e7fb2afd9fe57b887486bcbe21ab26f24cc136ae0896877c616407",
+    "/workspace/public/paper3/data/raw/suspend_d/202011.csv.gz": "9026439818ce0db135c5146d0730596c8069b4622246901cb6a8af3ec214b23a"
+  },
+  "network_scope": "AKShare stock_zh_a_hist with explicit historical start/end and adjust empty; raw returned code and dates validated; no 2026 market data",
+  "backfilled_rows": 38,
+  "quarantined_listing_first_days": 133,
+  "ready_rows": 59142
+}

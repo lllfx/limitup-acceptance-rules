@@ -1,0 +1,109 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 2,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 47,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "fd_amount / float_mv",
+  "fd_amount / (amount * 1000)",
+  "limit_times",
+  "rank(limit_times)",
+  "54000 - last_secs",
+  "last_secs - first_secs",
+  "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+  "log(float_mv)",
+  "turnover_ratio",
+  "rank(turnover_ratio)",
+  "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+  "rank(fd_amount / (amount * 1000))",
+  "rank(fd_amount)",
+  "dmax(limit_times) - limit_times",
+  "limit_times - dmean(limit_times)",
+  "mkt_u / (mkt_u_prev + 1)"
+ ],
+ "spend_usd": 0.25098800000000004,
+ "seconds": 989.6804614067078,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "54000 - last_secs",
+    "last_secs - first_secs",
+    "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+    "log(float_mv)",
+    "turnover_ratio",
+    "rank(turnover_ratio)",
+    "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+    "rank(fd_amount / (amount * 1000))",
+    "rank(fd_amount)"
+   ],
+   "promo_gain_over_root": 0.011684827582856602
+  },
+  "naive": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "54000 - last_secs",
+    "last_secs - first_secs",
+    "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+    "log(float_mv)",
+    "turnover_ratio",
+    "rank(turnover_ratio)",
+    "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+    "rank(fd_amount / (amount * 1000))",
+    "rank(fd_amount)"
+   ],
+   "promo_gain_over_root": 0.011684827582856602
+  },
+  "ttest": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "54000 - last_secs",
+    "last_secs - first_secs",
+    "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+    "log(float_mv)",
+    "turnover_ratio",
+    "rank(turnover_ratio)",
+    "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+    "rank(fd_amount / (amount * 1000))",
+    "rank(fd_amount)"
+   ],
+   "promo_gain_over_root": 0.011684827582856602
+  },
+  "sign": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "54000 - last_secs",
+    "last_secs - first_secs",
+    "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+    "log(float_mv)",
+    "turnover_ratio",
+    "rank(turnover_ratio)",
+    "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+    "rank(fd_amount / (amount * 1000))",
+    "rank(fd_amount)",
+    "dmax(limit_times) - limit_times",
+    "limit_times - dmean(limit_times)",
+    "mkt_u / (mkt_u_prev + 1)"
+   ],
+   "promo_gain_over_root": 0.011157004123717566
+  }
+ }
+}

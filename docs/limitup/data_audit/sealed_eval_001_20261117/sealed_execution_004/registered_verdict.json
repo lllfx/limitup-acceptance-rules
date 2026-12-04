@@ -1,0 +1,30 @@
+{
+  "registered_primary_endpoint": "R1/llm/F/moved_runs/full",
+  "moved_runs": 8,
+  "criterion": "one-sided 95% lower bound > 0",
+  "full": {
+    "mean": 0.010067989427744926,
+    "se": 0.0018045055014578465,
+    "z": 5.579362002283214,
+    "lower95": 0.0070995778778467685,
+    "events": 12929,
+    "days": 188
+  },
+  "post_cutoff": {
+    "mean": 0.01661096626949099,
+    "se": 0.001674158911051202,
+    "z": 9.921977035657259,
+    "lower95": 0.013856974860811763,
+    "events": 6085,
+    "days": 92
+  },
+  "sealed_primary_passed": true,
+  "decision": "封存期成立",
+  "S2_registered_reading": "主规则在 R2 的拒绝得到支持",
+  "probe_returned_models": [
+    "claude-opus-5-5"
+  ],
+  "probe_model_identity_ok": true,
+  "formal_evaluation_runs": 1,
+  "no_rerun_or_rule_change_after_results": true
+}

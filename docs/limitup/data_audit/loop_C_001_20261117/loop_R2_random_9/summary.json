@@ -1,0 +1,61 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 9,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 37,
+ "rejected": {
+  "feature is identical to an existing base column": 8,
+  "feature is missing on more than 95% of the training events": 2,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "high-mkt_break_prev",
+  "a_CNTP10-a_KLOW2",
+  "a_VSUMP60/dmean(a_VSUMP60)",
+  "rank(a_VSTD20)-rank(open_times)",
+  "rank(a_IMXD20)",
+  "rank(streak)",
+  "a_VSUMN20/dmean(a_VSUMN20)",
+  "a_RESI20/dmean(a_RESI20)",
+  "amount/dmean(amount)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 662.1906671524048,
+ "sigma0": 0.000776220679044542,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "high-mkt_break_prev",
+    "a_CNTP10-a_KLOW2",
+    "a_VSUMP60/dmean(a_VSUMP60)",
+    "rank(a_VSTD20)-rank(open_times)",
+    "rank(a_IMXD20)",
+    "rank(streak)",
+    "a_VSUMN20/dmean(a_VSUMN20)",
+    "a_RESI20/dmean(a_RESI20)",
+    "amount/dmean(amount)"
+   ],
+   "promo_gain_over_root": 0.0017280590846224823
+  },
+  "ttest": {
+   "features": [
+    "high-mkt_break_prev",
+    "a_CNTP10-a_KLOW2"
+   ],
+   "promo_gain_over_root": 0.0012104827180224361
+  },
+  "sign": {
+   "features": [
+    "high-mkt_break_prev",
+    "a_CNTP10-a_KLOW2"
+   ],
+   "promo_gain_over_root": 0.0012104827180224361
+  }
+ }
+}

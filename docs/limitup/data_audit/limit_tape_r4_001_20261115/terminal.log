@@ -1,0 +1,39 @@
+{
+ "rules": "r4",
+ "stock_days": 6059,
+ "excluded": 172,
+ "failed_checks_raw": 11,
+ "failed_checks_eligible": 0,
+ "fill_rate_by_latency": {
+  "10": {
+   "n": 4922,
+   "undetermined": 18,
+   "lower": 0.7212515237708249,
+   "upper": 0.7249085737505079
+  },
+  "50": {
+   "n": 4922,
+   "undetermined": 30,
+   "lower": 0.7025599349857782,
+   "upper": 0.7086550182852499
+  },
+  "200": {
+   "n": 4922,
+   "undetermined": 28,
+   "lower": 0.6978870377895164,
+   "upper": 0.7035757822023567
+  },
+  "1000": {
+   "n": 4922,
+   "undetermined": 26,
+   "lower": 0.6832588378707842,
+   "upper": 0.6885412433969931
+  }
+ },
+ "fill_kind": {
+  "behind_filled": 13806,
+  "": 5780,
+  "undetermined": 80,
+  "undetermined_after_queue_empty": 22
+ }
+}

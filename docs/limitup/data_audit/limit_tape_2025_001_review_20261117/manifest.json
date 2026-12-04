@@ -1,0 +1,126 @@
+{
+  "README.md": {
+    "bytes": 224,
+    "sha256": "6b542c8e05c6b91bee8a5e5a86ed53bacf1b9146ce178ee7a9442f9607f46d0b"
+  },
+  "REPORT.md": {
+    "bytes": 7358,
+    "sha256": "ea5f3793013ceee316e4b5ac3d7f8e341d919eee5c8d938dfcb434c5104382e3"
+  },
+  "TERMINAL.md": {
+    "bytes": 804,
+    "sha256": "3e26d3a796ef967feeb5030fc139a336451c46d56224f80e1e300ccb39908050"
+  },
+  "attrition_by_date.csv": {
+    "bytes": 6434,
+    "sha256": "5c8f1a9a5cde9b4abd32184614e1ed3b1375bdb094d6cca1e15519254a74adb9"
+  },
+  "audit_summary.json": {
+    "bytes": 3369,
+    "sha256": "0affdafb81d9ebabf687d31845388e006f2c44b29589eadc19ef25494bd2e7cc"
+  },
+  "audit_tick_2025_metadata_001.py": {
+    "bytes": 4483,
+    "sha256": "57eaab5c525fab08722a02aa0fa6bddd423dc4e94504e2261eb7ce1a84f2d7f7"
+  },
+  "audit_tick_2025_results_001.py": {
+    "bytes": 5233,
+    "sha256": "7c42d8fc70ecb90be698a665cd9bd32b030ac738a5653c45912e9cb59c74af9c"
+  },
+  "audit_tick_2025_source_001.py": {
+    "bytes": 2537,
+    "sha256": "a62fbdffef1a34aa86362cf83f00ec1d5c19e306cf449c6d0198896567b8d63a"
+  },
+  "days_2025.csv.gz": {
+    "bytes": 1550499,
+    "sha256": "a5753124a872e72c2155639203c1a7d644f83a7d5025cc092c111c4fdc07521a"
+  },
+  "excluded_stock_days_2025.csv.gz": {
+    "bytes": 5477,
+    "sha256": "2b9a6e2a59f9f135fd97f9a2d6b5f27e938ed9d5600647fc4969a846eaea2a7e"
+  },
+  "execution.json": {
+    "bytes": 2803,
+    "sha256": "64b60b54c7948b6d3366a0d892cb3eb844bef49682bde3220022d65ff4f97242"
+  },
+  "final_review.json": {
+    "bytes": 506,
+    "sha256": "da589cbbb38d778486ddebbd50533c22b9fcb631e17c1088e088e432a61da02a"
+  },
+  "input_tapes_sha256.json.gz": {
+    "bytes": 1020194,
+    "sha256": "a6d3c79235b4346d6dad581a741a6139d858ac083af3bf54d3455c701c495092"
+  },
+  "known_answer_tests.log": {
+    "bytes": 37,
+    "sha256": "c36bbeea6cf86226e00f51c426b5973ed02f90a287a05e68d09c40aee0019617"
+  },
+  "manifest_2025.json": {
+    "bytes": 1797415,
+    "sha256": "f0a75455f85398f6b40af8f2a95fefa0c6ab1adb3cf3e0dcd8f3182a42f1ae49"
+  },
+  "metadata_audit.json": {
+    "bytes": 1158,
+    "sha256": "37654b68dee30df28c93d95becca80d5f68e18a190172d53d85f30a1f4cb35af"
+  },
+  "preflight.json": {
+    "bytes": 2184,
+    "sha256": "8043515a8f30cac62dbc3f970a345c56e26156152f674fa103357b6414e4d43d"
+  },
+  "preflight_tick_2025_review_001.py": {
+    "bytes": 4926,
+    "sha256": "141d126060374ec10f6305295438fa8fc1784fdba51a80109f8c6d261e9b8da8"
+  },
+  "record_no_continuous_seal.csv": {
+    "bytes": 1650,
+    "sha256": "18e02ac4aeb21b89062b1d7bc68ce89620ac47b3d26297f3fcb72d0db601d552"
+  },
+  "report_tick_2025_review_001.py": {
+    "bytes": 9771,
+    "sha256": "9c247d8e20209b90cf37a7bcdd4eb5dca176bec7a8f4856ab479024040602a32"
+  },
+  "review_tick_2025_001.py": {
+    "bytes": 597,
+    "sha256": "7ff291ec6ed32cebd07c60049f8687003370743daccda61f1426aa6f184abd8f"
+  },
+  "run_plan.json": {
+    "bytes": 2214,
+    "sha256": "49cd8f5ef3854389fd39a2a67869725bd428314c2c026736008dcfa4b263a176"
+  },
+  "run_tick_2025_review_001.py": {
+    "bytes": 3733,
+    "sha256": "976e0429520f5c8e50a882ddf6c616d73ee3629df67df591bd8186f643a7b3b8"
+  },
+  "source_footer_audit.json": {
+    "bytes": 114397,
+    "sha256": "12e695c377de3d052e3b47a9a57fa4576a072299e7b83dc231c3085ecba11ade"
+  },
+  "source_unusable_stock_days.csv": {
+    "bytes": 4580,
+    "sha256": "b06dfeecbbeb007087b2b8ff6277262fdeab0c2962ed6917ccfd0f7368e6f05b"
+  },
+  "status.json": {
+    "bytes": 94,
+    "sha256": "fb612fde86d93be14ff46f1129b8c50a23cc510e995c51f23455859b99a47c5b"
+  },
+  "terminal.log": {
+    "bytes": 751,
+    "sha256": "7c8d7cbecb489d3fdb3de0af944f3ba2d5ac95a69c6647d12a18cb8c29d38676"
+  },
+  "tick_tape_2025_review_driver_001.md": {
+    "bytes": 1558,
+    "sha256": "63201ce5725e706c50c340dd327a7fab25a2075ce12c9e6dfc2fbc70a66921a5"
+  },
+  "tick_tape_2025_review_driver_001b.md": {
+    "bytes": 607,
+    "sha256": "59961dbf26dad817cbb579e0004fcb4a5390ea75426e1c54508b7dd184e8aa74"
+  },
+  "validation/checks.json": {
+    "bytes": 34781,
+    "sha256": "481e94cf67a932e5ed07bc65d90a34d1ddf998a0dcd516964796a63ebcad44a9"
+  },
+  "validation/fills.csv.gz": {
+    "bytes": 423373,
+    "sha256": "262c27e87487a2df139c9dbf25e1ff0a3d94279d599d781deaba6fe0a4c46a45"
+  }
+}

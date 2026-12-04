@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7uJLLxEVtRGWieMGbi7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"gap_range\", \"rationale\": \"Opening gap and intraday range describe how the stock reached the limit, and this proposal has stayed positive in most rounds.\", \"features\": [{\"name\": \"gap_open\", \"expr\": \"open / pre_close - 1\"}, {\"name\": \"range_pc\", \"expr\": \"(high - low) / pre_close\"}, {\"name\": \"z_logmv\", \"expr\": \"zscore(log(float_mv))\"}]}, {\"name\": \"market_regime_interact\", \"rationale\": \"Market-wide break rate and its change modulate how much a long streak or a strong seal is worth.\", \"features\": [{\"name\": \"lt_x_break\", \"expr\": \"limit_times * mkt_break\"}, {\"name\": \"seal_x_hold\", \"expr\": \"fd_amount / float_mv * (1 - mkt_break)\"}, {\"name\": \"dbreak\", \"expr\": \"mkt_break - mkt_break_prev\"}]}, {\"name\": \"turnover_relative\", \"rationale\": \"Turnover compared with recent volume, and turnover combined with board reopenings, show churn intensity.\", \"features\": [{\"name\": \"to_vs_vma5\", \"expr\": \"turnover_ratio / (a_VMA5 + 1e-9)\"}, {\"name\": \"to_x_open\", \"expr\": \"turnover_ratio * (open_times + 1)\"}, {\"name\": \"rank_amt_mv\", \"expr\": \"rank(amount * 1000 / float_mv)\"}]}, {\"name\": \"streak_relative\", \"rationale\": \"A stock's streak position relative to the day's highest board and the market's sealed-board momentum may matter.\", \"features\": [{\"name\": \"gap_to_top\", \"expr\": \"dmax(limit_times) - limit_times\"}, {\"name\": \"lt_dev\", \"expr\": \"limit_times - dmean(limit_times)\"}, {\"name\": \"mkt_u_growth\", \"expr\": \"mkt_u / (mkt_u_prev + 1)\"}]}, {\"name\": \"momentum_context\", \"rationale\": \"Prior run-up and float structure affect profit-taking pressure on the next day.\", \"features\": [{\"name\": \"float_share\", \"expr\": \"float_mv / total_mv\"}, {\"name\": \"rank_roc20\", \"expr\": \"rank(a_ROC20)\"}, {\"name\": \"lt_x_roc5\", \"expr\": \"limit_times * a_ROC5\"}]}, {\"name\": \"early_strong_seal\", \"rationale\": \"A seal amount weighted by how long the board stayed sealed captures sustained buying demand.\", \"features\": [{\"name\": \"seal_time_wt\", \"expr\": \"fd_amount / float_mv * (54000 - first_secs) / 3600\"}, {\"name\": \"clean_early\", \"expr\": \"(open_times < 1) * (first_secs < 36000)\"}, {\"name\": \"rank_first\", \"expr\": \"rank(first_secs)\"}]}, {\"name\": \"seal_vs_turnover_rank\", \"rationale\": \"Cross-sectional rank of seal strength relative to traded turnover, and seal relative to the day's mean.\", \"features\": [{\"name\": \"rank_seal_to\", \"expr\": \"rank(fd_amount / float_mv / (turnover_ratio + 0.1))\"}, {\"name\": \"seal_minus_mean\", \"expr\": \"(fd_amount / float_mv) - dmean(fd_amount / float_mv)\"}]}, {\"name\": \"volatility_context\", \"rationale\": \"A limit-up from a low-volatility base versus a high-volatility stock implies a different continuation probability.\", \"features\": [{\"name\": \"pct_over_std20\", \"expr\": \"pct_chg / (a_STD20 * 100 + 1e-6)\"}, {\"name\": \"rank_std20\", \"expr\": \"rank(a_STD20)\"}, {\"name\": \"rank_max60\", \"expr\": \"rank(a_MAX60)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 5913,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1282,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

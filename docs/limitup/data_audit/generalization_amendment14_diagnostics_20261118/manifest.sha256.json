@@ -1,0 +1,18 @@
+{
+  "README.md": "512a370b623fe1ac437ec0a511a655e9f8649a467c65f8b3d5b67882bbf4001a",
+  "archive_format.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "diag_refit_hold_lgbm_cpu.json": "2ba708170c86c402da70cb1dde3e4b85f0c6a7afc87fc4cc8da5c957eb106301",
+  "diag_refit_hold_lgbm_cpu.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "diag_refit_hold_logit.json": "d7f8a1f01405c2535218ee9698cb6eed1295283aba2968031a968f244f73ccae",
+  "environment.json": "8bd8c1eb5b79c6d6c52d3ca9f756a0e2a92c21ebb9f17d45bdc67264400ac924",
+  "perturb_noise_hold_lgbm_cpu_R1.json": "dab512209fb11e5d7f6cac500a2ad72f6b4efac4a1fff2dd0daa6b38c5ade46a",
+  "perturb_noise_hold_lgbm_cpu_R1.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "perturb_noise_hold_lgbm_cpu_R2.json": "129d87f2924c097adaf9d4a80b53bb0a2b0cbe1a351287342b11cb7f308d5640",
+  "perturb_noise_hold_lgbm_cpu_R2.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "perturb_noise_hold_logit_R1.json": "4721363ee86755b5f1e8a04fd7cdcd59be91988c2869665902889882aec7bc61",
+  "perturb_noise_hold_logit_R1.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "perturb_noise_hold_logit_R2.json": "6ad729ae3035727c912e9dd6d3852dcfac0453eedb87736072aa10e88bc838bf",
+  "perturb_noise_hold_logit_R2.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "run_checks.py": "b1de13b3e025bd73947d2e520b048a5b9f63b2955094e0d89aa058f9c2319090",
+  "status_snapshot.json": "3186f9976b3d3eb9f323d76204996c1798c841c781e7572b9551963913f563c2"
+}

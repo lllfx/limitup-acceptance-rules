@@ -1,0 +1,6 @@
+{
+  "dataset_binary_identical": true,
+  "native_parameters_identical": true,
+  "max_prediction_difference": 6.631735716133846e-10,
+  "implementation": "same sklearn estimator/native train, CPU Dataset.construct moved before GPU lock"
+}

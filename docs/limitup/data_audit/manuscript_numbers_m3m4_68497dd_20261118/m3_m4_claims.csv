@@ -1,0 +1,10 @@
+claim,kind,printed,exact_value,z_printed,z_exact,pooling,formula,source_file,json_field,passed
+M3/round1_search,archived,0.0106,0.010560098196860919,5.4,5.359585770497594,"R1 LLM run 2, round 1 proposal vs parent",,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,"proposal[round=1,name=seal_strength].search.mean",True
+M3/round1_promotion,archived,0.0063,0.006348405957174816,,,"same proposal, promotion window",,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,"proposal[round=1,name=seal_strength].promo.mean",True
+M3/round1_promotion_lower95,archived,-0.0018,-0.0018239635129409073,,,"same proposal, promotion window",,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,"proposal[round=1,name=seal_strength].promo.lower95",True
+M3/round5_promotion,archived,0.0117,0.011684827582856602,,,"R1 LLM run 2, round 5 head vs R1 root",,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,head_test[round=5].tests.F.mean,True
+M3/round5_promotion_lower95,archived,0.0049,0.004858400357798099,,,same head vs R1 root,,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,head_test[round=5].tests.F.lower95,True
+M3/round5_features,archived,13,13,,,13 added expressions; excludes the Alpha158 root columns,,loop_B_001_20261117/loop_R1_llm_2/ledger.jsonl,len(head_test[round=5].head),True
+M4/sealed_positive_share,archived,17.9,17.890014695645448,,,all sealed-window hold events,100 * sealed_base_rate (%),sealed_eval_001_20261117/sealed_eval_001/sealed_eval.json,100 * sealed_base_rate,True
+M4/constant_log_loss,derived,0.470,0.46972162305259085,,,constant probability p = sealed_base_rate; natural-log loss,"-p*ln(p) - (1-p)*ln(1-p), p=0.17890014695645448; units=nats",sealed_eval_001_20261117/sealed_eval_001/sealed_eval.json,sealed_base_rate,True
+M4/recovered_handbuilt_gain,derived,84,84.16666666666667,,,"8 moved R1 LLM F runs vs R2-root gain, same sealed events",100 * (0.0101 / 0.0120) = 84.16666666666667 (%); rounded manuscript inputs,sealed_eval_001_20261117/sealed_eval_001/sealed_eval.json,pooled[R1/llm/F/moved_runs].sealed.full.mean; contrasts[R2_root_over_R1_root].full.mean,True

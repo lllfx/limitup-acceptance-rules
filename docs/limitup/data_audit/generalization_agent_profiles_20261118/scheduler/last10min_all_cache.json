@@ -1,0 +1,38 @@
+{
+  "hold_lgbm": {
+    "model_years": 171,
+    "implied_completed_fits": 855,
+    "years": {
+      "2023": 57,
+      "2025": 57,
+      "2024": 57
+    }
+  },
+  "hold_mlp": {
+    "model_years": 177,
+    "implied_completed_fits": 885,
+    "years": {
+      "2023": 59,
+      "2024": 59,
+      "2025": 59
+    }
+  },
+  "seal_hgb": {
+    "model_years": 183,
+    "implied_completed_fits": 915,
+    "years": {
+      "2023": 61,
+      "2025": 61,
+      "2024": 61
+    }
+  },
+  "hold_logit": {
+    "model_years": 204,
+    "implied_completed_fits": 204,
+    "years": {
+      "2024": 68,
+      "2025": 68,
+      "2023": 68
+    }
+  }
+}

@@ -1,0 +1,47 @@
+--- a/experiments/limitup_pilot/freeze_events_sealed.py
++++ b/experiments/limitup_pilot/freeze_events_sealed.py
+@@ -19,6 +19,20 @@
+ from limitup_pilot import CONTRACT_REPORT, HARD_END, build_events
+ 
+ KINDS = ("daily", "stk_limit", "limit_list_d", "stock_st")
++
++
++def extra_have_only_future_labels(extra, cutoff):
++    """Allow extra historical rows only when none can be used by the registered training rule."""
++    return bool((extra["next_date"].notna() & (extra["next_date"] > cutoff)).all())
++
++
++def same_values(a, b, numeric):
++    """Keep exact numerical comparison; normalize only missing representations in text columns."""
++    if numeric:
++        return np.array_equal(a.to_numpy(float), b.to_numpy(float), equal_nan=True)
++    both_missing = a.isna() & b.isna()
++    both_present = a.notna() & b.notna()
++    return bool((both_missing | (both_present & a.astype(str).eq(b.astype(str)))).all())
+ 
+ 
+ def main():
+@@ -57,8 +71,11 @@
+     fkey = pd.MultiIndex.from_frame(frozen[["trade_date", "ts_code"]])
+     extra = dev[~key.isin(fkey)]
+     n_extra = int(len(extra))
+-    if len(extra) and extra["trade_date"].min() <= frozen["trade_date"].max():
+-        problems.append("%d development rows before the frozen table's last day are not in the frozen table" % len(extra))
++    # Appending future daily data can reveal the next date of historical suspended stocks.
++    # New historical rows are allowed only if all their labels are strictly after HARD_END;
++    # sealed_eval.py excludes such rows from training with nxt <= HARD_END.
++    if not extra_have_only_future_labels(extra, HARD_END):
++        problems.append("new development rows include a missing or development-period label date")
+     dev = dev[key.isin(fkey)].reset_index(drop=True)
+     if len(dev) != len(frozen) or not (dev["trade_date"].equals(frozen["trade_date"]) and dev["ts_code"].equals(frozen["ts_code"])):
+         problems.append("development rows differ in number or keys: %d vs %d" % (len(dev), len(frozen)))
+@@ -71,8 +88,7 @@
+                 continue
+             rows = settled if c in future else np.ones(len(dev), bool)     # labels of the last development day now exist
+             a, b = dev[c][rows], frozen[c][rows]
+-            same = np.array_equal(a.to_numpy(float), b.to_numpy(float), equal_nan=True) if frozen[c].dtype.kind in "fiub" \
+-                else a.astype(str).equals(b.astype(str))
++            same = same_values(a, b, frozen[c].dtype.kind in "fiub")
+             if not same:
+                 problems.append("column differs on development rows: %s" % c)
+     ev.to_parquet(os.path.join(args.out, "events_sealed.parquet"), index=False)

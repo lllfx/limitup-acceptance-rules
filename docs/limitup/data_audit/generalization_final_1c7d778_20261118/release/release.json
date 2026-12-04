@@ -1,0 +1,110 @@
+{
+  "authorization_commit": "1c7d778",
+  "at_utc": "2026-11-18T06:14:27.584005+00:00",
+  "run0_action": "continue",
+  "run0_pid": 2874557,
+  "run0_initial_state": "stopped",
+  "decision_inputs": "process state only; old run ledger not opened before release",
+  "budgets": {
+    "hold_logit/R1": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/budget_R1.json",
+      "existed": true,
+      "initial": {
+        "usd": 0.03018,
+        "calls": 1,
+        "in": 2290,
+        "out": 1051
+      },
+      "cap_usd": 5
+    },
+    "hold_logit/R2": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/budget_R2.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "seal_hgb/R1": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/seal_hgb/budget_R1.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "seal_hgb/R2": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/seal_hgb/budget_R2.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "hold_mlp/R1": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/budget_R1.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "hold_mlp/R2": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/budget_R2.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "hold_lgbm_cpu/R1": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/budget_R1.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    },
+    "hold_lgbm_cpu/R2": {
+      "path": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/budget_R2.json",
+      "existed": false,
+      "initial": {
+        "usd": 0.0,
+        "calls": 0,
+        "in": 0,
+        "out": 0
+      },
+      "cap_usd": 5
+    }
+  },
+  "interface_gate": "correct response model and at least one parsed proposal; no all-valid requirement",
+  "prompts_seeds_rules_rounds_thresholds": "unchanged",
+  "key_source": "ANTHROPIC_API_KEY from the existing official experiment process environment; never serialized",
+  "official_api": "https://api.anthropic.com/v1/messages",
+  "proxy_enabled": true,
+  "source_commit": "1c7d778",
+  "run0_source_exception": "existing process at 692c26e continued unchanged as explicitly registered",
+  "forbidden_gpus": [
+    5,
+    6,
+    7
+  ]
+}

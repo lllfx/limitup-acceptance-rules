@@ -1,0 +1,44 @@
+{
+  "recorded_at_utc": "2026-11-17T14:02:09.888360+00:00",
+  "registered_revisions": [
+    {
+      "revision": 1,
+      "commit": "28301473acd41adeac256025e09cf753ce9d13cf",
+      "reason": "renamed-code conflicts; keep current code"
+    },
+    {
+      "revision": 2,
+      "commit": "8c03b01bc69330cfe4c980bb08860c97d3adfa86",
+      "reason": "user cutoff 20261116, development guard and cross-sectional identity"
+    }
+  ],
+  "all_revisions_before_any_sealed_result": true,
+  "build_attempts": [
+    {
+      "attempt": 1,
+      "source_commit": "7ccae988bd036c0abde180866d6cc7675ca01040",
+      "directory": "events_sealed_001",
+      "started_at_utc": "2026-11-17T09:41:09.052263+00:00",
+      "returncode": 1,
+      "failure": "alias conflict before identity check"
+    },
+    {
+      "attempt": 2,
+      "source_commit": "28301473acd41adeac256025e09cf753ce9d13cf",
+      "directory": "events_sealed_002",
+      "started_at_utc": "2026-11-17T10:14:16.499418+00:00",
+      "returncode": 1,
+      "failure": "identity guard extra-history/text representation false positives"
+    },
+    {
+      "attempt": 3,
+      "source_commit": "8c03b01bc69330cfe4c980bb08860c97d3adfa86",
+      "directory": "events_sealed_003",
+      "status": "passed",
+      "started_at_utc": "2026-11-17T14:00:28.594889+00:00",
+      "finished_at_utc": "2026-11-17T14:04:51.272713+00:00",
+      "returncode": 0
+    }
+  ],
+  "diagnostic_empty_file_failure_recorded_separately": "sealed_execution_002"
+}

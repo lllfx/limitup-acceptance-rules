@@ -1,0 +1,32 @@
+{
+ "task": "hold",
+ "model": "lgbm_cpu",
+ "root": "R1",
+ "perturbed_gains": [
+  -0.00013311049947804413,
+  7.230295404107681e-05,
+  2.581101908036701e-05,
+  3.23147919851573e-05,
+  5.2511956721428825e-05,
+  1.5285536309690455e-05,
+  0.00018620382217587135,
+  -0.00012722004633245804
+ ],
+ "sigma_p": 9.906092413389845e-05,
+ "cells": {
+  "llm": {
+   "runs": 10,
+   "sigma0": 0.00012653615789129337,
+   "moved_registered": 9,
+   "moved_with_sigma_p": 9,
+   "ledger_disagrees": []
+  },
+  "random": {
+   "runs": 10,
+   "sigma0": 0.00012653615789129337,
+   "moved_registered": 5,
+   "moved_with_sigma_p": 5,
+   "ledger_disagrees": []
+  }
+ }
+}

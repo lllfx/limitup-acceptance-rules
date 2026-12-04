@@ -1,0 +1,122 @@
+{
+  "status": "running",
+  "controller_pid": 2935135,
+  "started_utc": "2026-11-18T06:14:27.584571+00:00",
+  "source_commit": "1c7d778",
+  "run0_action": "continue",
+  "jobs": {},
+  "postprocess": "waiting for all 160 runs",
+  "updated_utc": "2026-11-18T06:19:27.907072+00:00",
+  "completed_llm": 0,
+  "planned_llm": 80,
+  "completed_random": 80,
+  "completed_total": 80,
+  "planned_total": 160,
+  "by_setting": {
+    "hold_logit": 0,
+    "seal_hgb": 0,
+    "hold_mlp": 0,
+    "hold_lgbm_cpu": 0
+  },
+  "active": [
+    {
+      "setting": "hold_logit",
+      "root": "R1",
+      "run_id": 0,
+      "pid": 2874557
+    },
+    {
+      "setting": "hold_logit",
+      "root": "R2",
+      "run_id": 0,
+      "pid": 2935157
+    },
+    {
+      "setting": "seal_hgb",
+      "root": "R1",
+      "run_id": 0,
+      "pid": 2935158
+    },
+    {
+      "setting": "seal_hgb",
+      "root": "R2",
+      "run_id": 0,
+      "pid": 2935159
+    },
+    {
+      "setting": "hold_mlp",
+      "root": "R1",
+      "run_id": 0,
+      "pid": 2935160
+    },
+    {
+      "setting": "hold_mlp",
+      "root": "R2",
+      "run_id": 0,
+      "pid": 2935161
+    },
+    {
+      "setting": "hold_lgbm_cpu",
+      "root": "R1",
+      "run_id": 0,
+      "pid": 2935162
+    },
+    {
+      "setting": "hold_lgbm_cpu",
+      "root": "R2",
+      "run_id": 0,
+      "pid": 2935163
+    }
+  ],
+  "blocked": [],
+  "budgets": {
+    "hold_logit/R1": {
+      "usd": 0.226056,
+      "calls": 5,
+      "in": 18364,
+      "out": 7630
+    },
+    "hold_logit/R2": {
+      "usd": 0.176404,
+      "calls": 4,
+      "in": 14646,
+      "out": 5891
+    },
+    "seal_hgb/R1": {
+      "usd": 0.067416,
+      "calls": 2,
+      "in": 6064,
+      "out": 2158
+    },
+    "seal_hgb/R2": {
+      "usd": 0.08338000000000001,
+      "calls": 2,
+      "in": 6230,
+      "out": 2923
+    },
+    "hold_mlp/R1": {
+      "usd": 0.11585999999999999,
+      "calls": 3,
+      "in": 9005,
+      "out": 3992
+    },
+    "hold_mlp/R2": {
+      "usd": 0.096248,
+      "calls": 3,
+      "in": 9777,
+      "out": 2857
+    },
+    "hold_lgbm_cpu/R1": {
+      "usd": 0.112708,
+      "calls": 3,
+      "in": 8787,
+      "out": 3878
+    },
+    "hold_lgbm_cpu/R2": {
+      "usd": 0.065168,
+      "calls": 2,
+      "in": 5882,
+      "out": 2082
+    }
+  }
+}

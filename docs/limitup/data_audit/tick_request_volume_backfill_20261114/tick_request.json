@@ -1,0 +1,48 @@
+{
+  "rows": 59275,
+  "days": 1455,
+  "stocks": 1554,
+  "range": [
+    "20200102",
+    "20251231"
+  ],
+  "excluded_st": 16780,
+  "by_year": {
+    "2020": {
+      "price_only": 752,
+      "record_U": 5873,
+      "record_Z": 2061
+    },
+    "2021": {
+      "price_only": 728,
+      "record_U": 6959,
+      "record_Z": 2263
+    },
+    "2022": {
+      "price_only": 844,
+      "record_U": 8658,
+      "record_Z": 3079
+    },
+    "2023": {
+      "price_only": 441,
+      "record_U": 4108,
+      "record_Z": 1518
+    },
+    "2024": {
+      "price_only": 1594,
+      "record_U": 7419,
+      "record_Z": 3089
+    },
+    "2025": {
+      "price_only": 460,
+      "record_U": 6898,
+      "record_Z": 2531
+    }
+  },
+  "sha256": "25d8baa169bc35f62120af44405f7705e841885c295b15203cd353814812e9b3",
+  "source_request_sha256": "bfb57398d6e9a8f4269e35b9059df9ec0066cc1a985033ca199674461f3d0c46",
+  "volume_backfilled": 38,
+  "remaining_missing_prev_vol_shares": 133,
+  "sample_changed": false,
+  "missing_reason": "listing_first_day_no_history"
+}

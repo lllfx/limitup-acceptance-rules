@@ -1,0 +1,13 @@
+{
+  "audit.log": "d7c45f01a00832651ebf64e5eade316cca2d259449662c68b7b51b2ed41ab0a1",
+  "audit_r4.py": "8546f30ce1440226794a4e6dd861f44e444270527cbe016a7cb6514796740152",
+  "audit_summary.json": "fefd767ac9614ca999dd2d5181fe62cbad1c2285c3d12917163f0642c7d1e54b",
+  "build_report.py": "4f95596fa731231494335178e882c1b2caad0604855a26ff6ea3007b22bf9ca2",
+  "changed_rows.csv": "e134ec12e5bbdc39e8ffdec4afdfa2fe9f7bd06aec5a1a4ceca26b08b9922d4b",
+  "checks.json": "7502990a224fc622a94ad20fb46a07f942d65e62ad0464518c42829a3c12c109",
+  "execution.json": "6ab437e55814a40a42202705346bada541a8aed46379abec0bf51dca9f0f2a39",
+  "external_artifacts.json": "d318532acd42b9730cb47651542451e9cddb506ab402ee86b853e4ab36d73eca",
+  "known_answer_tests.log": "c36bbeea6cf86226e00f51c426b5973ed02f90a287a05e68d09c40aee0019617",
+  "run_limit_tape_r4_001.py": "432b19a638e84cf9e6082e10b20e3bb67df6ce5a4d0cfc94e972df4b9317d0f7",
+  "terminal.log": "b754ce2e9b1c0c99ddb246e3e5b1070372452a5105344eb6145b2cee65e040d1"
+}

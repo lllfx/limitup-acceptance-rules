@@ -1,0 +1,61 @@
+{
+  "synthetic_only": true,
+  "rows": 40000,
+  "features": 158,
+  "train_rows": 30000,
+  "results": {
+    "lgbm": {
+      "entries": [
+        {
+          "backend": "cpu_original",
+          "seconds": [
+            7.3064500177279115,
+            7.229280038271099,
+            7.195085388142616
+          ],
+          "median_seconds": 7.229280038271099,
+          "max_same_seed_loss_difference": 0.0
+        },
+        {
+          "backend": "gpu_amended",
+          "seconds": [
+            2.6173808723688126,
+            1.887748301960528,
+            1.8459991966374218
+          ],
+          "median_seconds": 1.887748301960528,
+          "max_same_seed_loss_difference": 7.372755739254444e-10
+        }
+      ],
+      "observed_median_speed_ratio": 3.829578355739006,
+      "identical_estimator_implementation": true
+    },
+    "mlp": {
+      "entries": [
+        {
+          "backend": "cpu_original",
+          "seconds": [
+            2.108977409079671,
+            2.1114208470098674,
+            2.0943886870518327
+          ],
+          "median_seconds": 2.108977409079671,
+          "max_same_seed_loss_difference": 0.0
+        },
+        {
+          "backend": "gpu_amended",
+          "seconds": [
+            11.083131986670196,
+            9.435444802045822,
+            9.45105723803863
+          ],
+          "median_seconds": 9.45105723803863,
+          "max_same_seed_loss_difference": 0.0
+        }
+      ],
+      "observed_median_speed_ratio": 0.22314724754723264,
+      "identical_estimator_implementation": false
+    }
+  },
+  "note": "Different CPU/CUDA tree learners; PyTorch MLP is an implementation revision, not a bitwise-equivalent sklearn fit."
+}

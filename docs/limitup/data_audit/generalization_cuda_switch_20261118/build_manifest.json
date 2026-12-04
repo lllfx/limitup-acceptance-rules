@@ -1,0 +1,10 @@
+{
+  "lightgbm_version": "4.6.0",
+  "backend": "CUDA",
+  "build_cuda_toolkit": "11.3.109",
+  "gpu_architecture": "sm80",
+  "library_sha256": "5676f60b3c698b73324c2296c99f7cb96926b408d8b10f64c2e11738aff8d3cd",
+  "library_bytes": 21280536,
+  "isolated_package": "/tmp/recap_generalization_gpu_deps/lightgbm",
+  "original_environment_unchanged": true
+}

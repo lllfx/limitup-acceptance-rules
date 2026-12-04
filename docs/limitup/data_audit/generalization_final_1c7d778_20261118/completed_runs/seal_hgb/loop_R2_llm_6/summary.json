@@ -1,0 +1,49 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 6,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 1,
+  "feature is missing on more than 95% of the training events": 3
+ },
+ "head": [
+  "(up_limit - open) / (up_limit - pre_close)",
+  "log_float_cap_prev * (1 + board20 + board30)",
+  "0.01 / (up_limit - pre_close)",
+  "gap_open / (up_limit / pre_close - 1) - 0.1 * log_float_cap_prev",
+  "(first_secs > 7200) * log(n_sealed_before + 1)"
+ ],
+ "spend_usd": 0.268436,
+ "seconds": 973.009224653244,
+ "sigma0": 0.00031028620930443625,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "(up_limit - open) / (up_limit - pre_close)",
+    "log_float_cap_prev * (1 + board20 + board30)",
+    "0.01 / (up_limit - pre_close)",
+    "gap_open / (up_limit / pre_close - 1) - 0.1 * log_float_cap_prev"
+   ],
+   "promo_gain_over_root": 0.001178998262159197
+  },
+  "ttest": {
+   "features": [
+    "(up_limit - open) / (up_limit - pre_close)",
+    "log_float_cap_prev * (1 + board20 + board30)",
+    "0.01 / (up_limit - pre_close)"
+   ],
+   "promo_gain_over_root": 0.0007566673090296947
+  },
+  "sign": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "date": "20241008",
+  "stocks_recounted": 934,
+  "missing_counters_recovered": 243,
+  "recovered_eligible": 170,
+  "existing_691_recount_matches": true,
+  "existing_records_compared": 691,
+  "source_conflict_stock_days": [],
+  "recovered_missing_conflict_stock_days": [],
+  "missing_open_auction_trade_count": 657,
+  "orders_duplicate_exact_total": 0,
+  "deals_duplicate_exact_total": 0,
+  "raw_files": {
+    "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20241008/逐笔委托.parquet": {
+      "sha256_before": "6e8590f3b73bd040f93ab591ceb354fae1f82be7f165a86a0c15221914260984",
+      "bytes": 374318580,
+      "sha256_after": "6e8590f3b73bd040f93ab591ceb354fae1f82be7f165a86a0c15221914260984"
+    },
+    "/workspace/public/paper3/new_stock_c/data/wind_data_2024/parquet_data/20241008/逐笔成交.parquet": {
+      "sha256_before": "07ce682f0db63dbf4630ecb8918392b9ade830f9a933334b7082e0482758e88e",
+      "bytes": 577906246,
+      "sha256_after": "07ce682f0db63dbf4630ecb8918392b9ade830f9a933334b7082e0482758e88e"
+    }
+  },
+  "source_exporter_sha256": "85c206e4be78794ea4565c032cd2efbc603996a5c5c41cc17f0fa426798898b5",
+  "dedupe_function_sha256": "877959fc9a3ab4bafab4c58ac4f9f11f44a918ae150308824d19c652f3203056",
+  "cpp_run": false,
+  "original_metadata_modified": false,
+  "seconds": 93.90620278590359
+}

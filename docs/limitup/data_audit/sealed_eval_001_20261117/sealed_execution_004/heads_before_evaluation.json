@@ -1,0 +1,2417 @@
+{
+  "runs": [
+    {
+      "run": "loop_R1_llm_0",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "rank(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(fd_amount / float_mv)"
+        ],
+        "naive": [
+          "rank(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(fd_amount / float_mv)",
+          "limit_times",
+          "open_times",
+          "rank(limit_times)",
+          "fd_amount / (amount * 1000 + 1)",
+          "zscore(slog(fd_amount))",
+          "rank(first_secs)",
+          "up_limit / pre_close - 1",
+          "(up_limit / pre_close - 1) * rank(fd_amount / float_mv)",
+          "(up_limit / pre_close - 1) * limit_times",
+          "rank(close)",
+          "float_mv / total_mv",
+          "rank(n_sealed_before)"
+        ],
+        "ttest": [
+          "rank(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(fd_amount / float_mv)"
+        ],
+        "sign": [
+          "rank(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(fd_amount / float_mv)",
+          "limit_times",
+          "open_times",
+          "rank(limit_times)",
+          "fd_amount / (amount * 1000 + 1)",
+          "zscore(slog(fd_amount))",
+          "rank(first_secs)",
+          "up_limit / pre_close - 1",
+          "(up_limit / pre_close - 1) * rank(fd_amount / float_mv)",
+          "(up_limit / pre_close - 1) * limit_times"
+        ],
+        "explore": [
+          "rank(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(fd_amount / float_mv)",
+          "limit_times",
+          "open_times",
+          "rank(limit_times)",
+          "fd_amount / (amount * 1000 + 1)",
+          "zscore(slog(fd_amount))",
+          "rank(first_secs)",
+          "up_limit / pre_close - 1",
+          "(up_limit / pre_close - 1) * rank(fd_amount / float_mv)",
+          "(up_limit / pre_close - 1) * limit_times",
+          "rank(close)",
+          "float_mv / total_mv",
+          "rank(n_sealed_before)",
+          "last_secs",
+          "last_secs - first_secs"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_1",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "log(close)",
+          "rank(close)",
+          "rank(float_mv)",
+          "turnover_ratio * a_VMA5",
+          "rank(amount)",
+          "float_mv / total_mv",
+          "open_times < 1",
+          "fd_amount / float_mv * (open_times < 1)",
+          "rank(last_secs)"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "log(close)",
+          "rank(close)",
+          "rank(float_mv)",
+          "turnover_ratio * a_VMA5",
+          "rank(amount)",
+          "float_mv / total_mv",
+          "open_times < 1",
+          "fd_amount / float_mv * (open_times < 1)",
+          "rank(last_secs)",
+          "turnover_ratio * a_VMA20",
+          "turnover_ratio * a_VMA60",
+          "a_VMA5 / (a_VMA60 + 0.0001)"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "log(close)",
+          "rank(close)",
+          "rank(float_mv)",
+          "turnover_ratio * a_VMA5",
+          "rank(amount)",
+          "float_mv / total_mv",
+          "open_times < 1",
+          "fd_amount / float_mv * (open_times < 1)",
+          "rank(last_secs)"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "log(close)",
+          "rank(close)",
+          "rank(float_mv)",
+          "turnover_ratio * a_VMA5",
+          "rank(amount)",
+          "float_mv / total_mv",
+          "open_times < 1",
+          "fd_amount / float_mv * (open_times < 1)",
+          "rank(last_secs)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "log(close)",
+          "rank(close)",
+          "rank(float_mv)",
+          "turnover_ratio * a_VMA5",
+          "rank(amount)",
+          "float_mv / total_mv",
+          "open_times < 1",
+          "fd_amount / float_mv * (open_times < 1)",
+          "rank(last_secs)",
+          "turnover_ratio * a_VMA20",
+          "turnover_ratio * a_VMA60",
+          "a_VMA5 / (a_VMA60 + 0.0001)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_2",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+          "log(float_mv)",
+          "turnover_ratio",
+          "rank(turnover_ratio)",
+          "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(fd_amount)"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+          "log(float_mv)",
+          "turnover_ratio",
+          "rank(turnover_ratio)",
+          "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(fd_amount)"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+          "log(float_mv)",
+          "turnover_ratio",
+          "rank(turnover_ratio)",
+          "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(fd_amount)"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+          "log(float_mv)",
+          "turnover_ratio",
+          "rank(turnover_ratio)",
+          "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(fd_amount)",
+          "dmax(limit_times) - limit_times",
+          "limit_times - dmean(limit_times)",
+          "mkt_u / (mkt_u_prev + 1)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "open_times / ((last_secs - first_secs) / 3600 + 0.1)",
+          "log(float_mv)",
+          "turnover_ratio",
+          "rank(turnover_ratio)",
+          "(fd_amount / float_mv) / dmax(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(fd_amount)",
+          "dmax(limit_times) - limit_times",
+          "limit_times - dmean(limit_times)",
+          "mkt_u / (mkt_u_prev + 1)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_3",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(amount)",
+          "turnover_ratio / limit_times",
+          "open_times * limit_times",
+          "rank(turnover_ratio) - rank(limit_times)",
+          "n_sealed_before",
+          "rank(last_secs)",
+          "first_secs - dmin(first_secs)",
+          "(up_limit - pre_close) / pre_close",
+          "close / (amount * 10 / vol)",
+          "(close - low) / pre_close"
+        ],
+        "ttest": [],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(amount)",
+          "turnover_ratio / limit_times",
+          "open_times * limit_times",
+          "rank(turnover_ratio) - rank(limit_times)",
+          "n_sealed_before",
+          "rank(last_secs)",
+          "first_secs - dmin(first_secs)",
+          "(up_limit - pre_close) / pre_close",
+          "close / (amount * 10 / vol)",
+          "(close - low) / pre_close"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(amount)",
+          "turnover_ratio / limit_times",
+          "open_times * limit_times",
+          "rank(turnover_ratio) - rank(limit_times)",
+          "n_sealed_before",
+          "rank(last_secs)",
+          "first_secs - dmin(first_secs)",
+          "(up_limit - pre_close) / pre_close",
+          "close / (amount * 10 / vol)",
+          "(close - low) / pre_close"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_4",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "open_times",
+          "limit_times / dmax(limit_times)",
+          "rank(float_mv)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(limit_times)",
+          "limit_times * mkt_break",
+          "dmax(limit_times) - limit_times",
+          "(low >= up_limit * 0.999)",
+          "turnover_ratio * (open_times + 1)",
+          "rank(amount)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "open_times",
+          "limit_times / dmax(limit_times)",
+          "rank(float_mv)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(limit_times)",
+          "limit_times * mkt_break",
+          "dmax(limit_times) - limit_times",
+          "(low >= up_limit * 0.999)",
+          "turnover_ratio * (open_times + 1)",
+          "rank(amount)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "open_times",
+          "limit_times / dmax(limit_times)",
+          "rank(float_mv)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(limit_times)",
+          "limit_times * mkt_break",
+          "dmax(limit_times) - limit_times",
+          "(low >= up_limit * 0.999)",
+          "turnover_ratio * (open_times + 1)",
+          "rank(amount)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "open_times",
+          "limit_times / dmax(limit_times)",
+          "rank(float_mv)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(limit_times)",
+          "limit_times * mkt_break",
+          "dmax(limit_times) - limit_times",
+          "(low >= up_limit * 0.999)",
+          "turnover_ratio * (open_times + 1)",
+          "rank(amount)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "open_times",
+          "limit_times / dmax(limit_times)",
+          "rank(float_mv)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(limit_times)",
+          "limit_times * mkt_break",
+          "dmax(limit_times) - limit_times",
+          "(low >= up_limit * 0.999)",
+          "turnover_ratio * (open_times + 1)",
+          "rank(amount)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "fd_amount / dmax(fd_amount)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_5",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(first_secs)"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(first_secs)",
+          "where(limit_times <= 1, a_MAX60, -1)",
+          "where(limit_times <= 1, a_ROC20, -1)",
+          "where(limit_times <= 1, a_VMA5 / (a_VMA20 + 1e-9), -1)"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(first_secs)"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(first_secs)",
+          "where(limit_times <= 1, a_MAX60, -1)",
+          "where(limit_times <= 1, a_ROC20, -1)",
+          "where(limit_times <= 1, a_VMA5 / (a_VMA20 + 1e-9), -1)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(float_mv)",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "rank(fd_amount / (amount * 1000))",
+          "rank(first_secs)",
+          "where(limit_times <= 1, a_MAX60, -1)",
+          "where(limit_times <= 1, a_ROC20, -1)",
+          "where(limit_times <= 1, a_VMA5 / (a_VMA20 + 1e-9), -1)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_6",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "turnover_ratio",
+          "zscore(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(close)",
+          "log(close)",
+          "float_mv / total_mv",
+          "first_secs",
+          "last_secs - first_secs",
+          "open_times",
+          "up_limit / pre_close - 1",
+          "(open / pre_close - 1) / (up_limit / pre_close - 1)",
+          "(high - low) / (up_limit - pre_close)"
+        ],
+        "ttest": [],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "turnover_ratio",
+          "zscore(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(close)",
+          "log(close)",
+          "float_mv / total_mv",
+          "first_secs",
+          "last_secs - first_secs",
+          "open_times",
+          "up_limit / pre_close - 1",
+          "(open / pre_close - 1) / (up_limit / pre_close - 1)",
+          "(high - low) / (up_limit - pre_close)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "limit_times >= dmax(limit_times)",
+          "turnover_ratio",
+          "zscore(turnover_ratio)",
+          "rank(float_mv)",
+          "rank(close)",
+          "log(close)",
+          "float_mv / total_mv",
+          "first_secs",
+          "last_secs - first_secs",
+          "open_times",
+          "up_limit / pre_close - 1",
+          "(open / pre_close - 1) / (up_limit / pre_close - 1)",
+          "(high - low) / (up_limit - pre_close)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_7",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "zscore(log(float_mv))",
+          "rank(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(first_secs)",
+          "rank(fd_amount / float_mv)",
+          "up_limit / pre_close",
+          "open / pre_close - 1",
+          "log(close)",
+          "first_secs - dmean(first_secs)",
+          "zscore(log(float_mv)) * limit_times"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "zscore(log(float_mv))",
+          "rank(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(first_secs)",
+          "rank(fd_amount / float_mv)",
+          "up_limit / pre_close",
+          "open / pre_close - 1",
+          "log(close)",
+          "first_secs - dmean(first_secs)",
+          "zscore(log(float_mv)) * limit_times"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "zscore(log(float_mv))",
+          "rank(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(first_secs)",
+          "rank(fd_amount / float_mv)",
+          "up_limit / pre_close",
+          "open / pre_close - 1",
+          "log(close)",
+          "first_secs - dmean(first_secs)",
+          "zscore(log(float_mv)) * limit_times"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "zscore(log(float_mv))",
+          "rank(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(first_secs)",
+          "rank(fd_amount / float_mv)",
+          "up_limit / pre_close",
+          "open / pre_close - 1",
+          "log(close)",
+          "first_secs - dmean(first_secs)",
+          "zscore(log(float_mv)) * limit_times"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "zscore(log(float_mv))",
+          "rank(turnover_ratio)",
+          "float_mv / total_mv",
+          "rank(first_secs)",
+          "rank(fd_amount / float_mv)",
+          "up_limit / pre_close",
+          "open / pre_close - 1",
+          "log(close)",
+          "first_secs - dmean(first_secs)",
+          "zscore(log(float_mv)) * limit_times"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_8",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio",
+          "log(float_mv)",
+          "zscore(turnover_ratio)",
+          "zscore(log(float_mv))",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio",
+          "log(float_mv)",
+          "zscore(turnover_ratio)",
+          "zscore(log(float_mv))",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio",
+          "log(float_mv)",
+          "zscore(turnover_ratio)",
+          "zscore(log(float_mv))",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio",
+          "log(float_mv)",
+          "zscore(turnover_ratio)",
+          "zscore(log(float_mv))",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "fd_amount / dmax(fd_amount)"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "first_secs",
+          "last_secs",
+          "open_times",
+          "turnover_ratio",
+          "log(float_mv)",
+          "zscore(turnover_ratio)",
+          "zscore(log(float_mv))",
+          "float_mv / total_mv",
+          "rank(fd_amount / float_mv)",
+          "fd_amount / dmax(fd_amount)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_llm_9",
+      "root": "R1",
+      "proposer": "llm",
+      "heads": {
+        "F": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "log(amount) - dmean(log(amount))",
+          "amount * 1000 / float_mv",
+          "open / pre_close - 1",
+          "(high - low) / pre_close",
+          "(last_secs - 34200) * (open_times + 1)",
+          "up_limit / pre_close - 1",
+          "limit_times * (up_limit / pre_close - 1)",
+          "a_ROC5 / (limit_times + 1)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "rank(fd_amount / (amount * 1000))"
+        ],
+        "naive": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "log(amount) - dmean(log(amount))",
+          "amount * 1000 / float_mv",
+          "open / pre_close - 1",
+          "(high - low) / pre_close",
+          "(last_secs - 34200) * (open_times + 1)",
+          "up_limit / pre_close - 1",
+          "limit_times * (up_limit / pre_close - 1)",
+          "a_ROC5 / (limit_times + 1)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "rank(fd_amount / (amount * 1000))"
+        ],
+        "ttest": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "log(amount) - dmean(log(amount))",
+          "amount * 1000 / float_mv",
+          "open / pre_close - 1",
+          "(high - low) / pre_close",
+          "(last_secs - 34200) * (open_times + 1)",
+          "up_limit / pre_close - 1",
+          "limit_times * (up_limit / pre_close - 1)",
+          "a_ROC5 / (limit_times + 1)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "rank(fd_amount / (amount * 1000))"
+        ],
+        "sign": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "log(amount) - dmean(log(amount))",
+          "amount * 1000 / float_mv",
+          "open / pre_close - 1",
+          "(high - low) / pre_close",
+          "(last_secs - 34200) * (open_times + 1)",
+          "up_limit / pre_close - 1",
+          "limit_times * (up_limit / pre_close - 1)",
+          "a_ROC5 / (limit_times + 1)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "rank(fd_amount / (amount * 1000))"
+        ],
+        "explore": [
+          "fd_amount / float_mv",
+          "fd_amount / (amount * 1000)",
+          "limit_times",
+          "rank(limit_times)",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "log(amount) - dmean(log(amount))",
+          "amount * 1000 / float_mv",
+          "open / pre_close - 1",
+          "(high - low) / pre_close",
+          "(last_secs - 34200) * (open_times + 1)",
+          "up_limit / pre_close - 1",
+          "limit_times * (up_limit / pre_close - 1)",
+          "a_ROC5 / (limit_times + 1)",
+          "rank(fd_amount / float_mv)",
+          "rank(first_secs)",
+          "rank(fd_amount / (amount * 1000))"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_0",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "where(a_SUMD5>dmean(a_SUMD5),a_CORD60,0)",
+          "a_IMAX20-first_secs",
+          "turnover_ratio*vol",
+          "rank(close)-rank(a_VSTD5)",
+          "(a_KMID2-a_VMA30)/a_QTLU60",
+          "limit_times",
+          "zscore(a_STD60)",
+          "a_IMIN10/a_WVMA60",
+          "rank(low)"
+        ],
+        "ttest": [],
+        "sign": [
+          "where(a_SUMD5>dmean(a_SUMD5),a_CORD60,0)",
+          "a_IMAX20-first_secs",
+          "turnover_ratio*vol",
+          "rank(close)-rank(a_VSTD5)",
+          "(a_KMID2-a_VMA30)/a_QTLU60",
+          "limit_times",
+          "zscore(a_STD60)",
+          "a_IMIN10/a_WVMA60",
+          "rank(low)",
+          "rank(open)",
+          "(a_RSQR10-a_RANK60)/a_CNTP60",
+          "where(pct_chg>dmean(pct_chg),mkt_break,0)"
+        ],
+        "explore": [
+          "where(a_SUMD5>dmean(a_SUMD5),a_CORD60,0)",
+          "a_IMAX20-first_secs",
+          "turnover_ratio*vol",
+          "rank(close)-rank(a_VSTD5)",
+          "(a_KMID2-a_VMA30)/a_QTLU60",
+          "limit_times",
+          "zscore(a_STD60)",
+          "a_IMIN10/a_WVMA60",
+          "rank(low)",
+          "rank(open)",
+          "(a_RSQR10-a_RANK60)/a_CNTP60",
+          "where(pct_chg>dmean(pct_chg),mkt_break,0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_1",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "rank(a_MAX10)-rank(mkt_break_prev)",
+          "zscore(total_mv)",
+          "a_QTLD60/mkt_break",
+          "zscore(last_secs)"
+        ],
+        "naive": [
+          "rank(a_MAX10)-rank(mkt_break_prev)",
+          "zscore(total_mv)",
+          "a_QTLD60/mkt_break",
+          "zscore(last_secs)",
+          "rank(a_CNTP60)",
+          "zscore(high)",
+          "(a_ROC10-a_IMIN30)/a_QTLD5",
+          "(a_IMXD20-a_ROC10)/a_VMA5",
+          "a_MIN20-limit_times",
+          "(a_BETA60-total_mv)/a_CORD10",
+          "rank(a_CORR5)-rank(a_IMAX30)",
+          "a_MAX60-a_VSUMN5",
+          "where(a_KMID2>dmean(a_KMID2),open,0)"
+        ],
+        "ttest": [
+          "rank(a_MAX10)-rank(mkt_break_prev)",
+          "zscore(total_mv)",
+          "a_QTLD60/mkt_break",
+          "zscore(last_secs)",
+          "rank(a_CNTP60)",
+          "zscore(high)",
+          "(a_ROC10-a_IMIN30)/a_QTLD5"
+        ],
+        "sign": [
+          "rank(a_MAX10)-rank(mkt_break_prev)",
+          "zscore(total_mv)",
+          "a_QTLD60/mkt_break",
+          "zscore(last_secs)",
+          "rank(a_CNTP60)",
+          "zscore(high)",
+          "(a_ROC10-a_IMIN30)/a_QTLD5",
+          "(a_IMXD20-a_ROC10)/a_VMA5",
+          "a_MIN20-limit_times",
+          "(a_BETA60-total_mv)/a_CORD10",
+          "rank(a_CORR5)-rank(a_IMAX30)",
+          "a_MAX60-a_VSUMN5",
+          "where(a_KMID2>dmean(a_KMID2),open,0)"
+        ],
+        "explore": [
+          "rank(a_MAX10)-rank(mkt_break_prev)",
+          "zscore(total_mv)",
+          "a_QTLD60/mkt_break",
+          "zscore(last_secs)",
+          "rank(a_CNTP60)",
+          "zscore(high)",
+          "(a_ROC10-a_IMIN30)/a_QTLD5",
+          "(a_IMXD20-a_ROC10)/a_VMA5",
+          "a_MIN20-limit_times",
+          "(a_BETA60-total_mv)/a_CORD10",
+          "rank(a_CORR5)-rank(a_IMAX30)",
+          "a_MAX60-a_VSUMN5",
+          "where(a_KMID2>dmean(a_KMID2),open,0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_2",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "zscore(a_MA60)",
+          "vol",
+          "n_sealed_before*a_OPEN0",
+          "zscore(a_RESI30)",
+          "a_SUMN5/a_IMXD20",
+          "a_SUMD60*total_mv",
+          "pre_close/dmean(pre_close)",
+          "where(last_secs>dmean(last_secs),a_RSV5,0)",
+          "where(a_BETA20>dmean(a_BETA20),a_CNTP20,0)",
+          "a_KMID2/a_MAX30",
+          "float_mv",
+          "a_RSV30*a_MIN60",
+          "where(a_KLOW>dmean(a_KLOW),a_KMID2,0)",
+          "rank(turnover_ratio)"
+        ],
+        "ttest": [],
+        "sign": [
+          "zscore(a_MA60)",
+          "vol",
+          "n_sealed_before*a_OPEN0",
+          "zscore(a_RESI30)",
+          "a_SUMN5/a_IMXD20",
+          "a_SUMD60*total_mv",
+          "pre_close/dmean(pre_close)",
+          "where(last_secs>dmean(last_secs),a_RSV5,0)",
+          "where(a_BETA20>dmean(a_BETA20),a_CNTP20,0)",
+          "a_KMID2/a_MAX30",
+          "float_mv",
+          "a_RSV30*a_MIN60",
+          "where(a_KLOW>dmean(a_KLOW),a_KMID2,0)",
+          "rank(turnover_ratio)"
+        ],
+        "explore": [
+          "zscore(a_MA60)",
+          "vol",
+          "n_sealed_before*a_OPEN0",
+          "zscore(a_RESI30)",
+          "a_SUMN5/a_IMXD20",
+          "a_SUMD60*total_mv",
+          "pre_close/dmean(pre_close)",
+          "where(last_secs>dmean(last_secs),a_RSV5,0)",
+          "where(a_BETA20>dmean(a_BETA20),a_CNTP20,0)",
+          "a_KMID2/a_MAX30",
+          "float_mv",
+          "a_RSV30*a_MIN60",
+          "where(a_KLOW>dmean(a_KLOW),a_KMID2,0)",
+          "rank(turnover_ratio)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_3",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+          "last_secs/dmean(last_secs)",
+          "a_QTLD30/a_STD5",
+          "rank(a_SUMD5)",
+          "a_KUP/dmean(a_KUP)",
+          "open-a_BETA20",
+          "a_MAX10/a_VSUMN5",
+          "zscore(turnover_ratio)",
+          "amount/open",
+          "zscore(a_BETA20)",
+          "rank(a_SUMN5)-rank(fd_amount)"
+        ],
+        "naive": [
+          "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+          "last_secs/dmean(last_secs)",
+          "a_QTLD30/a_STD5",
+          "rank(a_SUMD5)",
+          "a_KUP/dmean(a_KUP)",
+          "open-a_BETA20",
+          "a_MAX10/a_VSUMN5",
+          "zscore(turnover_ratio)",
+          "amount/open",
+          "zscore(a_BETA20)",
+          "rank(a_SUMN5)-rank(fd_amount)",
+          "a_STD10/dmean(a_STD10)",
+          "a_MAX20/dmean(a_MAX20)",
+          "rank(a_IMIN20)-rank(a_CNTD5)"
+        ],
+        "ttest": [
+          "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+          "last_secs/dmean(last_secs)",
+          "a_QTLD30/a_STD5",
+          "rank(a_SUMD5)",
+          "a_KUP/dmean(a_KUP)",
+          "open-a_BETA20"
+        ],
+        "sign": [
+          "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+          "last_secs/dmean(last_secs)",
+          "a_QTLD30/a_STD5",
+          "rank(a_SUMD5)",
+          "a_KUP/dmean(a_KUP)",
+          "open-a_BETA20",
+          "a_MAX10/a_VSUMN5",
+          "zscore(turnover_ratio)",
+          "amount/open",
+          "zscore(a_BETA20)",
+          "rank(a_SUMN5)-rank(fd_amount)",
+          "a_STD10/dmean(a_STD10)",
+          "a_MAX20/dmean(a_MAX20)",
+          "rank(a_IMIN20)-rank(a_CNTD5)",
+          "rank(limit_times)",
+          "(a_SUMP20-a_RANK60)/mkt_u",
+          "where(open>dmean(open),close,0)"
+        ],
+        "explore": [
+          "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+          "last_secs/dmean(last_secs)",
+          "a_QTLD30/a_STD5",
+          "rank(a_SUMD5)",
+          "a_KUP/dmean(a_KUP)",
+          "open-a_BETA20",
+          "a_MAX10/a_VSUMN5",
+          "zscore(turnover_ratio)",
+          "amount/open",
+          "zscore(a_BETA20)",
+          "rank(a_SUMN5)-rank(fd_amount)",
+          "a_STD10/dmean(a_STD10)",
+          "a_MAX20/dmean(a_MAX20)",
+          "rank(a_IMIN20)-rank(a_CNTD5)",
+          "rank(limit_times)",
+          "(a_SUMP20-a_RANK60)/mkt_u",
+          "where(open>dmean(open),close,0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_4",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "rank(a_VMA10)",
+          "a_LOW0/dmean(a_LOW0)",
+          "rank(a_RSQR20)-rank(a_IMAX10)",
+          "open_times",
+          "a_IMIN20-low",
+          "a_RANK5/dmean(a_RANK5)",
+          "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)"
+        ],
+        "naive": [
+          "rank(a_VMA10)",
+          "a_LOW0/dmean(a_LOW0)",
+          "rank(a_RSQR20)-rank(a_IMAX10)",
+          "open_times",
+          "a_IMIN20-low",
+          "a_RANK5/dmean(a_RANK5)",
+          "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+          "(a_CNTP5-a_STD30)/a_VSTD10",
+          "float_mv/a_IMAX10",
+          "a_CORR5/dmean(a_CORR5)",
+          "a_BETA5-a_KUP2",
+          "rank(n_sealed_before)",
+          "rank(a_BETA5)",
+          "limit_times-a_IMXD5"
+        ],
+        "ttest": [
+          "rank(a_VMA10)",
+          "a_LOW0/dmean(a_LOW0)",
+          "rank(a_RSQR20)-rank(a_IMAX10)",
+          "open_times",
+          "a_IMIN20-low"
+        ],
+        "sign": [
+          "rank(a_VMA10)",
+          "a_LOW0/dmean(a_LOW0)",
+          "rank(a_RSQR20)-rank(a_IMAX10)",
+          "open_times",
+          "a_IMIN20-low",
+          "a_RANK5/dmean(a_RANK5)",
+          "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+          "(a_CNTP5-a_STD30)/a_VSTD10",
+          "float_mv/a_IMAX10",
+          "a_CORR5/dmean(a_CORR5)",
+          "a_BETA5-a_KUP2",
+          "rank(n_sealed_before)",
+          "rank(a_BETA5)"
+        ],
+        "explore": [
+          "rank(a_VMA10)",
+          "a_LOW0/dmean(a_LOW0)",
+          "rank(a_RSQR20)-rank(a_IMAX10)",
+          "open_times",
+          "a_IMIN20-low",
+          "a_RANK5/dmean(a_RANK5)",
+          "where(a_VSTD60>dmean(a_VSTD60),a_VSUMN60,0)",
+          "(a_CNTP5-a_STD30)/a_VSTD10",
+          "float_mv/a_IMAX10",
+          "a_CORR5/dmean(a_CORR5)",
+          "a_BETA5-a_KUP2",
+          "rank(n_sealed_before)",
+          "rank(a_BETA5)",
+          "limit_times-a_IMXD5"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_5",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "(a_ROC60-n_sealed_before)/a_SUMN10",
+          "a_RSV10*a_BETA5",
+          "a_SUMP10/float_mv",
+          "rank(float_mv)",
+          "rank(low)-rank(a_OPEN0)",
+          "rank(a_RSQR5)-rank(a_KMID)",
+          "a_QTLU20/a_MAX60",
+          "rank(vol)",
+          "high-a_MIN10",
+          "high/a_VSUMN10",
+          "a_RSV5/dmean(a_RSV5)",
+          "a_VSUMP10*a_CNTN30"
+        ],
+        "ttest": [],
+        "sign": [
+          "(a_ROC60-n_sealed_before)/a_SUMN10",
+          "a_RSV10*a_BETA5",
+          "a_SUMP10/float_mv",
+          "rank(float_mv)",
+          "rank(low)-rank(a_OPEN0)",
+          "rank(a_RSQR5)-rank(a_KMID)",
+          "a_QTLU20/a_MAX60",
+          "rank(vol)",
+          "high-a_MIN10",
+          "high/a_VSUMN10",
+          "a_RSV5/dmean(a_RSV5)"
+        ],
+        "explore": [
+          "(a_ROC60-n_sealed_before)/a_SUMN10",
+          "a_RSV10*a_BETA5",
+          "a_SUMP10/float_mv",
+          "rank(float_mv)",
+          "rank(low)-rank(a_OPEN0)",
+          "rank(a_RSQR5)-rank(a_KMID)",
+          "a_QTLU20/a_MAX60",
+          "rank(vol)",
+          "high-a_MIN10",
+          "high/a_VSUMN10",
+          "a_RSV5/dmean(a_RSV5)",
+          "a_VSUMP10*a_CNTN30"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_6",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "a_RSQR20-a_CNTD30",
+          "a_IMXD30/limit_times",
+          "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+          "close",
+          "rank(a_KLOW2)-rank(a_WVMA20)"
+        ],
+        "naive": [
+          "a_RSQR20-a_CNTD30",
+          "a_IMXD30/limit_times",
+          "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+          "close",
+          "rank(a_KLOW2)-rank(a_WVMA20)",
+          "rank(a_WVMA60)",
+          "(a_CNTP10-a_MA20)/a_LOW0",
+          "a_VMA5-a_STD30",
+          "turnover_ratio/dmean(turnover_ratio)",
+          "rank(a_VSUMD60)-rank(a_SUMP10)",
+          "rank(a_KMID2)-rank(a_VSTD60)",
+          "a_VMA30/dmean(a_VMA30)"
+        ],
+        "ttest": [
+          "a_RSQR20-a_CNTD30",
+          "a_IMXD30/limit_times",
+          "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+          "close",
+          "rank(a_KLOW2)-rank(a_WVMA20)",
+          "rank(a_WVMA60)",
+          "(a_CNTP10-a_MA20)/a_LOW0"
+        ],
+        "sign": [
+          "a_RSQR20-a_CNTD30",
+          "a_IMXD30/limit_times",
+          "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+          "close",
+          "rank(a_KLOW2)-rank(a_WVMA20)",
+          "rank(a_WVMA60)",
+          "(a_CNTP10-a_MA20)/a_LOW0",
+          "a_VMA5-a_STD30",
+          "turnover_ratio/dmean(turnover_ratio)",
+          "rank(a_VSUMD60)-rank(a_SUMP10)",
+          "rank(a_KMID2)-rank(a_VSTD60)",
+          "a_VMA30/dmean(a_VMA30)",
+          "a_VMA10*vol"
+        ],
+        "explore": [
+          "a_RSQR20-a_CNTD30",
+          "a_IMXD30/limit_times",
+          "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+          "close",
+          "rank(a_KLOW2)-rank(a_WVMA20)",
+          "rank(a_WVMA60)",
+          "(a_CNTP10-a_MA20)/a_LOW0",
+          "a_VMA5-a_STD30",
+          "turnover_ratio/dmean(turnover_ratio)",
+          "rank(a_VSUMD60)-rank(a_SUMP10)",
+          "rank(a_KMID2)-rank(a_VSTD60)",
+          "a_VMA30/dmean(a_VMA30)",
+          "a_VMA10*vol"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_7",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "rank(last_secs)-rank(a_QTLU30)",
+          "a_VSUMN20/dmean(a_VSUMN20)"
+        ],
+        "naive": [
+          "rank(last_secs)-rank(a_QTLU30)",
+          "a_VSUMN20/dmean(a_VSUMN20)",
+          "a_QTLU20/dmean(a_QTLU20)",
+          "zscore(a_VSUMN20)",
+          "a_RESI10/limit_times",
+          "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+          "(a_VSTD5-a_VSUMN20)/float_mv",
+          "a_RSV5*a_VSUMP60",
+          "a_CNTN60/dmean(a_CNTN60)",
+          "where(a_SUMN20>dmean(a_SUMN20),a_CNTD10,0)",
+          "zscore(a_BETA10)",
+          "where(a_QTLU10>dmean(a_QTLU10),total_mv,0)",
+          "a_CNTN20/dmean(a_CNTN20)",
+          "where(a_CNTN30>dmean(a_CNTN30),a_SUMP60,0)",
+          "rank(a_QTLU5)-rank(up_limit)",
+          "where(a_SUMP20>dmean(a_SUMP20),total_mv,0)",
+          "a_MA20-a_RESI30"
+        ],
+        "ttest": [
+          "rank(last_secs)-rank(a_QTLU30)",
+          "a_VSUMN20/dmean(a_VSUMN20)"
+        ],
+        "sign": [
+          "rank(last_secs)-rank(a_QTLU30)",
+          "a_VSUMN20/dmean(a_VSUMN20)",
+          "a_QTLU20/dmean(a_QTLU20)",
+          "zscore(a_VSUMN20)",
+          "a_RESI10/limit_times",
+          "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+          "(a_VSTD5-a_VSUMN20)/float_mv",
+          "a_RSV5*a_VSUMP60"
+        ],
+        "explore": [
+          "rank(last_secs)-rank(a_QTLU30)",
+          "a_VSUMN20/dmean(a_VSUMN20)",
+          "a_QTLU20/dmean(a_QTLU20)",
+          "zscore(a_VSUMN20)",
+          "a_RESI10/limit_times",
+          "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+          "(a_VSTD5-a_VSUMN20)/float_mv",
+          "a_RSV5*a_VSUMP60",
+          "a_CNTN60/dmean(a_CNTN60)",
+          "where(a_SUMN20>dmean(a_SUMN20),a_CNTD10,0)",
+          "zscore(a_BETA10)",
+          "where(a_QTLU10>dmean(a_QTLU10),total_mv,0)",
+          "a_CNTN20/dmean(a_CNTN20)",
+          "where(a_CNTN30>dmean(a_CNTN30),a_SUMP60,0)",
+          "rank(a_QTLU5)-rank(up_limit)",
+          "where(a_SUMP20>dmean(a_SUMP20),total_mv,0)",
+          "a_MA20-a_RESI30"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_8",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(a_IMAX5)",
+          "a_STD30-a_WVMA5",
+          "zscore(a_IMIN10)",
+          "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+          "a_KSFT2/dmean(a_KSFT2)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "(a_CNTP60-a_CNTD30)/a_IMXD30",
+          "a_MA10*a_WVMA10",
+          "(a_KMID-a_BETA10)/high",
+          "a_QTLU60/dmean(a_QTLU60)"
+        ],
+        "ttest": [],
+        "sign": [
+          "rank(a_IMAX5)",
+          "a_STD30-a_WVMA5",
+          "zscore(a_IMIN10)",
+          "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+          "a_KSFT2/dmean(a_KSFT2)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "(a_CNTP60-a_CNTD30)/a_IMXD30",
+          "a_MA10*a_WVMA10",
+          "(a_KMID-a_BETA10)/high",
+          "a_QTLU60/dmean(a_QTLU60)"
+        ],
+        "explore": [
+          "rank(a_IMAX5)",
+          "a_STD30-a_WVMA5",
+          "zscore(a_IMIN10)",
+          "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+          "a_KSFT2/dmean(a_KSFT2)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "(a_CNTP60-a_CNTD30)/a_IMXD30",
+          "a_MA10*a_WVMA10",
+          "(a_KMID-a_BETA10)/high",
+          "a_QTLU60/dmean(a_QTLU60)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R1_random_9",
+      "root": "R1",
+      "proposer": "random",
+      "heads": {
+        "F": [
+          "zscore(float_mv)",
+          "a_WVMA20/a_RANK5",
+          "(a_SUMD30-a_KLEN)/a_BETA5",
+          "a_SUMP60/dmean(a_SUMP60)",
+          "where(a_CNTP30>dmean(a_CNTP30),last_secs,0)",
+          "rank(a_CORR20)",
+          "rank(a_KMID)",
+          "(a_VSUMD30-a_CORR30)/a_SUMN20"
+        ],
+        "naive": [
+          "zscore(float_mv)",
+          "a_WVMA20/a_RANK5",
+          "(a_SUMD30-a_KLEN)/a_BETA5",
+          "a_SUMP60/dmean(a_SUMP60)",
+          "where(a_CNTP30>dmean(a_CNTP30),last_secs,0)",
+          "rank(a_CORR20)",
+          "rank(a_KMID)",
+          "(a_VSUMD30-a_CORR30)/a_SUMN20",
+          "a_CNTP10/dmean(a_CNTP10)",
+          "mkt_z_prev/float_mv",
+          "where(a_OPEN0>dmean(a_OPEN0),a_VSUMP10,0)",
+          "up_limit",
+          "a_RSQR20*a_SUMN60",
+          "zscore(a_QTLD5)"
+        ],
+        "ttest": [],
+        "sign": [
+          "zscore(float_mv)",
+          "a_WVMA20/a_RANK5",
+          "(a_SUMD30-a_KLEN)/a_BETA5",
+          "a_SUMP60/dmean(a_SUMP60)",
+          "where(a_CNTP30>dmean(a_CNTP30),last_secs,0)",
+          "rank(a_CORR20)",
+          "rank(a_KMID)",
+          "(a_VSUMD30-a_CORR30)/a_SUMN20",
+          "a_CNTP10/dmean(a_CNTP10)",
+          "mkt_z_prev/float_mv",
+          "where(a_OPEN0>dmean(a_OPEN0),a_VSUMP10,0)",
+          "up_limit",
+          "a_RSQR20*a_SUMN60",
+          "zscore(a_QTLD5)"
+        ],
+        "explore": [
+          "zscore(float_mv)",
+          "a_WVMA20/a_RANK5",
+          "(a_SUMD30-a_KLEN)/a_BETA5",
+          "a_SUMP60/dmean(a_SUMP60)",
+          "where(a_CNTP30>dmean(a_CNTP30),last_secs,0)",
+          "rank(a_CORR20)",
+          "rank(a_KMID)",
+          "(a_VSUMD30-a_CORR30)/a_SUMN20",
+          "a_CNTP10/dmean(a_CNTP10)",
+          "mkt_z_prev/float_mv",
+          "where(a_OPEN0>dmean(a_OPEN0),a_VSUMP10,0)",
+          "up_limit",
+          "a_RSQR20*a_SUMN60",
+          "zscore(a_QTLD5)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_0",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(fd_amount + 1)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1))",
+          "log(total_mv / float_mv)",
+          "rank(close)",
+          "(streak >= dmax(streak)) * streak",
+          "streak - dmean(streak)"
+        ],
+        "ttest": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(fd_amount + 1)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1))",
+          "log(total_mv / float_mv)",
+          "rank(close)"
+        ],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(fd_amount + 1)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1))",
+          "log(total_mv / float_mv)",
+          "rank(close)",
+          "(streak >= dmax(streak)) * streak",
+          "streak - dmean(streak)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(fd_amount + 1)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1))",
+          "log(total_mv / float_mv)",
+          "rank(close)",
+          "(streak >= dmax(streak)) * streak",
+          "streak - dmean(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "rank(turnover_ratio)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_1",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak / dmax(streak)",
+          "rank(streak)",
+          "log((mkt_u + 1) / (mkt_u_prev + 1))",
+          "mkt_break - mkt_break_prev",
+          "rank(close)",
+          "(close - open) / pre_close",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(amount)",
+          "last_secs - first_secs",
+          "(last_secs - first_secs) * (open_times > 0)",
+          "rank(fd_to_amount)",
+          "rank(fd_to_cap)"
+        ],
+        "ttest": [
+          "streak / dmax(streak)",
+          "rank(streak)",
+          "log((mkt_u + 1) / (mkt_u_prev + 1))",
+          "mkt_break - mkt_break_prev",
+          "rank(close)",
+          "(close - open) / pre_close",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(amount)",
+          "last_secs - first_secs",
+          "(last_secs - first_secs) * (open_times > 0)"
+        ],
+        "sign": [
+          "streak / dmax(streak)",
+          "rank(streak)",
+          "log((mkt_u + 1) / (mkt_u_prev + 1))",
+          "mkt_break - mkt_break_prev",
+          "rank(close)",
+          "(close - open) / pre_close",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(amount)",
+          "last_secs - first_secs",
+          "(last_secs - first_secs) * (open_times > 0)",
+          "rank(fd_to_amount)",
+          "rank(fd_to_cap)"
+        ],
+        "explore": [
+          "streak / dmax(streak)",
+          "rank(streak)",
+          "log((mkt_u + 1) / (mkt_u_prev + 1))",
+          "mkt_break - mkt_break_prev",
+          "rank(close)",
+          "(close - open) / pre_close",
+          "turnover_ratio / dmean(turnover_ratio)",
+          "rank(amount)",
+          "last_secs - first_secs",
+          "(last_secs - first_secs) * (open_times > 0)",
+          "rank(fd_to_amount)",
+          "rank(fd_to_cap)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_2",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_amount)",
+          "zscore(slog(fd_to_cap * 1000))",
+          "zscore(log(fd_amount + 1))",
+          "log(fd_amount + 1) - dmax(log(fd_amount + 1))",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1) - log_amt20)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "dmean(streak >= 2)",
+          "mkt_break_prev",
+          "log(mkt_u_prev + 1)"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_amount)",
+          "zscore(slog(fd_to_cap * 1000))",
+          "zscore(log(fd_amount + 1))",
+          "log(fd_amount + 1) - dmax(log(fd_amount + 1))",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1) - log_amt20)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_amount)",
+          "zscore(slog(fd_to_cap * 1000))",
+          "zscore(log(fd_amount + 1))",
+          "log(fd_amount + 1) - dmax(log(fd_amount + 1))",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1) - log_amt20)",
+          "54000 - last_secs",
+          "last_secs - first_secs",
+          "dmean(streak >= 2)",
+          "mkt_break_prev",
+          "log(mkt_u_prev + 1)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_3",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "float_mv / total_mv",
+          "rank(log_float_cap)",
+          "log(fd_amount + 1) - dmean(log(fd_amount + 1))",
+          "rank(fd_to_amount)"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "float_mv / total_mv",
+          "rank(log_float_cap)",
+          "log(fd_amount + 1) - dmean(log(fd_amount + 1))",
+          "rank(fd_to_amount)",
+          "where(streak <= 1, a_MAX60, -1)",
+          "where(streak <= 1, ret20, -1)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_4",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "log_float_cap * streak",
+          "rank(turnover_ratio)",
+          "turnover_ratio * streak",
+          "rank(last_secs) * rank(streak)",
+          "open_times * streak",
+          "rank(last_secs) * rank(turnover_ratio)",
+          "rank(first_secs) - rank(fd_to_cap)",
+          "log(close)",
+          "rank(close)"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "log_float_cap * streak",
+          "rank(turnover_ratio)",
+          "turnover_ratio * streak",
+          "rank(last_secs) * rank(streak)",
+          "open_times * streak",
+          "rank(last_secs) * rank(turnover_ratio)",
+          "rank(first_secs) - rank(fd_to_cap)",
+          "log(close)",
+          "rank(close)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "log_float_cap * streak",
+          "rank(turnover_ratio)",
+          "turnover_ratio * streak",
+          "rank(last_secs) * rank(streak)",
+          "open_times * streak",
+          "rank(last_secs) * rank(turnover_ratio)",
+          "rank(first_secs) - rank(fd_to_cap)",
+          "log(close)",
+          "rank(close)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_5",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "float_mv / total_mv",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "fd_amount / dmax(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(first_secs) * (streak <= 1)",
+          "first_secs - dmin(first_secs)"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "float_mv / total_mv",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "fd_amount / dmax(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(first_secs) * (streak <= 1)",
+          "first_secs - dmin(first_secs)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "rank(log_float_cap)",
+          "float_mv / total_mv",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "fd_amount / dmax(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(first_secs) * (streak <= 1)",
+          "first_secs - dmin(first_secs)",
+          "rank(fd_to_cap) * (streak - dmax(streak))"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_6",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "log(fd_amount + 1) - log(amount * 1000 + 1)",
+          "slog(mkt_u - mkt_u_prev)",
+          "mkt_break - mkt_break_prev"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "log(fd_amount + 1) - log(amount * 1000 + 1)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "log(fd_amount + 1) - log(amount * 1000 + 1)",
+          "slog(mkt_u - mkt_u_prev)",
+          "mkt_break - mkt_break_prev"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_7",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(turnover_ratio)",
+          "fd_to_amount / (open_times + 1)",
+          "streak / dmax(streak)",
+          "streak >= dmax(streak)"
+        ],
+        "ttest": [],
+        "sign": [
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(turnover_ratio)",
+          "fd_to_amount / (open_times + 1)",
+          "streak / dmax(streak)",
+          "streak >= dmax(streak)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1) - log_amt20)"
+        ],
+        "explore": [
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "rank(fd_to_amount)",
+          "rank(turnover_ratio)",
+          "fd_to_amount / (open_times + 1)",
+          "streak / dmax(streak)",
+          "streak >= dmax(streak)",
+          "log(fd_amount + 1) - log_amt20",
+          "rank(log(fd_amount + 1) - log_amt20)",
+          "open / up_limit - 1",
+          "(high - low) / pre_close"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_8",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(streak)",
+          "streak - dmax(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_to_amount)",
+          "float_mv / total_mv",
+          "zscore(log_float_cap)"
+        ],
+        "ttest": [],
+        "sign": [
+          "rank(streak)",
+          "streak - dmax(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_to_amount)"
+        ],
+        "explore": [
+          "rank(streak)",
+          "streak - dmax(streak)",
+          "rank(fd_to_cap)",
+          "rank(fd_to_amount)",
+          "float_mv / total_mv",
+          "zscore(log_float_cap)",
+          "rank(fd_amount)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_llm_9",
+      "root": "R2",
+      "proposer": "llm",
+      "heads": {
+        "F": [],
+        "naive": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "turnover_ratio * streak",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "(last_secs - 34200) * (open_times > 0)",
+          "rank(last_secs)",
+          "rank(fd_to_amount)",
+          "slog(fd_to_amount) * (1 + board20 + board30)",
+          "zscore(turnover_ratio)",
+          "rank(log(amount * 1000 + 1) - log_amt20)"
+        ],
+        "ttest": [],
+        "sign": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "turnover_ratio * streak",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "(last_secs - 34200) * (open_times > 0)",
+          "rank(last_secs)",
+          "rank(fd_to_amount)",
+          "slog(fd_to_amount) * (1 + board20 + board30)",
+          "zscore(turnover_ratio)",
+          "rank(log(amount * 1000 + 1) - log_amt20)"
+        ],
+        "explore": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "turnover_ratio * streak",
+          "rank(turnover_ratio)",
+          "rank(fd_to_cap)",
+          "rank(fd_amount)",
+          "(last_secs - 34200) * (open_times > 0)",
+          "rank(last_secs)",
+          "rank(fd_to_amount)",
+          "slog(fd_to_amount) * (1 + board20 + board30)",
+          "zscore(turnover_ratio)",
+          "rank(log(amount * 1000 + 1) - log_amt20)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_0",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(a_CNTP30)",
+          "a_IMAX10/a_WVMA30",
+          "rank(close)",
+          "a_VSUMD20*a_QTLU30",
+          "where(a_SUMN5>dmean(a_SUMN5),a_VSUMN5,0)",
+          "zscore(a_SUMN10)",
+          "mkt_break_prev*a_CNTD30",
+          "rank(fd_to_amount)-rank(a_VSUMN30)"
+        ],
+        "ttest": [
+          "rank(a_CNTP30)",
+          "a_IMAX10/a_WVMA30",
+          "rank(close)"
+        ],
+        "sign": [
+          "rank(a_CNTP30)",
+          "a_IMAX10/a_WVMA30",
+          "rank(close)",
+          "a_VSUMD20*a_QTLU30",
+          "where(a_SUMN5>dmean(a_SUMN5),a_VSUMN5,0)",
+          "zscore(a_SUMN10)"
+        ],
+        "explore": [
+          "rank(a_CNTP30)",
+          "a_IMAX10/a_WVMA30",
+          "rank(close)",
+          "a_VSUMD20*a_QTLU30",
+          "where(a_SUMN5>dmean(a_SUMN5),a_VSUMN5,0)",
+          "zscore(a_SUMN10)",
+          "mkt_break_prev*a_CNTD30",
+          "rank(fd_to_amount)-rank(a_VSUMN30)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_1",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "pre_close/dmean(pre_close)",
+          "a_SUMD20/dmean(a_SUMD20)",
+          "a_MIN10-a_BETA60",
+          "a_KLEN-mkt_break"
+        ],
+        "ttest": [
+          "pre_close/dmean(pre_close)",
+          "a_SUMD20/dmean(a_SUMD20)"
+        ],
+        "sign": [
+          "pre_close/dmean(pre_close)",
+          "a_SUMD20/dmean(a_SUMD20)",
+          "a_MIN10-a_BETA60",
+          "a_KLEN-mkt_break"
+        ],
+        "explore": [
+          "pre_close/dmean(pre_close)",
+          "a_SUMD20/dmean(a_SUMD20)",
+          "a_MIN10-a_BETA60",
+          "a_KLEN-mkt_break",
+          "where(a_VSUMN20>dmean(a_VSUMN20),a_ROC60,0)",
+          "rank(a_MAX60)",
+          "(a_ROC20-up_limit)/a_QTLD20",
+          "zscore(a_VSUMP20)",
+          "zscore(a_CORR5)",
+          "rank(a_QTLU60)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_2",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "zscore(a_RESI20)",
+          "zscore(a_VMA10)",
+          "(a_CNTN30-limit_times)/a_RESI5",
+          "vol/dmean(vol)",
+          "where(last_secs>dmean(last_secs),a_QTLD60,0)",
+          "a_CORR5/dmean(a_CORR5)",
+          "where(a_RANK10>dmean(a_RANK10),a_WVMA60,0)",
+          "a_WVMA60-a_KSFT2",
+          "rank(open)",
+          "a_MA60-log_float_cap",
+          "(a_STD30-a_MA20)/a_IMXD20"
+        ],
+        "ttest": [],
+        "sign": [
+          "zscore(a_RESI20)",
+          "zscore(a_VMA10)",
+          "(a_CNTN30-limit_times)/a_RESI5",
+          "vol/dmean(vol)",
+          "where(last_secs>dmean(last_secs),a_QTLD60,0)",
+          "a_CORR5/dmean(a_CORR5)",
+          "where(a_RANK10>dmean(a_RANK10),a_WVMA60,0)",
+          "a_WVMA60-a_KSFT2",
+          "rank(open)",
+          "a_MA60-log_float_cap",
+          "(a_STD30-a_MA20)/a_IMXD20"
+        ],
+        "explore": [
+          "zscore(a_RESI20)",
+          "zscore(a_VMA10)",
+          "(a_CNTN30-limit_times)/a_RESI5",
+          "vol/dmean(vol)",
+          "where(last_secs>dmean(last_secs),a_QTLD60,0)",
+          "a_CORR5/dmean(a_CORR5)",
+          "where(a_RANK10>dmean(a_RANK10),a_WVMA60,0)",
+          "a_WVMA60-a_KSFT2",
+          "rank(open)",
+          "a_MA60-log_float_cap",
+          "(a_STD30-a_MA20)/a_IMXD20"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_3",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "a_MA60*a_VSTD30",
+          "rank(a_SUMN30)",
+          "prev_streak/dmean(prev_streak)",
+          "high-a_MA30",
+          "rank(amount)-rank(mkt_break)",
+          "rank(a_VSTD20)",
+          "a_VSUMD30*a_KMID",
+          "mkt_u_prev-a_CNTP30",
+          "(a_VSTD5-a_ROC10)/a_RESI10"
+        ],
+        "ttest": [
+          "a_MA60*a_VSTD30",
+          "rank(a_SUMN30)",
+          "prev_streak/dmean(prev_streak)",
+          "high-a_MA30",
+          "rank(amount)-rank(mkt_break)",
+          "rank(a_VSTD20)",
+          "a_VSUMD30*a_KMID",
+          "mkt_u_prev-a_CNTP30",
+          "(a_VSTD5-a_ROC10)/a_RESI10"
+        ],
+        "sign": [
+          "a_MA60*a_VSTD30",
+          "rank(a_SUMN30)",
+          "prev_streak/dmean(prev_streak)",
+          "high-a_MA30",
+          "rank(amount)-rank(mkt_break)",
+          "rank(a_VSTD20)",
+          "a_VSUMD30*a_KMID",
+          "mkt_u_prev-a_CNTP30",
+          "(a_VSTD5-a_ROC10)/a_RESI10",
+          "rank(limit_times)",
+          "(a_CNTD60-a_QTLD30)/mkt_z",
+          "where(high>dmean(high),pre_close,0)"
+        ],
+        "explore": [
+          "a_MA60*a_VSTD30",
+          "rank(a_SUMN30)",
+          "prev_streak/dmean(prev_streak)",
+          "high-a_MA30",
+          "rank(amount)-rank(mkt_break)",
+          "rank(a_VSTD20)",
+          "a_VSUMD30*a_KMID",
+          "mkt_u_prev-a_CNTP30",
+          "(a_VSTD5-a_ROC10)/a_RESI10",
+          "rank(limit_times)",
+          "(a_CNTD60-a_QTLD30)/mkt_z",
+          "where(high>dmean(high),pre_close,0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_4",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "zscore(a_STD60)",
+          "rank(vol20)",
+          "pre_close/dmean(pre_close)",
+          "rank(a_CNTD30)",
+          "rank(a_IMAX5)-rank(a_MIN20)",
+          "a_CNTD20*a_CNTD10",
+          "where(a_IMIN30>dmean(a_IMIN30),a_VSUMD30,0)"
+        ],
+        "ttest": [
+          "zscore(a_STD60)",
+          "rank(vol20)",
+          "pre_close/dmean(pre_close)"
+        ],
+        "sign": [
+          "zscore(a_STD60)",
+          "rank(vol20)",
+          "pre_close/dmean(pre_close)"
+        ],
+        "explore": [
+          "zscore(a_STD60)",
+          "rank(vol20)",
+          "pre_close/dmean(pre_close)",
+          "rank(a_CNTD30)",
+          "rank(a_IMAX5)-rank(a_MIN20)",
+          "a_CNTD20*a_CNTD10",
+          "where(a_IMIN30>dmean(a_IMIN30),a_VSUMD30,0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_5",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(a_VSUMN10)",
+          "a_VMA60-high"
+        ],
+        "ttest": [
+          "rank(a_VSUMN10)",
+          "a_VMA60-high"
+        ],
+        "sign": [
+          "rank(a_VSUMN10)",
+          "a_VMA60-high",
+          "prev_streak/a_RSQR60",
+          "rank(up_limit)"
+        ],
+        "explore": [
+          "rank(a_VSUMN10)",
+          "a_VMA60-high",
+          "prev_streak/a_RSQR60",
+          "rank(up_limit)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_6",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "zscore(a_VSUMN20)",
+          "rank(a_BETA60)",
+          "pre_close",
+          "rank(board30)-rank(a_WVMA10)",
+          "zscore(a_RSV5)",
+          "a_MIN10*a_VWAP0",
+          "a_SUMP20/a_SUMD5",
+          "rank(a_VSUMP20)-rank(a_RSV5)",
+          "(mkt_u-close)/a_VSUMP10",
+          "a_KLOW2-mkt_u_prev",
+          "zscore(a_SUMN60)",
+          "zscore(a_VWAP0)"
+        ],
+        "ttest": [
+          "zscore(a_VSUMN20)",
+          "rank(a_BETA60)",
+          "pre_close",
+          "rank(board30)-rank(a_WVMA10)",
+          "zscore(a_RSV5)",
+          "a_MIN10*a_VWAP0",
+          "a_SUMP20/a_SUMD5",
+          "rank(a_VSUMP20)-rank(a_RSV5)",
+          "(mkt_u-close)/a_VSUMP10",
+          "a_KLOW2-mkt_u_prev",
+          "zscore(a_SUMN60)",
+          "zscore(a_VWAP0)"
+        ],
+        "sign": [
+          "zscore(a_VSUMN20)",
+          "rank(a_BETA60)",
+          "pre_close",
+          "rank(board30)-rank(a_WVMA10)",
+          "zscore(a_RSV5)",
+          "a_MIN10*a_VWAP0",
+          "a_SUMP20/a_SUMD5",
+          "rank(a_VSUMP20)-rank(a_RSV5)",
+          "(mkt_u-close)/a_VSUMP10",
+          "a_KLOW2-mkt_u_prev",
+          "zscore(a_SUMN60)",
+          "zscore(a_VWAP0)"
+        ],
+        "explore": [
+          "zscore(a_VSUMN20)",
+          "rank(a_BETA60)",
+          "pre_close",
+          "rank(board30)-rank(a_WVMA10)",
+          "zscore(a_RSV5)",
+          "a_MIN10*a_VWAP0",
+          "a_SUMP20/a_SUMD5",
+          "rank(a_VSUMP20)-rank(a_RSV5)",
+          "(mkt_u-close)/a_VSUMP10",
+          "a_KLOW2-mkt_u_prev",
+          "zscore(a_SUMN60)",
+          "zscore(a_VWAP0)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_7",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(a_VSUMD20)",
+          "where(a_MIN60>dmean(a_MIN60),a_VSUMD5,0)",
+          "a_CNTN5/dmean(a_CNTN5)",
+          "where(a_SUMP60>dmean(a_SUMP60),a_CNTN30,0)",
+          "zscore(a_MA10)",
+          "a_VMA60-a_MA20",
+          "where(ret5>dmean(ret5),a_CNTD20,0)",
+          "(ret5-a_IMXD30)/pre_close"
+        ],
+        "ttest": [],
+        "sign": [
+          "rank(a_VSUMD20)",
+          "where(a_MIN60>dmean(a_MIN60),a_VSUMD5,0)",
+          "a_CNTN5/dmean(a_CNTN5)",
+          "where(a_SUMP60>dmean(a_SUMP60),a_CNTN30,0)",
+          "zscore(a_MA10)",
+          "a_VMA60-a_MA20",
+          "where(ret5>dmean(ret5),a_CNTD20,0)",
+          "(ret5-a_IMXD30)/pre_close"
+        ],
+        "explore": [
+          "rank(a_VSUMD20)",
+          "where(a_MIN60>dmean(a_MIN60),a_VSUMD5,0)",
+          "a_CNTN5/dmean(a_CNTN5)",
+          "where(a_SUMP60>dmean(a_SUMP60),a_CNTN30,0)",
+          "zscore(a_MA10)",
+          "a_VMA60-a_MA20",
+          "where(ret5>dmean(ret5),a_CNTD20,0)",
+          "(ret5-a_IMXD30)/pre_close",
+          "rank(a_WVMA60)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_8",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "rank(a_STD30)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "a_VWAP0/a_MA5",
+          "(vol20-a_MA20)/low",
+          "a_MIN20/dmean(a_MIN20)"
+        ],
+        "ttest": [
+          "rank(a_STD30)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "a_VWAP0/a_MA5",
+          "(vol20-a_MA20)/low",
+          "a_MIN20/dmean(a_MIN20)"
+        ],
+        "sign": [],
+        "explore": [
+          "rank(a_STD30)",
+          "zscore(turnover_ratio)",
+          "total_mv",
+          "a_VWAP0/a_MA5",
+          "(vol20-a_MA20)/low",
+          "a_MIN20/dmean(a_MIN20)"
+        ]
+      }
+    },
+    {
+      "run": "loop_R2_random_9",
+      "root": "R2",
+      "proposer": "random",
+      "heads": {
+        "F": [],
+        "naive": [
+          "high-mkt_break_prev",
+          "a_CNTP10-a_KLOW2",
+          "a_VSUMP60/dmean(a_VSUMP60)",
+          "rank(a_VSTD20)-rank(open_times)",
+          "rank(a_IMXD20)",
+          "rank(streak)",
+          "a_VSUMN20/dmean(a_VSUMN20)",
+          "a_RESI20/dmean(a_RESI20)",
+          "amount/dmean(amount)"
+        ],
+        "ttest": [
+          "high-mkt_break_prev",
+          "a_CNTP10-a_KLOW2"
+        ],
+        "sign": [
+          "high-mkt_break_prev",
+          "a_CNTP10-a_KLOW2"
+        ],
+        "explore": [
+          "high-mkt_break_prev",
+          "a_CNTP10-a_KLOW2",
+          "a_VSUMP60/dmean(a_VSUMP60)",
+          "rank(a_VSTD20)-rank(open_times)",
+          "rank(a_IMXD20)",
+          "rank(streak)",
+          "a_VSUMN20/dmean(a_VSUMN20)",
+          "a_RESI20/dmean(a_RESI20)",
+          "amount/dmean(amount)"
+        ]
+      }
+    }
+  ],
+  "summary_sha256": {
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_0/summary.json": "d3be56f10f06f718a99ee17e56b3f68619ba938eed6a8f6c45fd0f053c510562",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_1/summary.json": "9f4ec3002c3febb2264e1da22a15d66d54e557c6dfbabfd57f5e6edf161731df",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_2/summary.json": "a27f150b74f4d0ab0e3e4480a71f325f6c9802a4ff18a7e80cca5ec508672a45",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_3/summary.json": "2276a5acb012aa6543d55c3c2d7802a1ee529f7d6b83f57612e887c1a9d68080",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_4/summary.json": "361d0ea2ee95a42151c88a3f34af3a89bae17d624d20c383ab6471c7d093b2d6",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_5/summary.json": "23caa64d8adad183cee868613aceb283d4d90ffd65e68a0ac061dd49c48b0805",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_6/summary.json": "e23d61c75a3060f98b6b5309915482f5f9b4e8e19969f24916434922f5c7d500",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_7/summary.json": "f9c4fb989c25157cb3df9dd66c73bcf8d541d0e96b38bf54bb3b5b90337f5f3c",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_8/summary.json": "b83bf5d03f0fcace0d604914203c9845117a8f1ed56aa6576c18c8d7ba704d2d",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_llm_9/summary.json": "39a4fab1aabe2db708f80f1fbd4cd8f8a52c6bea3e40eae43f7a14e24e2e5262",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_0/summary.json": "a9ad2766e4a08157637c2c037ebf3239d66c9948055e54afd8cbd65009477704",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_1/summary.json": "abf96c2b9a01ce79a2677c758405b8a0a1a0d5057cd8c6bf8ab56c62b1fb9dbb",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_2/summary.json": "efbd06f4f7ace4b4ac6ecff5f24db6766da95e1a2084c6d43aa91b43caf547a7",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_3/summary.json": "25f489ca2272091ddb38841661e4cdb59482d151fbaf66d13a4d1594a2c9e8e5",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_4/summary.json": "93486269cb81baee3be2006633a365f9f73ffce4b71427fa2f241e0823aeec86",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_5/summary.json": "323c3855ffa10d7f2a4ce84a4ad248daff79cbd57ab7c707a8c66aa2e55bf0b8",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_6/summary.json": "312be973edc5ade1aeeb1f5e54706cd62e8113082ac9716ae34fc49d18c42d7f",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_7/summary.json": "78561808aa3d03421913e839d3eec30c12147a50a151ce81a4cdd04f5e0146b3",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_8/summary.json": "2ef387aed207fc104c9b38316845dad5f993d2fa94da0af79e2dd86a16945ae5",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_R1_random_9/summary.json": "f295c7e3c97aff09987a2d6e9f6c3143472dbb1ac3c0cc4496d82658cb8c674a",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_0/summary.json": "f847f470f06a4557389fd15e415c15886015a2762cc5c94a8e8375f2438b054a",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_1/summary.json": "3d4eb2af74e142af453c88bb98b88c984ada450d5ec01a71cca9307d0e50e708",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_2/summary.json": "189118f8661f460025c3ab13708c57e3f0fe83a226ef3467f40fbd50b60c76d2",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_3/summary.json": "ac15d840a410b2289339c685aec6e4c0c3167ef43d938d7a0f5fca1a6db2a820",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_4/summary.json": "e211f34ef8b2b8d5f94f53bbdc61d6f5a6bfccecc333a27b6b6aed9c4759edd6",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_5/summary.json": "828ae9a8856974284a14e9f3491ab80d8b3ac7b0f77738b36b1f0e10596be28c",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_6/summary.json": "8fe5154639acb2bf146fa139c1a4c474007019e971f4fd54378818f259ec1569",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_7/summary.json": "5cc11f500e76bb6d83ebcd2a9b2d37bbf4f1304eaa529c49fdafafd8c6ed60bb",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_8/summary.json": "fefd7c40d205e7260011c63a7c7dc57a576e4dcb73c213663bb0748ef8fba93f",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_llm_9/summary.json": "6aff159b2a9d330608eb1d70e3cf27cedce5b1230afafebfb477671cdf798f65",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_0/summary.json": "79dc3836c3934e102b5b378ab4d59d23adf557f4306fb1e8e0b6021737c2a7c6",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_1/summary.json": "3eb208cf1a187c61a1b59ca2205076d1def53ea58082f8993114f7e70bb54047",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_2/summary.json": "93a8cdaecaff52bec4aff14934e69692ae5fe7f7fee3829d1c4ae5213765fbc4",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_3/summary.json": "dec5d9a54e6020723cbd892c7fc9a43cf3a2be7c4b187ee53ecddd9ea42679ea",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_4/summary.json": "b1505bdcf128297b658a5e2acf2b1e3cd110b9e2d80ca126b69b91a72c23ebd8",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_5/summary.json": "747e70465a45c304421a89abb2cf79e1815b0d6403f0902c40bb27e141f0acd1",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_6/summary.json": "a1e41e4afafaa9f17e56b717336f7c2b668a99bc2c414d425c66898257cf0fab",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_7/summary.json": "3fa6a135e0309f510a3658906bc92cbd9175d58c280d50668fa62bfc70e05d7b",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_8/summary.json": "96c9b2dc0ef3bc962f840034e0b40d6c56041e89ff5282af37467810464feab7",
+    "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_R2_random_9/summary.json": "f3617bae560fae2111e79db202a35378633f49c14898b07a9705fd5d46cb9c60"
+  },
+  "distinct_models": 85,
+  "counts": {
+    "R1/llm": {
+      "runs": 10,
+      "F_moved": 8
+    },
+    "R1/random": {
+      "runs": 10,
+      "F_moved": 6
+    },
+    "R2/llm": {
+      "runs": 10,
+      "F_moved": 0
+    },
+    "R2/random": {
+      "runs": 10,
+      "F_moved": 0
+    }
+  }
+}

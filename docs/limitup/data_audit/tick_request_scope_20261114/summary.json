@@ -1,0 +1,132 @@
+{
+  "request_sha256": "bfb57398d6e9a8f4269e35b9059df9ec0066cc1a985033ca199674461f3d0c46",
+  "scope": "Read-only; no 2026 market files opened",
+  "daily_scan": {
+    "files": 1992,
+    "range": [
+      "20150105",
+      "20230313"
+    ]
+  },
+  "missing_prior_volume": 171,
+  "nonboundary_missing": 135,
+  "first_local_daily_matches": 133,
+  "first_daily_in_2020_window_matches": 135,
+  "stock_basic_listing_date_matches": 133,
+  "listing_metadata_not_found": 0,
+  "stock_basic_has_header": false,
+  "stock_basic_columns": [
+    "ts_code",
+    "symbol",
+    "name",
+    "area",
+    "industry",
+    "market",
+    "exchange",
+    "list_status",
+    "list_date",
+    "delist_date"
+  ],
+  "suspect_reason_counts": {
+    "record_Z": 7,
+    "record_U": 128
+  },
+  "suspect_ratio_counts": {
+    "inside": 2,
+    "above": 133
+  },
+  "boundary_missing": 36,
+  "boundary_prior_volume_available": 36,
+  "band": {
+    "low": "1.095",
+    "high": "1.105",
+    "endpoints": "inclusive",
+    "comparison": "Exact Decimal cross multiplication; no float tolerance"
+  },
+  "by_year": {
+    "2020": {
+      "total": 8686,
+      "inside": 8626,
+      "outside": 60,
+      "below": 3,
+      "above": 57,
+      "invalid": 0,
+      "outside_record_U": 54,
+      "outside_record_Z": 0,
+      "outside_price_only": 6,
+      "outside_matches_rounded_10pct": 6
+    },
+    "2021": {
+      "total": 9950,
+      "inside": 9907,
+      "outside": 43,
+      "below": 6,
+      "above": 37,
+      "invalid": 0,
+      "outside_record_U": 36,
+      "outside_record_Z": 1,
+      "outside_price_only": 6,
+      "outside_matches_rounded_10pct": 10
+    },
+    "2022": {
+      "total": 12581,
+      "inside": 12533,
+      "outside": 48,
+      "below": 6,
+      "above": 42,
+      "invalid": 0,
+      "outside_record_U": 39,
+      "outside_record_Z": 5,
+      "outside_price_only": 4,
+      "outside_matches_rounded_10pct": 10
+    },
+    "2023": {
+      "total": 6067,
+      "inside": 6049,
+      "outside": 18,
+      "below": 3,
+      "above": 15,
+      "invalid": 0,
+      "outside_record_U": 13,
+      "outside_record_Z": 1,
+      "outside_price_only": 4,
+      "outside_matches_rounded_10pct": 10
+    },
+    "2024": {
+      "total": 12102,
+      "inside": 12087,
+      "outside": 15,
+      "below": 8,
+      "above": 7,
+      "invalid": 0,
+      "outside_record_U": 9,
+      "outside_record_Z": 2,
+      "outside_price_only": 4,
+      "outside_matches_rounded_10pct": 15
+    },
+    "2025": {
+      "total": 9889,
+      "inside": 9882,
+      "outside": 7,
+      "below": 4,
+      "above": 3,
+      "invalid": 0,
+      "outside_record_U": 4,
+      "outside_record_Z": 1,
+      "outside_price_only": 2,
+      "outside_matches_rounded_10pct": 7
+    }
+  },
+  "outside_listing_suspect_overlap": 133,
+  "audit_script_sha256": "90aaf4370671e6862d6cbf6236a3884e3d3bd91b6231b330a5fb11a45df5b1fc",
+  "output_sha256": {
+    "boundary_prior_volume_36.csv": "187a6a6821ae691d57def5be0417fe61c73053a69010d7336c1f6f4d5ca81301",
+    "missing_prior_volume_135.csv": "0b0b2a1114f20ac71ef97bfb45554452addefd3065930eeddaa40510880d4c87",
+    "outside_10pct_band.csv": "14e207489057fedd11ad022ef6af63586ecccedb93ede04fdfbc785e10c625ea"
+  },
+  "limitations": [
+    "Earliest local row is bounded by existing local daily history.",
+    "Listing dates are from the existing stock_basic snapshot, not independent exchange filings.",
+    "Outside-band status alone does not establish the trading regime or justify relabeling."
+  ]
+}

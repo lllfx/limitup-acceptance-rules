@@ -1,0 +1,138 @@
+{
+  "note": "Preflight only; no fits; Alpha158 values not computed; cohort logic unchanged",
+  "commit": "1290b8115dbe6665234e344b611285f951426d30",
+  "source_sha256": {
+    "limitup_pilot.py": "8072ea9b787c900db3a031325c1c3f6b54d509fe7b4aaeda2ee14308a295063a",
+    "audit_szmain_scope.py": "aebbab71ee05f6c20dae42b7a805a336a05f202de7be19e7dbb158b05d6844a4"
+  },
+  "expected_list_sha256": "725887a6d3236f19ce40df2906d4f3b8283b2b281d342c2e1c19eac1a50a9c63",
+  "default_read_range": [
+    "20200101",
+    "20251231"
+  ],
+  "market_days": 1455,
+  "contract_before_market_filter": {
+    "contract": "v2",
+    "alias_rows_merged": {
+      "daily": 1228,
+      "stk_limit": 1238,
+      "limit_list_d": 0
+    },
+    "excluded": {
+      "not_sh_sz": 879,
+      "st_on_the_day": 42,
+      "name_marked_st_or_delisting": 149
+    },
+    "label_changes_by_year": {
+      "2020": {
+        "events": 21415,
+        "raw_Z_closed_at_limit": 226,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 46
+      },
+      "2021": {
+        "events": 20398,
+        "raw_Z_closed_at_limit": 196,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 43
+      },
+      "2022": {
+        "events": 21273,
+        "raw_Z_closed_at_limit": 109,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 27
+      },
+      "2023": {
+        "events": 12138,
+        "raw_Z_closed_at_limit": 49,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 11
+      },
+      "2024": {
+        "events": 24163,
+        "raw_Z_closed_at_limit": 241,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 72
+      },
+      "2025": {
+        "events": 21101,
+        "raw_Z_closed_at_limit": 96,
+        "raw_U_closed_below_limit": 0,
+        "cont_changed": 30
+      }
+    },
+    "price_only_by_year": {
+      "2020": {
+        "closed_at_limit": 168,
+        "closed_below_limit": 1851,
+        "mean_close_vs_limit_when_below": -0.03645621202824109,
+        "mean_return_limit_price_to_next_open_when_below": -0.04401371368234122
+      },
+      "2021": {
+        "closed_at_limit": 238,
+        "closed_below_limit": 1530,
+        "mean_close_vs_limit_when_below": -0.04216143173995786,
+        "mean_return_limit_price_to_next_open_when_below": -0.05218574339495092
+      },
+      "2022": {
+        "closed_at_limit": 13,
+        "closed_below_limit": 1528,
+        "mean_close_vs_limit_when_below": -0.048498315454969944,
+        "mean_return_limit_price_to_next_open_when_below": -0.05990196719561999
+      },
+      "2023": {
+        "closed_at_limit": 9,
+        "closed_below_limit": 908,
+        "mean_close_vs_limit_when_below": -0.04638248783050199,
+        "mean_return_limit_price_to_next_open_when_below": -0.056662762165292944
+      },
+      "2024": {
+        "closed_at_limit": 193,
+        "closed_below_limit": 3266,
+        "mean_close_vs_limit_when_below": -0.04294936362427146,
+        "mean_return_limit_price_to_next_open_when_below": -0.047075664688215196
+      },
+      "2025": {
+        "closed_at_limit": 16,
+        "closed_below_limit": 983,
+        "mean_close_vs_limit_when_below": -0.05183981112994943,
+        "mean_return_limit_price_to_next_open_when_below": -0.06552417894095154
+      }
+    }
+  },
+  "cohorts": {
+    "prediction": {
+      "market": {
+        "name": "szmain",
+        "kept": 54142,
+        "dropped_other_board": 66014,
+        "dropped_not_10pct_limit": 133
+      },
+      "by_year": {
+        "2020": 54,
+        "2021": 33,
+        "2022": 38,
+        "2023": 8
+      },
+      "unexpected_drops": 0,
+      "expected_listing_days_not_in_rejected_cohort": []
+    },
+    "decision": {
+      "market": {
+        "name": "szmain",
+        "kept": 54222,
+        "dropped_other_board": 66133,
+        "dropped_not_10pct_limit": 133
+      },
+      "by_year": {
+        "2020": 54,
+        "2021": 33,
+        "2022": 38,
+        "2023": 8
+      },
+      "unexpected_drops": 0,
+      "expected_listing_days_not_in_rejected_cohort": []
+    }
+  },
+  "safe_to_continue_scope_check": true
+}

@@ -1,0 +1,130 @@
+{
+  "authorization_commit": "3b53317",
+  "started_utc": "2026-11-18T10:27:10.065261+00:00",
+  "phase": "diagnostics_before_transfer_gates",
+  "steps": [
+    {
+      "name": "diag_refit_hold_lgbm_cpu",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "diag_refit.py",
+        "--runs",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/cache",
+        "--task",
+        "hold",
+        "--fit",
+        "lgbm_cpu",
+        "--refit",
+        "6"
+      ],
+      "started_utc": "2026-11-18T10:27:10.348566+00:00",
+      "stdout": "diag_refit_hold_lgbm_cpu.json",
+      "stderr": "diag_refit_hold_lgbm_cpu.stderr.log",
+      "pid": 2988439,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T11:33:26.758768+00:00"
+    },
+    {
+      "name": "perturb_noise_hold_logit_R1",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "perturb_noise.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "hold",
+        "logit",
+        "R1",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit"
+      ],
+      "started_utc": "2026-11-18T10:27:10.349163+00:00",
+      "stdout": "perturb_noise_hold_logit_R1.json",
+      "stderr": "perturb_noise_hold_logit_R1.stderr.log",
+      "pid": 2988440,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T10:29:07.955269+00:00"
+    },
+    {
+      "name": "perturb_noise_hold_logit_R2",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "perturb_noise.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "hold",
+        "logit",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit"
+      ],
+      "started_utc": "2026-11-18T10:27:10.349860+00:00",
+      "stdout": "perturb_noise_hold_logit_R2.json",
+      "stderr": "perturb_noise_hold_logit_R2.stderr.log",
+      "pid": 2988441,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T10:28:56.035037+00:00"
+    },
+    {
+      "name": "perturb_noise_hold_lgbm_cpu_R1",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "perturb_noise.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/cache",
+        "hold",
+        "lgbm_cpu",
+        "R1",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu"
+      ],
+      "started_utc": "2026-11-18T10:27:10.350553+00:00",
+      "stdout": "perturb_noise_hold_lgbm_cpu_R1.json",
+      "stderr": "perturb_noise_hold_lgbm_cpu_R1.stderr.log",
+      "pid": 2988442,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T10:45:12.092824+00:00"
+    },
+    {
+      "name": "perturb_noise_hold_lgbm_cpu_R2",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "perturb_noise.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/cache",
+        "hold",
+        "lgbm_cpu",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu"
+      ],
+      "started_utc": "2026-11-18T10:27:10.352183+00:00",
+      "stdout": "perturb_noise_hold_lgbm_cpu_R2.json",
+      "stderr": "perturb_noise_hold_lgbm_cpu_R2.stderr.log",
+      "pid": 2988443,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T10:47:50.958233+00:00"
+    }
+  ],
+  "branches": {
+    "diag_refit_hold_lgbm_cpu": {
+      "status": "completed_uninterpreted",
+      "output": "diag_refit_hold_lgbm_cpu.json"
+    },
+    "perturb_noise_hold_logit_R1": {
+      "status": "completed_uninterpreted",
+      "output": "perturb_noise_hold_logit_R1.json"
+    },
+    "perturb_noise_hold_logit_R2": {
+      "status": "completed_uninterpreted",
+      "output": "perturb_noise_hold_logit_R2.json"
+    },
+    "perturb_noise_hold_lgbm_cpu_R1": {
+      "status": "completed_uninterpreted",
+      "output": "perturb_noise_hold_lgbm_cpu_R1.json"
+    },
+    "perturb_noise_hold_lgbm_cpu_R2": {
+      "status": "completed_uninterpreted",
+      "output": "perturb_noise_hold_lgbm_cpu_R2.json"
+    }
+  }
+}

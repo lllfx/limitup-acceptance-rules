@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "active_job": null,
+  "completed": [
+    "pilot_c2_001",
+    "decision_c2_001",
+    "decision_c2_002",
+    "pilot_szmain_001",
+    "decision_szmain_001",
+    "decision_szmain_002"
+  ],
+  "stopped_reason": null,
+  "updated_at_utc": "2026-11-15T11:22:16.310259+00:00"
+}

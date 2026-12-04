@@ -1,0 +1,49 @@
+trade_date,ts_code,problems,qc,qc_reasons,unknown_ref,ref_without_a,row_seq_regress,crossed_bid_unrepaired
+20230530,000977.SZ,X row inside continuous trading,bad,crossed_bid|snap_tol1s<0.95,0,0,0,34071
+20230530,002101.SZ,X row inside continuous trading,bad,crossed_bid|snap_tol1s<0.95,0,0,0,4303
+20230530,002229.SZ,X row inside continuous trading,bad,crossed_bid|snap_tol1s<0.95,0,0,0,2030
+20230530,002395.SZ,X row inside continuous trading | queue left at the close but close price is below the limit,bad,crossed_bid|snap_tol1s<0.95,0,0,0,5494
+20230913,000592.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,15527,11251,0,0
+20230913,003016.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,1141,1084,0,0
+20230914,002792.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref,7472,1008,0,0
+20230914,002886.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,856,255,0,0
+20230925,000813.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,551,443,0,354
+20230925,001282.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,34,24,0,0
+20231009,002369.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,6791,4795,0,0
+20231009,002456.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,16786,12203,0,0
+20231009,002514.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,10690,5229,0,0
+20231009,002922.SZ,negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref,1379,1023,0,0
+20231117,000572.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,24,0,31,5
+20231117,000632.SZ,seq not strictly increasing | negative quantity | F/C/X row refers to an order without an A row | F/C/X row precedes the A row of its order | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,60,17,56,680
+20231117,001300.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,26,0,9,0
+20231117,002103.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,8,0,15,3
+20231117,002161.SZ,seq not strictly increasing,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,5,0,18,4
+20231117,002178.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,25,0,29,5
+20231117,002239.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,46,0,47,8
+20231117,002400.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,31,0,83,6
+20231117,002559.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,22,0,19,2
+20231117,002584.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,44,0,36,2
+20231117,002703.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,23,0,28,3
+20231117,002725.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,8,0,15,1
+20231117,002741.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,5,0,19,2
+20231117,002786.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,39,0,26,3
+20231117,002813.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,3,0,18,3
+20231117,002864.SZ,queue left at the close but close price is below the limit,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,208,0,0,6237
+20231117,002892.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,100,0,475,72
+20231117,002983.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,3,0,4,0
+20231117,002992.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,2,0,5,0
+20231117,003007.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,12,0,27,3
+20231117,003019.SZ,queue left at the close but close price is below the limit,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,189,0,0,3956
+20231221,001239.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,86,0,18,3
+20231221,001269.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,34,0,14,9
+20231221,002127.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,146,0,192,63
+20231221,002306.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,83,0,32,6
+20231221,002494.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,33,0,39,3
+20231221,002613.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,32,0,29,12
+20231221,002615.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,68,0,18,2
+20231221,002748.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|snap_tol1s<0.95,27,0,3,0
+20231221,002786.SZ,X row inside continuous trading | queue left at the close but close price is below the limit,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,1500,0,0,17353
+20231221,002799.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,23,0,18,5
+20231221,002875.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,29,0,47,18
+20231221,002878.SZ,seq not strictly increasing | negative quantity | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,143,0,55,17
+20231221,002952.SZ,seq not strictly increasing | limit_bid_qty differs from the sum of order remainders,bad,unknown_ref|crossed_bid|snap_tol1s<0.95,32,0,12,1

@@ -1,0 +1,32 @@
+[
+  {
+    "threads": 1,
+    "seconds": 14.717356063891202,
+    "fit_count": 15
+  },
+  {
+    "threads": 4,
+    "seconds": 8.93381594400853,
+    "fit_count": 15
+  },
+  {
+    "threads": 8,
+    "seconds": 8.535995983052999,
+    "fit_count": 15
+  },
+  {
+    "threads": 1,
+    "seconds": 9.399165992625058,
+    "fit_count": 15
+  },
+  {
+    "threads": 8,
+    "seconds": 8.44493595417589,
+    "fit_count": 15
+  },
+  {
+    "threads": 4,
+    "seconds": 8.575597336981446,
+    "fit_count": 15
+  }
+]

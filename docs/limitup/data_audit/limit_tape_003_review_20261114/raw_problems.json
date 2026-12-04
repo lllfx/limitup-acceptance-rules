@@ -1,0 +1,123 @@
+[
+  {
+    "trade_date": "20230913",
+    "ts_code": "000592.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20230913",
+    "ts_code": "003016.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20230914",
+    "ts_code": "002792.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20230914",
+    "ts_code": "002886.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20230925",
+    "ts_code": "000813.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20230925",
+    "ts_code": "001282.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20231009",
+    "ts_code": "002369.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20231009",
+    "ts_code": "002456.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20231009",
+    "ts_code": "002514.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20231009",
+    "ts_code": "002922.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  },
+  {
+    "trade_date": "20231117",
+    "ts_code": "000632.SZ",
+    "eligible": false,
+    "problems": [
+      "negative quantity",
+      "F/C/X row refers to an order without an A row",
+      "F/C/X row precedes the A row of its order",
+      "limit_bid_qty differs from the sum of order remainders"
+    ]
+  }
+]

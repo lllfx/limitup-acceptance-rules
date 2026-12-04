@@ -1,0 +1,58 @@
+{
+  "source_commit": "7ccae988bd036c0abde180866d6cc7675ca01040",
+  "started_at_utc": "2026-11-17T09:35:52.600061+00:00",
+  "raw_development": "/workspace/public/paper3/data/raw",
+  "raw_2026": "/workspace/public/paper3/data/raw_sealed_2026_001",
+  "frozen_table": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+  "sealed_table_directory": "/workspace/public/paper3/limitup_pilot/events_sealed_001",
+  "stage3_started": false,
+  "no_2026_tick_data": true,
+  "steps": {
+    "step1_download": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/tmp/recap_sealed_7ccae98/experiments/exp0_timersi_ashare/scripts/download_tushare.py",
+        "--out",
+        "/workspace/public/paper3/data/raw_sealed_2026_001",
+        "--start",
+        "20260101",
+        "--end",
+        "20261117",
+        "--apis",
+        "daily,stk_limit,limit_list_d,stock_st"
+      ],
+      "started_at_utc": "2026-11-17T09:35:53.887839+00:00",
+      "pid": 2832495,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T09:41:09.045039+00:00"
+    },
+    "step2_build": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/tmp/recap_sealed_7ccae98/experiments/limitup_pilot/freeze_events_sealed.py",
+        "--raw",
+        "/workspace/public/paper3/data/raw",
+        "--raw-2026",
+        "/workspace/public/paper3/data/raw_sealed_2026_001",
+        "--frozen",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--end",
+        "20261117",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/events_sealed_001"
+      ],
+      "started_at_utc": "2026-11-17T09:41:09.052263+00:00",
+      "pid": 2832967,
+      "returncode": 1,
+      "finished_at_utc": "2026-11-17T09:41:50.932461+00:00"
+    }
+  },
+  "stopped_reason": "step 2 failed: do not run sealed evaluation; report error to user",
+  "ready_for_one_shot_evaluation": false,
+  "original_inputs_unchanged": true,
+  "original_input_files": 9603,
+  "finished_at_utc": "2026-11-17T09:41:52.091328+00:00",
+  "seconds": 359.4912956687622
+}

@@ -1,0 +1,12 @@
+{
+  "source_rows": 59275,
+  "retained_rows": 59142,
+  "market": {
+    "name": "szmain",
+    "kept": 59142,
+    "dropped_other_board": 0,
+    "dropped_not_10pct_limit": 133
+  },
+  "dropped_keys_exactly_match_133_listing_days": true,
+  "all_58_cent_rounding_cases_retained": true
+}

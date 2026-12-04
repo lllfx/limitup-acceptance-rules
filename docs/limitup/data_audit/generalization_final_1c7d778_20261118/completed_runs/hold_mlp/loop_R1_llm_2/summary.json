@@ -1,0 +1,59 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 2,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is constant on the training events": 1,
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 1
+ },
+ "head": [
+  "slog(fd_amount / float_mv * 10000)",
+  "slog(fd_amount / (amount * 1000))",
+  "log(amount * 1000 + 1)",
+  "float_mv / total_mv",
+  "rank(amount)",
+  "log(1 + limit_times)",
+  "rank(limit_times)"
+ ],
+ "spend_usd": 0.309524,
+ "seconds": 767.4325177669525,
+ "sigma0": 0.0018508415019754313,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(amount * 1000 + 1)",
+    "float_mv / total_mv",
+    "rank(amount)",
+    "log(1 + limit_times)",
+    "rank(limit_times)"
+   ],
+   "promo_gain_over_root": 0.0025894667231136756
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(amount * 1000 + 1)",
+    "float_mv / total_mv",
+    "rank(amount)",
+    "log(1 + limit_times)",
+    "rank(limit_times)"
+   ],
+   "promo_gain_over_root": 0.0025894667231136756
+  }
+ }
+}

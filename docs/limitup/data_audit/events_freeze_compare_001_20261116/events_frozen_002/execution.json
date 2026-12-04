@@ -1,0 +1,76 @@
+{
+  "source_commit": "21f359a127dfc1301c719d9fe844f7538a038398",
+  "source_sha256": {
+    "experiments/limitup_pilot/freeze_events.py": "7b7a659ff297b4c58b12c22c3e4bc8b13c5bb3eb5f1805e62dddd3ac4d652021",
+    "experiments/limitup_pilot/limitup_pilot.py": "8072ea9b787c900db3a031325c1c3f6b54d509fe7b4aaeda2ee14308a295063a",
+    "experiments/limitup_pilot/alpha158.py": "7f451fca3a6ab785c964ff04d1cf264415f2ee487cc9c746488d36b723cca724"
+  },
+  "environment": {
+    "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.31",
+    "packages": {
+      "numpy": "1.23.5",
+      "pandas": "1.5.3",
+      "scikit-learn": "1.4.1.post1",
+      "pyarrow": "18.1.0"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    },
+    "PYTHONHASHSEED": null,
+    "PYTHONPATH": "/tmp/recap_freeze_events_deps"
+  },
+  "runs": [
+    "events_frozen_001",
+    "events_frozen_002",
+    "events_frozen_003"
+  ],
+  "scope": "Two additional independent Python processes; default script arguments. Existing first run unchanged.",
+  "busy_run": "events_frozen_003",
+  "busy_protocol": {
+    "cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cpu_workers": 4,
+    "worker_priority": "normal",
+    "affinity": "Freeze process and four synthetic CPU workers share these four CPUs; other host CPUs untouched.",
+    "worker_max_seconds": 1800,
+    "monitor_interval_seconds": 5
+  },
+  "raw_files": 4437,
+  "raw_sha256_equal_first_run": true,
+  "out": "/workspace/public/paper3/limitup_pilot/events_frozen_002",
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_freeze_events_repeat_21f359a/experiments/limitup_pilot/freeze_events.py",
+    "--raw",
+    "/workspace/public/paper3/data/raw",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/events_frozen_002"
+  ],
+  "pid": 2727483,
+  "started_at_utc": "2026-11-15T16:04:39.215064+00:00",
+  "finished_at_utc": "2026-11-15T16:08:31.591514+00:00",
+  "elapsed_seconds": 232.3764508368913,
+  "returncode": 0,
+  "busy": false,
+  "worker_pids": [],
+  "workers_alive_at_end": 0,
+  "source_unchanged": true,
+  "raw_stat_unchanged": true,
+  "artifacts": {
+    "events.parquet": {
+      "bytes": 178962661,
+      "sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf"
+    },
+    "events.sha256.json": {
+      "bytes": 35590,
+      "sha256": "5d1d78262e289bac941861242c355504d1e7aff3eadc3d17a4759ef0d133e5a7"
+    }
+  }
+}

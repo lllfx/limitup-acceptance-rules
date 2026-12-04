@@ -1,0 +1,589 @@
+{
+ "root": "R1",
+ "feature_sets": 788,
+ "aliased_feature_sets": 2,
+ "refit_all": false,
+ "runs": {
+  "loop_R1_llm_0": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_1": {
+   "touched": 2,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_2": {
+   "touched": 2,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_3": {
+   "touched": 2,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.00033838229760539803,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_4": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_5": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_6": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_7": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_8": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_llm_9": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_0": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_1": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_2": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_3": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_4": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_5": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_6": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_7": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_8": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  },
+  "loop_R1_random_9": {
+   "touched": 0,
+   "verdict_changes": [],
+   "adoption_changes": [],
+   "max_abs_change_promo_mean": 0.0,
+   "deployed_moved": {
+    "F": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "naive": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    },
+    "ttest": {
+     "stored": false,
+     "corrected": false,
+     "same_head": true
+    },
+    "sign": {
+     "stored": true,
+     "corrected": true,
+     "same_head": true
+    }
+   }
+  }
+ },
+ "totals": {
+  "proposals": 842,
+  "touched": 6,
+  "verdict_changes": {
+   "F": 0,
+   "naive": 0,
+   "ttest": 0,
+   "sign": 0
+  },
+  "adoption_changes": 0
+ },
+ "rule_F_runs_moved_llm": {
+  "stored": 8,
+  "corrected": 8,
+  "runs": 10
+ },
+ "rule_F_runs_moved_random": {
+  "stored": 6,
+  "corrected": 6,
+  "runs": 10
+ }
+}

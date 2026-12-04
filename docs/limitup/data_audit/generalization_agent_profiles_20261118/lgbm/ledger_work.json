@@ -1,0 +1,88 @@
+[
+  {
+    "run": "loop_R1_random_0",
+    "returned": 48,
+    "valid": 35,
+    "proposal_model_years": 105,
+    "fits_if_all_uncached": 525,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 14,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": 1534.587830066681
+  },
+  {
+    "run": "loop_R1_random_1",
+    "returned": 48,
+    "valid": 39,
+    "proposal_model_years": 117,
+    "fits_if_all_uncached": 585,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 14,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": 1275.5481576919556
+  },
+  {
+    "run": "loop_R1_random_2",
+    "returned": 32,
+    "valid": 26,
+    "proposal_model_years": 78,
+    "fits_if_all_uncached": 390,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 10,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": null
+  },
+  {
+    "root": "R1",
+    "root_noise_model_years": 18,
+    "root_noise_native_fits": 90,
+    "proposal_model_years_across_recorded_runs": 300,
+    "cached_proposal_model_years": 300
+  },
+  {
+    "run": "loop_R2_random_0",
+    "returned": 48,
+    "valid": 34,
+    "proposal_model_years": 102,
+    "fits_if_all_uncached": 510,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 12,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": 1589.180694103241
+  },
+  {
+    "run": "loop_R2_random_1",
+    "returned": 48,
+    "valid": 40,
+    "proposal_model_years": 120,
+    "fits_if_all_uncached": 600,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 6,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": 928.9777643680573
+  },
+  {
+    "run": "loop_R2_random_2",
+    "returned": 40,
+    "valid": 32,
+    "proposal_model_years": 96,
+    "fits_if_all_uncached": 480,
+    "already_seen_proposal_model_years": 0,
+    "head_check_model_years": 10,
+    "head_checks_not_already_proposal_or_root": 0,
+    "missing_proposal_cache_paths": [],
+    "summary_seconds": null
+  },
+  {
+    "root": "R2",
+    "root_noise_model_years": 18,
+    "root_noise_native_fits": 90,
+    "proposal_model_years_across_recorded_runs": 318,
+    "cached_proposal_model_years": 318
+  }
+]

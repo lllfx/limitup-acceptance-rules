@@ -1,0 +1,70 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 0,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 34,
+ "rejected": {
+  "feature is identical to an existing base column": 12,
+  "feature is missing on more than 95% of the training events": 2
+ },
+ "head": [
+  "a_RESI20/fd_amount",
+  "(a_CORR5-a_RANK10)/a_CORR60",
+  "a_CORR60/a_VSTD20",
+  "(a_BETA60-mkt_z)/a_IMXD30",
+  "a_WVMA30-a_MIN5",
+  "where(a_CNTD20>dmean(a_CNTD20),amount,0)",
+  "a_IMAX10/a_WVMA30",
+  "rank(close)",
+  "(a_CORD5-a_BETA30)/a_VWAP0",
+  "mkt_break_prev*a_CNTD30",
+  "rank(fd_to_amount)-rank(a_VSUMN30)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 515.0155551433563,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "a_RESI20/fd_amount",
+    "(a_CORR5-a_RANK10)/a_CORR60",
+    "a_CORR60/a_VSTD20",
+    "(a_BETA60-mkt_z)/a_IMXD30",
+    "a_WVMA30-a_MIN5",
+    "where(a_CNTD20>dmean(a_CNTD20),amount,0)",
+    "a_IMAX10/a_WVMA30",
+    "rank(close)",
+    "(a_CORD5-a_BETA30)/a_VWAP0",
+    "mkt_break_prev*a_CNTD30",
+    "rank(fd_to_amount)-rank(a_VSUMN30)"
+   ],
+   "promo_gain_over_root": 0.0008087000365707434
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "a_RESI20/fd_amount",
+    "(a_CORR5-a_RANK10)/a_CORR60",
+    "a_CORR60/a_VSTD20",
+    "(a_BETA60-mkt_z)/a_IMXD30",
+    "a_WVMA30-a_MIN5",
+    "where(a_CNTD20>dmean(a_CNTD20),amount,0)",
+    "a_IMAX10/a_WVMA30",
+    "rank(close)",
+    "(a_CORD5-a_BETA30)/a_VWAP0",
+    "mkt_break_prev*a_CNTD30",
+    "rank(fd_to_amount)-rank(a_VSUMN30)"
+   ],
+   "promo_gain_over_root": 0.0008087000365707434
+  }
+ }
+}

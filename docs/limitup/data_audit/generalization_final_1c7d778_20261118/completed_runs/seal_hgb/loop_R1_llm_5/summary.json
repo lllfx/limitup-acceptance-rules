@@ -1,0 +1,75 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 5,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 4
+ },
+ "head": [
+  "first_secs",
+  "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+  "log_float_cap_prev",
+  "log_amt20",
+  "log_amt20 - log_float_cap_prev",
+  "prev_streak * (1 + board20 + board30)",
+  "prev_streak * log_float_cap_prev",
+  "log(1 + n_sealed_before) - log(maximum(first_secs - 34200, 60))",
+  "n_sealed_before / (1 + mkt_u_prev)",
+  "log(pre_close)",
+  "log(up_limit) * (1 + board20 + board30)",
+  "(up_limit / pre_close > a_prev_MAX60) * 1",
+  "(up_limit / pre_close > a_prev_MAX60) * (log_amt20 - log_float_cap_prev)"
+ ],
+ "spend_usd": 0.291976,
+ "seconds": 872.7088477611542,
+ "sigma0": 0.00010494363074106852,
+ "deployed": {
+  "F": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "naive": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+    "log_float_cap_prev",
+    "log_amt20",
+    "log_amt20 - log_float_cap_prev",
+    "prev_streak * (1 + board20 + board30)",
+    "prev_streak * log_float_cap_prev",
+    "log(1 + n_sealed_before) - log(maximum(first_secs - 34200, 60))",
+    "n_sealed_before / (1 + mkt_u_prev)",
+    "log(pre_close)",
+    "log(up_limit) * (1 + board20 + board30)",
+    "(up_limit / pre_close > a_prev_MAX60) * 1",
+    "(up_limit / pre_close > a_prev_MAX60) * (log_amt20 - log_float_cap_prev)"
+   ],
+   "promo_gain_over_root": 0.00475292085257245
+  },
+  "ttest": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)"
+   ],
+   "promo_gain_over_root": 0.0033840717192607666
+  },
+  "sign": {
+   "features": [
+    "first_secs",
+    "where(first_secs < 46800, first_secs - 34200, first_secs - 39600)",
+    "log_float_cap_prev",
+    "log_amt20",
+    "log_amt20 - log_float_cap_prev",
+    "prev_streak * (1 + board20 + board30)",
+    "prev_streak * log_float_cap_prev"
+   ],
+   "promo_gain_over_root": 0.003704408675061942
+  }
+ }
+}

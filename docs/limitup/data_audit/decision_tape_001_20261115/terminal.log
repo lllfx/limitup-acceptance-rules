@@ -1,0 +1,9 @@
+/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/arraylike.py:402: RuntimeWarning: invalid value encountered in expm1
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/pandas/core/arraylike.py:402: RuntimeWarning: invalid value encountered in expm1
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+seal decision, tape fills: level of sel (mean, z); primary column ms50_und0, primary score payoff
+2023 payoff  orders 134  ms50_und0 +0.0029 (+2.2) fill 0.69 net -0.70%  ms50_und1 +0.0029 (+2.1) fill 0.69 net -0.72%  ms1000_und0 +0.0026 (+1.9) fill 0.66 net -0.90%  optimistic +0.0029 (+2.5) fill 1.00 net +0.04%  pessimistic +0.0019 (+1.2) fill 0.54 net -1.91%
+     edits (z, ms50_und0): seal_time -1.2  streak +0.6  size -0.2  price_history -0.3  market +0.2  alpha158 +0.4
+2023 p_seal  orders 183  ms50_und0 +0.0039 (+2.6) fill 0.54 net -0.92%  ms50_und1 +0.0039 (+2.6) fill 0.54 net -0.92%  ms1000_und0 +0.0038 (+2.6) fill 0.50 net -1.09%  optimistic +0.0039 (+2.6) fill 1.00 net +0.04%  pessimistic +0.0045 (+2.9) fill 0.41 net -1.88%
+     edits (z, ms50_und0): seal_time -0.0  streak +0.6  size +1.2  price_history -0.8  market -0.9  alpha158 +0.8

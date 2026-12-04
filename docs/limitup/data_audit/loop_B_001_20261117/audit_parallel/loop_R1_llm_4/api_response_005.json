@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7rd8Um5q8rjbDdDndJQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"board_shape\", \"rationale\": \"One-word boards and the low-to-limit gap capture intraday seal strength that the current features miss.\", \"features\": [{\"name\": \"one_word\", \"expr\": \"(low >= up_limit * 0.999)\"}, {\"name\": \"turn_opens\", \"expr\": \"turnover_ratio * (open_times + 1)\"}, {\"name\": \"rank_amount\", \"expr\": \"rank(amount)\"}]},\n{\"name\": \"seal_timing\", \"rationale\": \"Early first seals and late last seals indicate conviction.\", \"features\": [{\"name\": \"first_secs\", \"expr\": \"first_secs\"}, {\"name\": \"last_secs\", \"expr\": \"last_secs\"}, {\"name\": \"seal_span\", \"expr\": \"last_secs - first_secs\"}]},\n{\"name\": \"open_gap\", \"rationale\": \"Gap-up open strength relative to the limit.\", \"features\": [{\"name\": \"low_ret\", \"expr\": \"low / pre_close - 1\"}, {\"name\": \"open_ret\", \"expr\": \"open / pre_close - 1\"}, {\"name\": \"open_to_limit\", \"expr\": \"(up_limit - open) / pre_close\"}]},\n{\"name\": \"seal_rel_day\", \"rationale\": \"Seal size relative to the same day's peers, normalized for cap.\", \"features\": [{\"name\": \"fd_rel_mean\", \"expr\": \"fd_amount / dmean(fd_amount)\"}, {\"name\": \"rank_fd_amt\", \"expr\": \"rank(fd_amount / (amount * 1000))\"}, {\"name\": \"z_fd_mv\", \"expr\": \"zscore(fd_amount / float_mv)\"}]},\n{\"name\": \"seal_per_open\", \"rationale\": \"Seal strength discounted by board openings and time spent sealed.\", \"features\": [{\"name\": \"fd_per_open\", \"expr\": \"fd_amount / (float_mv * (open_times + 1))\"}, {\"name\": \"rank_first\", \"expr\": \"rank(first_secs)\"}, {\"name\": \"reopen_span\", \"expr\": \"where(open_times > 0, last_secs - first_secs, 0)\"}]},\n{\"name\": \"market_sentiment_interact\", \"rationale\": \"Market breadth interacted with the stock's seal strength.\", \"features\": [{\"name\": \"mkt_u_growth\", \"expr\": \"mkt_u / (mkt_u_prev + 1)\"}, {\"name\": \"fd_mkt\", \"expr\": \"fd_amount / float_mv * mkt_u\"}, {\"name\": \"brk_open\", \"expr\": \"mkt_break * (open_times + 1)\"}]},\n{\"name\": \"turnover_vs_history\", \"rationale\": \"Day-t volume relative to recent average volume flags blow-off versus accumulation.\", \"features\": [{\"name\": \"vol_rel_vma5\", \"expr\": \"vol / (a_VMA5 * vol + 1)\"}, {\"name\": \"turn_rank_minus_cap\", \"expr\": \"rank(turnover_ratio) - rank(float_mv)\"}, {\"name\": \"fd_minus_dmean\", \"expr\": \"fd_amount / float_mv - dmean(fd_amount / float_mv)\"}]},\n{\"name\": \"position_in_range\", \"rationale\": \"Proximity to 60-day highs and the stock's recent run, ranked cross-sectionally.\", \"features\": [{\"name\": \"rank_roc20\", \"expr\": \"rank(a_ROC20)\"}, {\"name\": \"rank_max60\", \"expr\": \"rank(a_MAX60)\"}, {\"name\": \"rank_std20\", \"expr\": \"rank(a_STD20)\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 5075,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1192,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

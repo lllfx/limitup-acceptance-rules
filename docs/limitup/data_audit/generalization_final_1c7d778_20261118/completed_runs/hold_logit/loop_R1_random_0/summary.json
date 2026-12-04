@@ -1,0 +1,98 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 0,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 35,
+ "rejected": {
+  "feature is identical to an existing base column": 12,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "a_RSV5/a_STD10",
+  "rank(float_mv)-rank(a_SUMD5)",
+  "rank(a_IMXD10)-rank(a_CNTD5)",
+  "rank(close)-rank(a_VSTD5)",
+  "(a_KMID2-a_VMA30)/a_QTLU60",
+  "limit_times",
+  "where(a_SUMP5>dmean(a_SUMP5),vol,0)",
+  "a_IMIN10/a_WVMA60",
+  "rank(low)",
+  "rank(open)",
+  "(a_RSQR10-a_RANK60)/a_CNTP60",
+  "where(pct_chg>dmean(pct_chg),mkt_break,0)",
+  "rank(a_RESI5)-rank(a_SUMD10)",
+  "rank(a_RANK5)-rank(last_secs)",
+  "where(a_SUMN20>dmean(a_SUMN20),mkt_break,0)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 518.3039691448212,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "a_RSV5/a_STD10",
+    "rank(float_mv)-rank(a_SUMD5)",
+    "rank(a_IMXD10)-rank(a_CNTD5)",
+    "rank(close)-rank(a_VSTD5)",
+    "(a_KMID2-a_VMA30)/a_QTLU60",
+    "limit_times",
+    "where(a_SUMP5>dmean(a_SUMP5),vol,0)",
+    "a_IMIN10/a_WVMA60",
+    "rank(low)",
+    "rank(open)",
+    "(a_RSQR10-a_RANK60)/a_CNTP60",
+    "where(pct_chg>dmean(pct_chg),mkt_break,0)",
+    "rank(a_RESI5)-rank(a_SUMD10)",
+    "rank(a_RANK5)-rank(last_secs)",
+    "where(a_SUMN20>dmean(a_SUMN20),mkt_break,0)"
+   ],
+   "promo_gain_over_root": 0.0060954748133527255
+  },
+  "naive": {
+   "features": [
+    "a_RSV5/a_STD10",
+    "rank(float_mv)-rank(a_SUMD5)",
+    "rank(a_IMXD10)-rank(a_CNTD5)",
+    "rank(close)-rank(a_VSTD5)",
+    "(a_KMID2-a_VMA30)/a_QTLU60",
+    "limit_times",
+    "where(a_SUMP5>dmean(a_SUMP5),vol,0)",
+    "a_IMIN10/a_WVMA60",
+    "rank(low)",
+    "rank(open)",
+    "(a_RSQR10-a_RANK60)/a_CNTP60",
+    "where(pct_chg>dmean(pct_chg),mkt_break,0)",
+    "rank(a_RESI5)-rank(a_SUMD10)",
+    "rank(a_RANK5)-rank(last_secs)",
+    "where(a_SUMN20>dmean(a_SUMN20),mkt_break,0)"
+   ],
+   "promo_gain_over_root": 0.0060954748133527255
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "a_RSV5/a_STD10",
+    "rank(float_mv)-rank(a_SUMD5)",
+    "rank(a_IMXD10)-rank(a_CNTD5)",
+    "rank(close)-rank(a_VSTD5)",
+    "(a_KMID2-a_VMA30)/a_QTLU60",
+    "limit_times",
+    "where(a_SUMP5>dmean(a_SUMP5),vol,0)",
+    "a_IMIN10/a_WVMA60",
+    "rank(low)",
+    "rank(open)",
+    "(a_RSQR10-a_RANK60)/a_CNTP60",
+    "where(pct_chg>dmean(pct_chg),mkt_break,0)",
+    "rank(a_RESI5)-rank(a_SUMD10)",
+    "rank(a_RANK5)-rank(last_secs)",
+    "where(a_SUMN20>dmean(a_SUMN20),mkt_break,0)"
+   ],
+   "promo_gain_over_root": 0.0060954748133527255
+  }
+ }
+}

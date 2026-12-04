@@ -1,0 +1,17 @@
+{
+  "command": [
+    "rtk",
+    "proxy",
+    "python",
+    "paper/tools/audit_manuscript_numbers.py",
+    "--out",
+    "docs/limitup/data_audit/manuscript_numbers_m3m4_68497dd_20261118"
+  ],
+  "cwd": "/tmp/recap_manuscript_m3m4_audit_001",
+  "repository_head_before_audit_commit": "68497dd41674f1ade71db81643969e3045f3e35a",
+  "started_utc": "2026-11-18T15:40:59.630453+00:00",
+  "ended_utc": "2026-11-18T15:41:00.089774+00:00",
+  "exit_code": 0,
+  "script_sha256": "661d5173c03d092a9ee37769e95d3febcc0efcb68507346bd470e83ba7f6a440",
+  "scope": "Read committed manuscript, ledger, summary JSON and figure source CSV only; no fit, API, raw event table or new evaluation."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "n": 1137,
+    "d": 12,
+    "rep": 0,
+    "old_seconds": 1.1576336459256709,
+    "candidate_seconds": 0.1073058471083641,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 1137,
+    "d": 12,
+    "rep": 1,
+    "old_seconds": 0.1323091839440167,
+    "candidate_seconds": 0.026952592190355062,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 1137,
+    "d": 12,
+    "rep": 2,
+    "old_seconds": 0.13202677760273218,
+    "candidate_seconds": 0.027021841146051884,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 1137,
+    "d": 12,
+    "rep": 3,
+    "old_seconds": 0.13103285059332848,
+    "candidate_seconds": 0.027050293050706387,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 30000,
+    "d": 158,
+    "rep": 0,
+    "old_seconds": 0.6050495710223913,
+    "candidate_seconds": 0.9723048470914364,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 30000,
+    "d": 158,
+    "rep": 1,
+    "old_seconds": 0.5864672339521348,
+    "candidate_seconds": 0.4119537337683141,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 30000,
+    "d": 158,
+    "rep": 2,
+    "old_seconds": 0.5257148817181587,
+    "candidate_seconds": 0.4117508679628372,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 30000,
+    "d": 158,
+    "rep": 3,
+    "old_seconds": 0.5258865049108863,
+    "candidate_seconds": 0.41108262119814754,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 69841,
+    "d": 177,
+    "rep": 0,
+    "old_seconds": 1.1168539519421756,
+    "candidate_seconds": 2.275735944043845,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 69841,
+    "d": 177,
+    "rep": 1,
+    "old_seconds": 1.0730641917325556,
+    "candidate_seconds": 0.9571999609470367,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 69841,
+    "d": 177,
+    "rep": 2,
+    "old_seconds": 1.128485350869596,
+    "candidate_seconds": 0.9683446502313018,
+    "max_prediction_diff": 0.0
+  },
+  {
+    "n": 69841,
+    "d": 177,
+    "rep": 3,
+    "old_seconds": 1.1814922741614282,
+    "candidate_seconds": 0.9689672873355448,
+    "max_prediction_diff": 0.0
+  }
+]

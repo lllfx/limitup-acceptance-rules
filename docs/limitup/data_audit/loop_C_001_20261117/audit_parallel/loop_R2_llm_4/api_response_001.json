@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7xkKD4uY6GVWSBKK6iD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"seal_rank_day\", \"rationale\": \"Seal strength relative to same-day peers matters more than absolute level, since market regime shifts the whole distribution.\", \"features\": [{\"name\": \"rank_fd_to_cap\", \"expr\": \"rank(fd_to_cap)\"}, {\"name\": \"rank_fd_to_amount\", \"expr\": \"rank(fd_to_amount)\"}]}, {\"name\": \"streak_relative_height\", \"rationale\": \"A stock's streak relative to the day's highest board captures its position in the speculative ladder.\", \"features\": [{\"name\": \"streak_minus_max\", \"expr\": \"streak - dmax(streak)\"}, {\"name\": \"streak_rank\", \"expr\": \"rank(streak)\"}]}, {\"name\": \"market_sentiment_change\", \"rationale\": \"Day-over-day changes in sealed boards and break rate signal momentum in limit-up sentiment.\", \"features\": [{\"name\": \"mkt_u_chg\", \"expr\": \"slog(mkt_u - mkt_u_prev)\"}, {\"name\": \"mkt_break_chg\", \"expr\": \"mkt_break - mkt_break_prev\"}, {\"name\": \"mkt_z_ratio\", \"expr\": \"mkt_z / (mkt_z_prev + 1)\"}]}, {\"name\": \"seal_duration\", \"rationale\": \"The time between the first and last seal, together with how late the stock first sealed, measures intraday fragility.\", \"features\": [{\"name\": \"seal_gap_secs\", \"expr\": \"last_secs - first_secs\"}, {\"name\": \"first_secs_rank\", \"expr\": \"rank(first_secs)\"}]}, {\"name\": \"turnover_vs_history\", \"rationale\": \"Day-t turnover against the 20-day average shows abnormal volume, which can mean distribution or fresh attention.\", \"features\": [{\"name\": \"amt_vs_avg20\", \"expr\": \"log(amount * 1000 + 1) - log_amt20\"}, {\"name\": \"turnover_z\", \"expr\": \"zscore(turnover_ratio)\"}]}, {\"name\": \"one_word_board\", \"rationale\": \"A one-price board (low equals up_limit) and the size of the intraday dip are strong continuation signals.\", \"features\": [{\"name\": \"is_one_word\", \"expr\": \"low >= up_limit * 0.999\"}, {\"name\": \"low_dip\", \"expr\": \"low / up_limit - 1\"}]}, {\"name\": \"fd_abs_size\", \"rationale\": \"Absolute seal money relative to the day's peers captures the capital commitment that ratios miss.\", \"features\": [{\"name\": \"fd_log\", \"expr\": \"slog(fd_amount)\"}, {\"name\": \"fd_rank\", \"expr\": \"rank(fd_amount)\"}, {\"name\": \"limit_amt_share\", \"expr\": \"limit_amount / (amount * 1000)\"}]}, {\"name\": \"streak_x_sentiment\", \"rationale\": \"High boards continue far more often in hot markets, so streak should interact with market breadth and break rate.\", \"features\": [{\"name\": \"streak_x_break\", \"expr\": \"streak * mkt_break\"}, {\"name\": \"streak_x_mku\", \"expr\": \"streak * slog(mkt_u)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2629,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1062,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

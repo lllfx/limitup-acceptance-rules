@@ -1,0 +1,84 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 42,
+ "rejected": {
+  "feature is constant on the training events": 4,
+  "feature is missing on more than 95% of the training events": 1,
+  "invalid expression": 1
+ },
+ "head": [
+  "slog(fd_to_cap*1000)",
+  "rank(fd_amount)",
+  "rank(fd_to_amount)",
+  "slog(fd_to_amount)",
+  "slog(fd_to_amount) * (open_times < 1)",
+  "slog(fd_to_cap*1000) * (open_times < 1)",
+  "slog(fd_amount / dmean(fd_amount))",
+  "zscore(slog(fd_to_cap*1000))",
+  "clip((open - pre_close) / (up_limit - pre_close), -2, 1)",
+  "(high - low) / (up_limit - pre_close)",
+  "streak / dmax(streak)",
+  "(streak >= dmax(streak)) * (streak >= 2)"
+ ],
+ "spend_usd": 0.267564,
+ "seconds": 442.87693548202515,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "rank(fd_amount)",
+    "rank(fd_to_amount)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_amount) * (open_times < 1)",
+    "slog(fd_to_cap*1000) * (open_times < 1)"
+   ],
+   "promo_gain_over_root": 0.009919700195771623
+  },
+  "naive": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "rank(fd_amount)",
+    "rank(fd_to_amount)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_amount) * (open_times < 1)",
+    "slog(fd_to_cap*1000) * (open_times < 1)",
+    "slog(fd_amount / dmean(fd_amount))",
+    "zscore(slog(fd_to_cap*1000))"
+   ],
+   "promo_gain_over_root": 0.010742324125698017
+  },
+  "ttest": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "rank(fd_amount)",
+    "rank(fd_to_amount)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_amount) * (open_times < 1)",
+    "slog(fd_to_cap*1000) * (open_times < 1)"
+   ],
+   "promo_gain_over_root": 0.009919700195771623
+  },
+  "sign": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "rank(fd_amount)",
+    "rank(fd_to_amount)",
+    "slog(fd_to_amount)",
+    "slog(fd_to_amount) * (open_times < 1)",
+    "slog(fd_to_cap*1000) * (open_times < 1)",
+    "slog(fd_amount / dmean(fd_amount))",
+    "zscore(slog(fd_to_cap*1000))",
+    "clip((open - pre_close) / (up_limit - pre_close), -2, 1)",
+    "(high - low) / (up_limit - pre_close)",
+    "streak / dmax(streak)",
+    "(streak >= dmax(streak)) * (streak >= 2)"
+   ],
+   "promo_gain_over_root": 0.009927839127346681
+  }
+ }
+}

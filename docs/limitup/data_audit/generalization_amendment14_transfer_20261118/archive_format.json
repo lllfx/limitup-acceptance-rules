@@ -1,0 +1,8 @@
+[
+  {
+    "display": "transfer_hold_mlp_retry_1.stderr.log",
+    "raw": "transfer_hold_mlp_retry_1.stderr.log.gz",
+    "original_sha256": "0947feb53ade70f8bdf9f4e77fc7b8a4522192f3cf0c2bef38aa181dbe43eb9a",
+    "change": "display removes trailing whitespace only; gzip preserves original exactly"
+  }
+]

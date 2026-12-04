@@ -1,0 +1,713 @@
+{
+  "status": "loops_completed",
+  "controller_pid": 2935135,
+  "started_utc": "2026-11-18T06:14:27.584571+00:00",
+  "source_commit": "1c7d778",
+  "run0_action": "continue",
+  "jobs": {
+    "hold_logit/R1/0": {
+      "pid": 2874557,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.584555+00:00",
+      "ended_utc": "2026-11-18T06:21:30.434443+00:00",
+      "exitcode": 0,
+      "external": true
+    },
+    "hold_logit/R2/0": {
+      "pid": 2935157,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.586306+00:00",
+      "ended_utc": "2026-11-18T06:22:55.741035+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/0": {
+      "pid": 2935161,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.589123+00:00",
+      "ended_utc": "2026-11-18T06:27:58.919596+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/0": {
+      "pid": 2935160,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.588286+00:00",
+      "ended_utc": "2026-11-18T06:28:21.006935+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/0": {
+      "pid": 2935162,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.589960+00:00",
+      "ended_utc": "2026-11-18T06:29:36.281240+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/1": {
+      "pid": 2938063,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:21:30.435743+00:00",
+      "ended_utc": "2026-11-18T06:30:06.418787+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/0": {
+      "pid": 2935158,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.587197+00:00",
+      "ended_utc": "2026-11-18T06:30:16.465126+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/1": {
+      "pid": 2938655,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:22:55.743262+00:00",
+      "ended_utc": "2026-11-18T06:30:21.490630+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/0": {
+      "pid": 2935163,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.590578+00:00",
+      "ended_utc": "2026-11-18T06:31:06.672990+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/0": {
+      "pid": 2935159,
+      "run_id": 0,
+      "started_utc": "2026-11-18T06:14:27.587747+00:00",
+      "ended_utc": "2026-11-18T06:33:24.222528+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/2": {
+      "pid": 2941217,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:30:06.420969+00:00",
+      "ended_utc": "2026-11-18T06:38:15.384775+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/2": {
+      "pid": 2941376,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:30:21.492086+00:00",
+      "ended_utc": "2026-11-18T06:38:21.415008+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/1": {
+      "pid": 2940375,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:27:58.920962+00:00",
+      "ended_utc": "2026-11-18T06:40:11.881829+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/1": {
+      "pid": 2940532,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:28:21.008126+00:00",
+      "ended_utc": "2026-11-18T06:41:03.126783+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/1": {
+      "pid": 2940984,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:29:36.283429+00:00",
+      "ended_utc": "2026-11-18T06:43:24.725801+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/3": {
+      "pid": 2944415,
+      "run_id": 3,
+      "started_utc": "2026-11-18T06:38:21.417471+00:00",
+      "ended_utc": "2026-11-18T06:45:30.321528+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/3": {
+      "pid": 2944354,
+      "run_id": 3,
+      "started_utc": "2026-11-18T06:38:15.386049+00:00",
+      "ended_utc": "2026-11-18T06:45:51.415950+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/1": {
+      "pid": 2941298,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:30:16.467262+00:00",
+      "ended_utc": "2026-11-18T06:46:22.549322+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/1": {
+      "pid": 2941711,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:31:06.674860+00:00",
+      "ended_utc": "2026-11-18T06:47:11.757656+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/2": {
+      "pid": 2945086,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:40:11.882863+00:00",
+      "ended_utc": "2026-11-18T06:51:15.857706+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/1": {
+      "pid": 2942671,
+      "run_id": 1,
+      "started_utc": "2026-11-18T06:33:24.224412+00:00",
+      "ended_utc": "2026-11-18T06:51:57.052599+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/4": {
+      "pid": 2947072,
+      "run_id": 4,
+      "started_utc": "2026-11-18T06:45:30.322955+00:00",
+      "ended_utc": "2026-11-18T06:53:12.371819+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/2": {
+      "pid": 2945408,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:41:03.127831+00:00",
+      "ended_utc": "2026-11-18T06:53:56.558190+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/4": {
+      "pid": 2947234,
+      "run_id": 4,
+      "started_utc": "2026-11-18T06:45:51.417242+00:00",
+      "ended_utc": "2026-11-18T06:53:57.562059+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/2": {
+      "pid": 2946286,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:43:24.726719+00:00",
+      "ended_utc": "2026-11-18T06:58:31.850235+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/2": {
+      "pid": 2947754,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:47:11.759223+00:00",
+      "ended_utc": "2026-11-18T07:00:40.430287+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/5": {
+      "pid": 2950022,
+      "run_id": 5,
+      "started_utc": "2026-11-18T06:53:12.372890+00:00",
+      "ended_utc": "2026-11-18T07:00:46.466366+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/2": {
+      "pid": 2947449,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:46:22.550771+00:00",
+      "ended_utc": "2026-11-18T07:01:12.586549+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/5": {
+      "pid": 2950355,
+      "run_id": 5,
+      "started_utc": "2026-11-18T06:53:57.562975+00:00",
+      "ended_utc": "2026-11-18T07:01:37.706779+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/3": {
+      "pid": 2949272,
+      "run_id": 3,
+      "started_utc": "2026-11-18T06:51:15.859283+00:00",
+      "ended_utc": "2026-11-18T07:04:09.467416+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/3": {
+      "pid": 2950341,
+      "run_id": 3,
+      "started_utc": "2026-11-18T06:53:56.559174+00:00",
+      "ended_utc": "2026-11-18T07:05:44.932935+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/6": {
+      "pid": 2953270,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:01:37.708351+00:00",
+      "ended_utc": "2026-11-18T07:08:57.977740+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/6": {
+      "pid": 2952802,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:00:46.467542+00:00",
+      "ended_utc": "2026-11-18T07:09:19.070069+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/2": {
+      "pid": 2949498,
+      "run_id": 2,
+      "started_utc": "2026-11-18T06:51:57.053882+00:00",
+      "ended_utc": "2026-11-18T07:10:00.322561+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/3": {
+      "pid": 2951972,
+      "run_id": 3,
+      "started_utc": "2026-11-18T06:58:31.852141+00:00",
+      "ended_utc": "2026-11-18T07:11:57.936717+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/3": {
+      "pid": 2953031,
+      "run_id": 3,
+      "started_utc": "2026-11-18T07:01:12.588376+00:00",
+      "ended_utc": "2026-11-18T07:15:29.995941+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/4": {
+      "pid": 2954135,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:04:09.469423+00:00",
+      "ended_utc": "2026-11-18T07:15:57.136098+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/3": {
+      "pid": 2952767,
+      "run_id": 3,
+      "started_utc": "2026-11-18T07:00:40.432736+00:00",
+      "ended_utc": "2026-11-18T07:15:59.150882+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/4": {
+      "pid": 2954707,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:05:44.934969+00:00",
+      "ended_utc": "2026-11-18T07:16:38.347254+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/7": {
+      "pid": 2955988,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:09:19.072331+00:00",
+      "ended_utc": "2026-11-18T07:16:59.481509+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/7": {
+      "pid": 2955879,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:08:57.979047+00:00",
+      "ended_utc": "2026-11-18T07:17:24.662924+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/8": {
+      "pid": 2959015,
+      "run_id": 8,
+      "started_utc": "2026-11-18T07:16:59.483807+00:00",
+      "ended_utc": "2026-11-18T07:24:06.779995+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/8": {
+      "pid": 2959157,
+      "run_id": 8,
+      "started_utc": "2026-11-18T07:17:24.664299+00:00",
+      "ended_utc": "2026-11-18T07:24:20.854133+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/3": {
+      "pid": 2956320,
+      "run_id": 3,
+      "started_utc": "2026-11-18T07:10:00.324714+00:00",
+      "ended_utc": "2026-11-18T07:26:12.434351+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/4": {
+      "pid": 2957032,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:11:57.937696+00:00",
+      "ended_utc": "2026-11-18T07:26:43.590769+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/5": {
+      "pid": 2958558,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:15:57.138535+00:00",
+      "ended_utc": "2026-11-18T07:28:16.179611+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/5": {
+      "pid": 2958872,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:16:38.348712+00:00",
+      "ended_utc": "2026-11-18T07:28:43.328000+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/4": {
+      "pid": 2958574,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:15:59.152952+00:00",
+      "ended_utc": "2026-11-18T07:30:03.734595+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/4": {
+      "pid": 2958322,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:15:29.997169+00:00",
+      "ended_utc": "2026-11-18T07:30:53.005581+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R2/9": {
+      "pid": 2961622,
+      "run_id": 9,
+      "started_utc": "2026-11-18T07:24:06.782080+00:00",
+      "ended_utc": "2026-11-18T07:31:51.375246+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_logit/R1/9": {
+      "pid": 2961700,
+      "run_id": 9,
+      "started_utc": "2026-11-18T07:24:20.855152+00:00",
+      "ended_utc": "2026-11-18T07:32:01.431012+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/5": {
+      "pid": 2962617,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:26:43.592716+00:00",
+      "ended_utc": "2026-11-18T07:39:58.000685+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/6": {
+      "pid": 2963399,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:28:43.330377+00:00",
+      "ended_utc": "2026-11-18T07:40:43.307400+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/6": {
+      "pid": 2963237,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:28:16.180951+00:00",
+      "ended_utc": "2026-11-18T07:41:21.599780+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/4": {
+      "pid": 2962364,
+      "run_id": 4,
+      "started_utc": "2026-11-18T07:26:12.436564+00:00",
+      "ended_utc": "2026-11-18T07:44:13.670306+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/5": {
+      "pid": 2964230,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:30:53.007162+00:00",
+      "ended_utc": "2026-11-18T07:45:29.099153+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/5": {
+      "pid": 2963819,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:30:03.735548+00:00",
+      "ended_utc": "2026-11-18T07:45:41.171781+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/7": {
+      "pid": 2967869,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:40:43.308588+00:00",
+      "ended_utc": "2026-11-18T07:51:14.004905+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/6": {
+      "pid": 2967512,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:39:58.001772+00:00",
+      "ended_utc": "2026-11-18T07:52:17.366761+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/7": {
+      "pid": 2968111,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:41:21.601382+00:00",
+      "ended_utc": "2026-11-18T07:52:55.660436+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/6": {
+      "pid": 2969618,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:45:29.100545+00:00",
+      "ended_utc": "2026-11-18T07:59:31.905799+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/6": {
+      "pid": 2969710,
+      "run_id": 6,
+      "started_utc": "2026-11-18T07:45:41.173885+00:00",
+      "ended_utc": "2026-11-18T08:00:36.320858+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/8": {
+      "pid": 2971729,
+      "run_id": 8,
+      "started_utc": "2026-11-18T07:51:14.006599+00:00",
+      "ended_utc": "2026-11-18T08:01:23.619307+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/5": {
+      "pid": 2969091,
+      "run_id": 5,
+      "started_utc": "2026-11-18T07:44:13.671830+00:00",
+      "ended_utc": "2026-11-18T08:01:52.789912+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/8": {
+      "pid": 2972413,
+      "run_id": 8,
+      "started_utc": "2026-11-18T07:52:55.662424+00:00",
+      "ended_utc": "2026-11-18T08:03:34.491031+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/7": {
+      "pid": 2972129,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:52:17.368912+00:00",
+      "ended_utc": "2026-11-18T08:06:02.339607+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/7": {
+      "pid": 2974855,
+      "run_id": 7,
+      "started_utc": "2026-11-18T07:59:31.907363+00:00",
+      "ended_utc": "2026-11-18T08:13:09.205919+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R1/9": {
+      "pid": 2975667,
+      "run_id": 9,
+      "started_utc": "2026-11-18T08:01:23.621388+00:00",
+      "ended_utc": "2026-11-18T08:13:20.292413+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/7": {
+      "pid": 2975307,
+      "run_id": 7,
+      "started_utc": "2026-11-18T08:00:36.323000+00:00",
+      "ended_utc": "2026-11-18T08:14:53.898766+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_mlp/R2/9": {
+      "pid": 2976513,
+      "run_id": 9,
+      "started_utc": "2026-11-18T08:03:34.492474+00:00",
+      "ended_utc": "2026-11-18T08:15:01.947163+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/6": {
+      "pid": 2975830,
+      "run_id": 6,
+      "started_utc": "2026-11-18T08:01:52.791475+00:00",
+      "ended_utc": "2026-11-18T08:18:09.243306+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/8": {
+      "pid": 2977469,
+      "run_id": 8,
+      "started_utc": "2026-11-18T08:06:02.340564+00:00",
+      "ended_utc": "2026-11-18T08:18:52.542745+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/8": {
+      "pid": 2979974,
+      "run_id": 8,
+      "started_utc": "2026-11-18T08:13:09.207441+00:00",
+      "ended_utc": "2026-11-18T08:27:42.944365+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/8": {
+      "pid": 2980492,
+      "run_id": 8,
+      "started_utc": "2026-11-18T08:14:53.900570+00:00",
+      "ended_utc": "2026-11-18T08:28:56.518570+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R1/9": {
+      "pid": 2980808,
+      "run_id": 9,
+      "started_utc": "2026-11-18T08:18:52.544164+00:00",
+      "ended_utc": "2026-11-18T08:31:55.959211+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/7": {
+      "pid": 2980719,
+      "run_id": 7,
+      "started_utc": "2026-11-18T08:18:09.245597+00:00",
+      "ended_utc": "2026-11-18T08:32:47.350327+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R1/9": {
+      "pid": 2981214,
+      "run_id": 9,
+      "started_utc": "2026-11-18T08:27:42.945452+00:00",
+      "ended_utc": "2026-11-18T08:42:01.949970+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "hold_lgbm_cpu/R2/9": {
+      "pid": 2981323,
+      "run_id": 9,
+      "started_utc": "2026-11-18T08:28:56.520606+00:00",
+      "ended_utc": "2026-11-18T08:44:03.732441+00:00",
+      "exitcode": 0,
+      "external": false
+    },
+    "seal_hgb/R2/8": {
+      "pid": 2981530,
+      "run_id": 8,
+      "started_utc": "2026-11-18T08:32:47.352356+00:00",
+      "ended_utc": "2026-11-18T08:48:26.986837+00:00",
+      "exitcode": 0,
+      "external": false
+    }
+  },
+  "postprocess": "starting sequential audit, descriptive transfer, rules extension",
+  "updated_utc": "2026-11-18T09:03:45.628903+00:00",
+  "completed_llm": 80,
+  "planned_llm": 80,
+  "completed_random": 80,
+  "completed_total": 160,
+  "planned_total": 160,
+  "by_setting": {
+    "hold_logit": 20,
+    "seal_hgb": 20,
+    "hold_mlp": 20,
+    "hold_lgbm_cpu": 20
+  },
+  "active": [
+    {
+      "setting": "seal_hgb",
+      "root": "R2",
+      "run_id": 9,
+      "pid": 2982242
+    }
+  ],
+  "blocked": [],
+  "budgets": {
+    "hold_logit/R1": {
+      "usd": 2.8990400000000003,
+      "calls": 60,
+      "in": 243365,
+      "out": 96279
+    },
+    "hold_logit/R2": {
+      "usd": 2.8388959999999996,
+      "calls": 60,
+      "in": 262919,
+      "out": 89361
+    },
+    "seal_hgb/R1": {
+      "usd": 2.866488,
+      "calls": 60,
+      "in": 270432,
+      "out": 89238
+    },
+    "seal_hgb/R2": {
+      "usd": 2.582832,
+      "calls": 60,
+      "in": 261653,
+      "out": 76811
+    },
+    "hold_mlp/R1": {
+      "usd": 2.8488039999999994,
+      "calls": 60,
+      "in": 242216,
+      "out": 93997
+    },
+    "hold_mlp/R2": {
+      "usd": 2.607036,
+      "calls": 60,
+      "in": 251944,
+      "out": 79963
+    },
+    "hold_lgbm_cpu/R1": {
+      "usd": 2.6105279999999995,
+      "calls": 60,
+      "in": 238607,
+      "out": 82805
+    },
+    "hold_lgbm_cpu/R2": {
+      "usd": 2.348331999999999,
+      "calls": 60,
+      "in": 253293,
+      "out": 66758
+    }
+  }
+}

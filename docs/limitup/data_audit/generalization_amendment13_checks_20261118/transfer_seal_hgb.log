@@ -1,0 +1,16 @@
+sealed events 17548 on 188 days (20260202..20261113), base rate 0.737, 84 models
+R1/llm/F/moved_runs        runs 10  promo +0.00425  sealed full +0.00179 (z +1.5, lower -0.00014)  post-cutoff +0.00415 (z +2.1, lower +0.00083)  positive in 10 runs
+R1/random/F/moved_runs     runs  5  promo +0.00335  sealed full +0.00155 (z +1.9, lower +0.00022)  post-cutoff +0.00347 (z +2.7, lower +0.00138)  positive in 5 runs
+R1/llm/naive/all_runs      runs 10  promo +0.00493  sealed full +0.00379 (z +2.2, lower +0.00094)  post-cutoff +0.00893 (z +3.7, lower +0.00496)  positive in 10 runs
+R2/llm/naive/all_runs      runs 10  promo +0.00074  sealed full +0.00000 (z +0.0, lower -0.00043)  post-cutoff +0.00036 (z +0.8, lower -0.00041)  positive in 5 runs
+R2/random/naive/all_runs   runs 10  promo +0.00029  sealed full -0.00005 (z -0.4, lower -0.00024)  post-cutoff +0.00001 (z +0.1, lower -0.00031)  positive in 3 runs
+R1/F/llm_minus_random              full +0.00101 (z +1.3, lower -0.00029)  post-cutoff +0.00241 (z +1.7, lower +0.00006)
+R1/naive/llm_minus_random          full +0.00211 (z +2.2, lower +0.00050)  post-cutoff +0.00511 (z +3.7, lower +0.00284)
+R1/ttest/llm_minus_random          full +0.00085 (z +1.1, lower -0.00039)  post-cutoff +0.00209 (z +1.5, lower -0.00018)
+R1/sign/llm_minus_random           full +0.00267 (z +2.2, lower +0.00069)  post-cutoff +0.00627 (z +3.7, lower +0.00351)
+R2/F/llm_minus_random              full +0.00000 (z +0.0, lower +0.00000)  post-cutoff +0.00000 (z +0.0, lower +0.00000)
+R2/naive/llm_minus_random          full +0.00005 (z +0.3, lower -0.00023)  post-cutoff +0.00035 (z +1.1, lower -0.00015)
+R2/ttest/llm_minus_random          full +0.00010 (z +0.6, lower -0.00017)  post-cutoff +0.00041 (z +1.5, lower -0.00005)
+R2/sign/llm_minus_random           full -0.00003 (z -1.1, lower -0.00008)  post-cutoff -0.00005 (z -1.0, lower -0.00014)
+R2_root_over_R1_root               full +0.00436 (z +2.2, lower +0.00113)  post-cutoff +0.00928 (z +3.0, lower +0.00426)
+R1_llm_F_moved_over_R2_root        full -0.00257 (z -2.4, lower -0.00437)  post-cutoff -0.00513 (z -2.9, lower -0.00807)

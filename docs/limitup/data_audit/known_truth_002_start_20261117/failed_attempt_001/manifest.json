@@ -1,0 +1,111 @@
+{
+  "commit": "c3c8526a8a2134c27190f858c9df9334eebdc15e",
+  "started_utc": "2026-11-17T15:08:19.171271+00:00",
+  "controller_pid": 2847149,
+  "table": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+  "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+  "source_sha256": {
+    "audit_loop.py": "1477dfd95f33a9689716e65bceb8e8b6f1fddc7291db9a0f179c66c32e5871b0",
+    "calibrate_rules.py": "d1501bfbf7cc69d1ce4c46cb5230267cd47b0a5f0a85b0d4cfc3b094ebe1154d",
+    "core.py": "74c89e8011d31430bfdff3b61c675c9f4edd8d742e5086ac5085cdc650220e4a",
+    "dsl.py": "305a5e9bd910f959b7b80e44883f843c2e63adcd97396b531461a8938668cae3",
+    "headroom.py": "b4fa7d9fc067e51020e1ff6978595bbc09109977c40b0edf52f8cca17911fbb7",
+    "knowledge_probe.py": "93c0e824b510ddc22e69e2991f5e23fe8d311ca3a9a32edd37dd421c2c519714",
+    "promo_decomp.py": "99ea1e9bc84a6e65270016f5cc84a533c397c4df896690ec5a0fe21c44ad5468",
+    "proposer.py": "f050eea6d203cf82aa586dce73e82454b8f6f2624b623b6f5fd61f468b160ecb",
+    "recheck_order.py": "7828b94d26f1774abb6f429f4318cfcee6589ac11c227e8ef6e37e3e6fa65e9a",
+    "run_llm_lane.sh": "a0bc8f35c59ce55a7dad6ba27a8092e37519ff1a9cc666e86597595d44918b42",
+    "run_loop.py": "a64091b6fac12f432581c478e1a6be1ec7af240de8caa1fe3e73fd9ea4590dc9",
+    "run_planted.sh": "6f87f38efdabe4886856f6ca102aae8cdd257a8a7bc80241635b8e4a8f15f09b",
+    "run_stage.sh": "1abd17848543b25f8ee0762c3d74ad00589662fbd904a06fff9cbb4c322922a4",
+    "sealed_eval.py": "574aa53aab3f3af41d2b021cbc998416550c6b3ab7520c0c469d838e2e106a3f",
+    "summarize.py": "24009f82c40d6d33957f53e96d7ad504cbbaefd0256d2bdb248794383aab9ba0",
+    "summarize_planted.py": "1290c13f177e8cb54a3c43068ae9519f28bd4a84d620ef2e5d1c14dcfb8602c3",
+    "test_loop.py": "6b58363c538c574e252314b7fbb159fe94a44d07ccd5ee1b9914b342e916ed63"
+  },
+  "n_jobs_per_lane": 16,
+  "lanes": 8,
+  "thread_limit_per_fit": 1,
+  "preserved_design": "2 roots; 390 single edits/root; 60 runs, 6 rounds x 8 proposals; no LLM or sealed data",
+  "execution_change": "8 parallel lanes, n_jobs=16 in every lane; statistical parameters unchanged",
+  "commands": {
+    "calib_R1": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "-u",
+      "calibrate_rules.py",
+      "--table",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "--cache",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001/cache",
+      "--out",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001/calib_R1",
+      "--root",
+      "R1",
+      "--n-jobs",
+      "16"
+    ],
+    "calib_R2": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "-u",
+      "calibrate_rules.py",
+      "--table",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "--cache",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001/cache",
+      "--out",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001/calib_R2",
+      "--root",
+      "R2",
+      "--n-jobs",
+      "16"
+    ],
+    "planted_R1_00": [
+      "bash",
+      "run_planted.sh",
+      "R1",
+      "0",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ],
+    "planted_R1_10": [
+      "bash",
+      "run_planted.sh",
+      "R1",
+      "10",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ],
+    "planted_R1_20": [
+      "bash",
+      "run_planted.sh",
+      "R1",
+      "20",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ],
+    "planted_R2_00": [
+      "bash",
+      "run_planted.sh",
+      "R2",
+      "0",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ],
+    "planted_R2_10": [
+      "bash",
+      "run_planted.sh",
+      "R2",
+      "10",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ],
+    "planted_R2_20": [
+      "bash",
+      "run_planted.sh",
+      "R2",
+      "20",
+      "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+      "/workspace/public/paper3/limitup_pilot/known_truth_001"
+    ]
+  }
+}

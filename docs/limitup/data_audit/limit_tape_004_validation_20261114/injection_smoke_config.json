@@ -1,0 +1,396 @@
+{
+  "_doc": [
+    "backtest_v2 第一轮(M0+M1)的输入契约单一真源。方案: 20261006回测系统实现方案.md §7。",
+    "优先级: 程序默认 < 本文件 < 显式命令行。env 仅白名单 STOCK_BTV2_*，并在 resolved_config.json 记录来源。",
+    "本文件只描述【输入与数据语义】。延迟/桶内/随机种子等模拟参数属 M2+，本轮不在此处预留假字段。"
+  ],
+  "schema_version": 1,
+  "data": {
+    "parquet_root": "/data/paper3/new_stock_c/data/wind_data/parquet_data",
+    "candidate_root": "/data/lifengxin/new_start/limit-engine/win_code_data_traphist",
+    "cache_root": "/workspace/public/paper3/limitup_pilot/tick_tape_injection_004_smoke_001/cache",
+    "run_root": "backtest_data/v2_runs"
+  },
+  "dates": {
+    "from": "20230103",
+    "to": "20231229"
+  },
+  "market_files": {
+    "order": "逐笔委托.parquet",
+    "trade": "逐笔成交.parquet",
+    "snapshot": "行情.parquet"
+  },
+  "candidate_files": {
+    "buy_codes": "buy_sz_codes.json",
+    "hot_data": "hot_data.json",
+    "market": "market.json"
+  },
+  "field_mapping_version": "szse_wind_parquet_v1",
+  "correction_rules_version": "legacy_tsv_v1",
+  "converter_version": 2,
+  "mapping": {
+    "_note": "左=规范事件字段，右=parquet 原始中文列名。原始列全为中文且没有名为 ApplSeqNum 的列，故必须显式映射。",
+    "order": {
+      "security": "万得代码",
+      "trading_day": "自然日",
+      "appl_seq_num": "交易所委托号",
+      "exchange_time_raw": "时间",
+      "order_type": "委托类型",
+      "side": "委托代码",
+      "price_raw": "委托价格",
+      "qty": "委托数量",
+      "_ignored": {
+        "委托编号": "厂商行内计数器(本数据集为 0..N-1)。零序号占位的判别键必须是 交易所委托号，不是这一列。",
+        "交易所代码": "与 万得代码 冗余",
+        "Unnamed: 10": "厂商尾随空列"
+      }
+    },
+    "trade": {
+      "security": "万得代码",
+      "trading_day": "自然日",
+      "appl_seq_num": "成交编号",
+      "exchange_time_raw": "时间",
+      "exec_type": "成交代码",
+      "aggressor": "BS标志",
+      "price_raw": "成交价格",
+      "qty": "成交数量",
+      "ask_order_id": "叫卖序号",
+      "bid_order_id": "叫买序号",
+      "_ignored": {
+        "委托代码": "逐笔成交表里的该列实测恒为空",
+        "交易所代码": "与 万得代码 冗余",
+        "Unnamed: 12": "厂商尾随空列"
+      }
+    },
+    "snapshot": {
+      "security": "万得代码",
+      "trading_day": "自然日",
+      "exchange_time_raw": "时间",
+      "last_price_raw": "成交价",
+      "total_volume": "当日累计成交量",
+      "total_turnover": "当日成交额",
+      "num_trades": "成交笔数",
+      "pre_close_raw": "前收盘",
+      "open_raw": "开盘价",
+      "high_raw": "最高价",
+      "low_raw": "最低价",
+      "total_bid_qty": "叫买总量",
+      "total_ask_qty": "叫卖总量",
+      "bid_price_prefix": "申买价",
+      "bid_qty_prefix": "申买量",
+      "ask_price_prefix": "申卖价",
+      "ask_qty_prefix": "申卖量",
+      "levels": 10
+    }
+  },
+  "enums": {
+    "_note": [
+      "与 tools/raw_csv_to_bin.py:248 map_order_type / :267 map_deal_side 以及",
+      "20260518_to_prd_data_enum_mapping.md 一致。'2'/'3'/'u' 是旧轴出现过的同义写法，一并接受。",
+      "出现表外取值一律按 data_quality.on_unknown_enum 处理，不猜、不静默归零。"
+    ],
+    "side": {
+      "B": "buy",
+      "S": "sell"
+    },
+    "order_type": {
+      "0": "limit",
+      "2": "limit",
+      "1": "market",
+      "U": "home_best",
+      "u": "home_best",
+      "3": "home_best"
+    },
+    "exec_type": {
+      "0": "fill",
+      "C": "cancel"
+    },
+    "aggressor": {
+      "B": "buy",
+      "S": "sell",
+      "": "unknown",
+      " ": "unknown",
+      "N": "unknown"
+    }
+  },
+  "units": {
+    "price_scale": 10000,
+    "_price_note": "原始整数价格为 1/10000 元(87300 = 8.73)。旧 bin 轴是分(×100)，v2 不做这步取整，避免 tools/raw_csv_to_bin.py 的 round() 与 synth_recv_mono_ns.cpp 的 llround() 在半分价上分叉。",
+    "qty_unit": "share",
+    "exchange_time_format": "HHMMSSmmm",
+    "exchange_time_resolution_ms": 10
+  },
+  "channel": {
+    "source": "absent",
+    "_note": "抽样 parquet 没有原始频道列。引擎按 MainSeq 变化重置状态，故回放时需要一个【构造】的常量频道。它不是交易所原始频道，不能用于证明跨股票频道关系。backtest_data/sz_channel_maps/ 有真实频道映射，但当前无任何代码引用，本轮不接入。",
+    "constructed_value_sz": 2014,
+    "constructed_value_sh": 1014
+  },
+  "trade_bs_flag_source": "raw",
+  "_trade_bs_flag_note": "raw = 用 BS标志 原值。legacy_infer = 置 TBSF_Unknown，由引擎按 BuyNo>SellNo 推断(旧 bin_replay.h build_trade_field 的行为)。切换会改变微观因子，不改变 book_equals 口径。",
+  "simulation": {
+    "_note": [
+      "M2 的模拟参数。M0/M1 的只读回放完全不读这一节 —— 事件缓存里不含任何种子或延迟，",
+      "不同场景共享同一份缓存（方案 §4.3）。",
+      "延迟【分段】配置，不能用一个总延迟代替：以交易所时间为基准时要覆盖行情下行+计算+",
+      "风控排队+报单上行；以本地决策结束为基准时只能覆盖剩余链路（设计稿 §4.2）。",
+      "柜台 ACK 与报单上行是两段，不是一段的两半 —— 本地报单到回报的耗时不能除以二",
+      "当单程延迟（设计稿 §8.2）。",
+      "当前取值是【未校准的工程占位】。实盘校准是 M5，在那之前不要把它们当成实测值。"
+    ],
+    "seed": 20240102,
+    "time_model_version": 1,
+    "same_time_rule_version": 1,
+    "latency_ns": {
+      "_calibration_status": "uncalibrated_placeholder",
+      "market_delivery": {
+        "fixed_ns": 0,
+        "jitter_ns": 0
+      },
+      "strategy_compute": {
+        "fixed_ns": 0,
+        "jitter_ns": 0
+      },
+      "order_uplink": {
+        "fixed_ns": 50000000,
+        "jitter_ns": 0
+      },
+      "cancel_uplink": {
+        "fixed_ns": 400000,
+        "jitter_ns": 0
+      },
+      "broker_ack": {
+        "fixed_ns": 900000,
+        "jitter_ns": 0
+      },
+      "execution_report": {
+        "fixed_ns": 1200000,
+        "jitter_ns": 0
+      },
+      "allow_ack_before_exchange_arrival": true
+    },
+    "fees": {
+      "_note": [
+        "费率与 src/backtest_core/portfolio.h:19 FeeModel 同口径，但用整数 ppm 表示 ——",
+        "方案 §6.2 要求金额用有明确尺度的整数，避免浮点累计误差掩盖账务差异。",
+        "最低佣金【只作用于佣金部分】，过户费与印花税不受它影响，这是既有口径。",
+        "最低佣金按订单累计结算差额，不随回报拆分重复收取（M3 验收项）。",
+        "佣金率按账户实际合同核对；这里的值是通用默认，不代表本账户费率。"
+      ],
+      "commission_ppm": 25,
+      "commission_min_yuan": 5,
+      "transfer_ppm": 10,
+      "stamp_duty_ppm": 500,
+      "round_to_raw": 1
+    },
+    "bucket": {
+      "_note": [
+        "10ms 桶内精确发生时刻不可恢复（设计稿 §2.4）。uniform_baseline 是【明确标记的",
+        "工程基线】，不是校准结果；neutral_uncalibrated 在校准前只能这么叫。",
+        "任何场景都不得把订单插到触发其决策的行情事件之前（设计稿 §4.2）。"
+      ],
+      "scenario": "conservative",
+      "neutral_center": 0.5,
+      "neutral_spread": 0.5,
+      "aggressive_jump_events": 2
+    }
+  },
+  "session": {
+    "open_call_auction_start": 91500000,
+    "continuous_start": 93000000,
+    "morning_end": 113000000,
+    "afternoon_start": 130000000,
+    "closing_call_auction_start": 145700000,
+    "closing_call_auction_end": 150000001
+  },
+  "data_quality": {
+    "_note": "fail = 该股票日不进可信集合且退出码非 0；warn = 记录并继续；exclude = 记录并按既有政策整日排除。",
+    "on_unknown_enum": "fail",
+    "on_missing_reference": "fail",
+    "on_missing_reference_within_tolerance": "warn",
+    "on_order_stream_window_gap": "fail",
+    "on_reference_not_before_event": "fail",
+    "on_seq_duplicate": "fail",
+    "on_seq_regression": "fail",
+    "on_time_regression": "fail",
+    "on_non_positive_seq": "fail",
+    "on_zero_seq_placeholder": "warn",
+    "on_over_fill": "fail",
+    "on_bucket_resolution_violation": "warn",
+    "on_sub_cent_price": "warn",
+    "on_odd_lot_qty": "warn",
+    "on_missing_appl_seq_column": "exclude",
+    "on_exec_shape_violation": "fail",
+    "on_int_range_violation": "fail",
+    "on_out_of_session_time": "warn",
+    "on_malformed_exchange_time": "fail",
+    "on_order_shape_violation": "fail",
+    "on_reference_side_mismatch": "fail",
+    "on_trading_day_mismatch": "fail",
+    "legacy_bad_trade_id_dates": [
+      "20240206",
+      "20240208",
+      "20240228",
+      "20240617",
+      "20241205",
+      "20241206",
+      "20250307"
+    ],
+    "_legacy_bad_trade_id_dates_note": "取自 back_test_config.json。实测这些日期的 逐笔成交.成交编号 整列(或近乎整列)为 NULL，按序号合并不可能。审计只读 footer 的 null_count 独立复算该清单，差集必须有解释，不默认信任。",
+    "accepted_exclusions": {
+      "_note": [
+        "已批准的数据排除：每一项都必须有原因、范围，并在 docs/backtest_v2/README.md §4.2 有记录。",
+        "审计把实际结论与这张清单做差集，差集非空即为【未解决】并退出码非 0。",
+        "把新异常加进这里等于签字认可它 —— 不要为了让审计变绿而往里加。"
+      ],
+      "appl_seq_unusable_dates": [
+        "20240206",
+        "20240208",
+        "20240228",
+        "20240617",
+        "20241205",
+        "20241206",
+        "20250307"
+      ],
+      "_appl_seq_unusable_dates_why": "逐笔成交.成交编号 整列 NULL，按 appl_seq_num 合并不可能。与 back_test_config.json 的 bad_trade_id_dates 由 footer 独立复算后完全一致。",
+      "market_only_dates": [],
+      "candidate_only_dates": [],
+      "candidate_rows_without_market_data": [
+        {
+          "date": "20241029",
+          "group": "buy",
+          "code": "002838.SZ"
+        },
+        {
+          "date": "20241227",
+          "group": "buy",
+          "code": "000421.SZ"
+        },
+        {
+          "date": "20250311",
+          "group": "buy",
+          "code": "000905.SZ"
+        },
+        {
+          "date": "20250422",
+          "group": "buy",
+          "code": "002868.SZ"
+        },
+        {
+          "date": "20250422",
+          "group": "buy",
+          "code": "002153.SZ"
+        },
+        {
+          "date": "20250603",
+          "group": "buy",
+          "code": "002875.SZ"
+        },
+        {
+          "date": "20250624",
+          "group": "buy",
+          "code": "000633.SZ"
+        },
+        {
+          "date": "20250731",
+          "group": "buy",
+          "code": "000953.SZ"
+        },
+        {
+          "date": "20251125",
+          "group": "buy",
+          "code": "002348.SZ"
+        },
+        {
+          "date": "20251209",
+          "group": "buy",
+          "code": "002853.SZ"
+        },
+        {
+          "date": "20251218",
+          "group": "buy",
+          "code": "002931.SZ"
+        },
+        {
+          "date": "20260109",
+          "group": "buy",
+          "code": "002554.SZ"
+        },
+        {
+          "date": "20260331",
+          "group": "buy",
+          "code": "002686.SZ"
+        },
+        {
+          "date": "20260514",
+          "group": "buy",
+          "code": "002629.SZ"
+        },
+        {
+          "date": "20260922",
+          "group": "buy",
+          "code": "002860.SZ"
+        }
+      ],
+      "_candidate_rows_without_market_data_why": "候选代码当日在逐笔委托里无任何数据。其中 20250731/000953.SZ 与既有 tools/unreplayable_market_codes.tsv 的唯一记录独立吻合；其余 14 条待与选股系统核对是停牌、退市还是数据缺口。",
+      "corrections_not_located": [
+        "order_corrections:20250813:002104.SZ:947947",
+        "order_corrections:20250818:001269.SZ:3430262",
+        "trade_corrections:20250828:002251.SZ:2596081",
+        "trade_corrections:20250828:002251.SZ:2596085"
+      ],
+      "_corrections_not_located_why": "这些规则的 expected_raw_line 写于已不存在的 raw CSV 轴。按 (date, code, business_id) 在 parquet 里定位不到，待人工判定是 raw CSV 轴独有的重复行还是 parquet 丢了行。已定位的 10 条逐字段全部吻合。"
+    },
+    "correction_lists": {
+      "order_corrections": "tools/synth_order_corrections.tsv",
+      "order_drops": "tools/synth_order_drops.tsv",
+      "trade_corrections": "tools/synth_trade_corrections.tsv",
+      "trade_drops": "tools/synth_trade_drops.tsv",
+      "unreplayable_market_codes": "tools/unreplayable_market_codes.tsv"
+    },
+    "_correction_lists_note": "这些 TSV 的 expected_raw_line 是针对 raw CSV 轴写的，不能与 parquet 行按字节比。审计按 (date, code, business_id) 定位目标行后逐字段比对，无法定位或内容不符的规则单列。本轮不自动应用任何修正。",
+    "max_missing_reference_ratio": 0,
+    "_max_missing_reference_ratio_note": "用户指定的探索性容差：0.01 = 1%。分母为成交/撤销中正数买卖委托引用总次数，分子为缺失引用次数；仅窗口内缺失可按 on_missing_reference_within_tolerance 放行，窗口外缺口仍阻塞。比例小不保证排队量或策略误差小，未重建缺失委托；该场景不能视为已校准收益或严格上下限。修改阈值后须重新审计缓存，并使用新的区间输出目录。"
+  },
+  "audit": {
+    "max_evidence_rows": 20,
+    "sample_stock_days": [
+      {
+        "date": "20240102",
+        "code": "000676.SZ",
+        "reason": "候选样例首日首只；昨收 8.73 / 涨停 9.60，竞价即有涨停价委托"
+      },
+      {
+        "date": "20240102",
+        "code": "002103.SZ",
+        "reason": "同日另一候选，事件量更大(委托 14.1 万行)"
+      },
+      {
+        "date": "20240102",
+        "code": "000001.SZ",
+        "reason": "非候选的高流动性对照，用于枚举与引用覆盖"
+      },
+      {
+        "date": "20250307",
+        "code": "000001.SZ",
+        "expect_blocked": true,
+        "reason": "legacy_bad_trade_id_dates 之一；成交编号 整列 NULL。这是【负面对照】，必须被拦下；拦不下才是回归"
+      },
+      {
+        "date": "20260703",
+        "code": "002029.SZ",
+        "reason": "曾被误判为「委托流缺头」的样本。真因是 row_groups_for() 只取了它两个 row group 中的一个，少读了上午的委托；修好后 62424 行覆盖 09:15-14:59。留作该回归的守门样本"
+      },
+      {
+        "date": "20260703",
+        "code": "000592.SZ",
+        "reason": "1048576 行粗粒度 row group 日的正常样本，验证区间裁剪在该布局下成立"
+      },
+      {
+        "date": "20260930",
+        "code": "000001.SZ",
+        "reason": "区间末日，验证 schema 与 row-group 前提在末端仍成立"
+      }
+    ]
+  }
+}

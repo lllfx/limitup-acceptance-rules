@@ -1,0 +1,11 @@
+# Core (the synthetic quick start was checked with scikit-learn 1.9.1, pandas 3.1.2)
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+threadpoolctl
+matplotlib
+# Optional: generalization settings (Appendix B)
+# lightgbm
+# torch

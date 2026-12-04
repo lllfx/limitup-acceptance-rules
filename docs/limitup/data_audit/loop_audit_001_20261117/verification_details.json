@@ -1,0 +1,25 @@
+{
+  "original_audit_source_commit": "1c6f31801e7740e4213223fd5032ebc53c2767b3",
+  "original_inputs_unchanged": true,
+  "input_files": 4855,
+  "refit_observations": {
+    "B": {
+      "sampled_configurations": 12,
+      "unique_cache_model_ids": 12,
+      "year_refits": 36,
+      "seed_fits": 180,
+      "worst_per_event_loss_difference": 0.24132735874688294
+    },
+    "C": {
+      "sampled_configurations": 12,
+      "unique_cache_model_ids": 12,
+      "year_refits": 36,
+      "seed_fits": 180,
+      "worst_per_event_loss_difference": 0.0
+    }
+  },
+  "read_only_order_alias_counts": {
+    "B": 2,
+    "C": 8
+  }
+}

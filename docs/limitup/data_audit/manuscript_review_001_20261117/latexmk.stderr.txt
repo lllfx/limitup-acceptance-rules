@@ -1,0 +1,13 @@
+Latexmk: This is Latexmk, John Collins, 26 Dec. 2019, version: 4.67.
+Rule 'pdflatex': File changes, etc:
+   Changed files, or newly in use since previous run(s):
+      'main_limitup.tex'
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder  "main_limitup.tex"'
+------------
+Latexmk: Found input bbl file 'main_limitup.bbl'
+Latexmk: Log file says output to 'main_limitup.pdf'
+Latexmk: Found bibliography file(s) [refs_finrsi.bib refs_limitup.bib]

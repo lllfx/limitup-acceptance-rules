@@ -1,0 +1,84 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 4,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 42,
+ "rejected": {
+  "feature is constant on the training events": 3,
+  "feature is missing on more than 95% of the training events": 3
+ },
+ "head": [
+  "(first_secs - 34200) / 60",
+  "log_amt20 - log_float_cap_prev",
+  "log_float_cap_prev",
+  "((first_secs - 34200) / 60 + 1) / (log_float_cap_prev + 1)",
+  "(up_limit - open) / 0.01",
+  "log(pre_close)",
+  "a_prev_VMA5 / (a_prev_VMA20 + 0.0001)",
+  "a_prev_VSTD5 / (a_prev_VMA5 + 0.0001)",
+  "gap_open / (up_limit / pre_close - 1) * (log_float_cap_prev - 20)"
+ ],
+ "spend_usd": 0.28442,
+ "seconds": 919.4694378376007,
+ "sigma0": 0.00010494363074106852,
+ "deployed": {
+  "F": {
+   "features": [
+    "(first_secs - 34200) / 60",
+    "log_amt20 - log_float_cap_prev",
+    "log_float_cap_prev",
+    "((first_secs - 34200) / 60 + 1) / (log_float_cap_prev + 1)",
+    "(up_limit - open) / 0.01",
+    "log(pre_close)",
+    "a_prev_VMA5 / (a_prev_VMA20 + 0.0001)",
+    "a_prev_VSTD5 / (a_prev_VMA5 + 0.0001)",
+    "gap_open / (up_limit / pre_close - 1) * (log_float_cap_prev - 20)"
+   ],
+   "promo_gain_over_root": 0.00545405660957066
+  },
+  "naive": {
+   "features": [
+    "(first_secs - 34200) / 60",
+    "log_amt20 - log_float_cap_prev",
+    "log_float_cap_prev",
+    "((first_secs - 34200) / 60 + 1) / (log_float_cap_prev + 1)",
+    "(up_limit - open) / 0.01",
+    "log(pre_close)",
+    "a_prev_VMA5 / (a_prev_VMA20 + 0.0001)",
+    "a_prev_VSTD5 / (a_prev_VMA5 + 0.0001)",
+    "gap_open / (up_limit / pre_close - 1) * (log_float_cap_prev - 20)"
+   ],
+   "promo_gain_over_root": 0.00545405660957066
+  },
+  "ttest": {
+   "features": [
+    "(first_secs - 34200) / 60",
+    "log_amt20 - log_float_cap_prev",
+    "log_float_cap_prev",
+    "((first_secs - 34200) / 60 + 1) / (log_float_cap_prev + 1)",
+    "(up_limit - open) / 0.01",
+    "log(pre_close)",
+    "a_prev_VMA5 / (a_prev_VMA20 + 0.0001)",
+    "a_prev_VSTD5 / (a_prev_VMA5 + 0.0001)",
+    "gap_open / (up_limit / pre_close - 1) * (log_float_cap_prev - 20)"
+   ],
+   "promo_gain_over_root": 0.00545405660957066
+  },
+  "sign": {
+   "features": [
+    "(first_secs - 34200) / 60",
+    "log_amt20 - log_float_cap_prev",
+    "log_float_cap_prev",
+    "((first_secs - 34200) / 60 + 1) / (log_float_cap_prev + 1)",
+    "(up_limit - open) / 0.01",
+    "log(pre_close)",
+    "a_prev_VMA5 / (a_prev_VMA20 + 0.0001)",
+    "a_prev_VSTD5 / (a_prev_VMA5 + 0.0001)",
+    "gap_open / (up_limit / pre_close - 1) * (log_float_cap_prev - 20)"
+   ],
+   "promo_gain_over_root": 0.00545405660957066
+  }
+ }
+}

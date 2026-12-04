@@ -1,0 +1,47 @@
+{
+  "rows": 59142,
+  "days": 1455,
+  "stocks": 1554,
+  "range": [
+    "20200102",
+    "20251231"
+  ],
+  "by_year": {
+    "2020": {
+      "record_Z": 2061,
+      "record_U": 5819,
+      "price_only": 752
+    },
+    "2021": {
+      "price_only": 728,
+      "record_U": 6927,
+      "record_Z": 2262
+    },
+    "2022": {
+      "record_U": 8625,
+      "record_Z": 3074,
+      "price_only": 844
+    },
+    "2023": {
+      "record_U": 4100,
+      "price_only": 441,
+      "record_Z": 1518
+    },
+    "2024": {
+      "record_U": 7419,
+      "record_Z": 3089,
+      "price_only": 1594
+    },
+    "2025": {
+      "record_U": 6898,
+      "record_Z": 2531,
+      "price_only": 460
+    }
+  },
+  "sha256": "561533d95a6df90fae61f8442092ef8652e43c01cbc2f97af787bc26eccc6aad",
+  "source_request_sha256": "bfb57398d6e9a8f4269e35b9059df9ec0066cc1a985033ca199674461f3d0c46",
+  "source_backfilled_sha256": "25d8baa169bc35f62120af44405f7705e841885c295b15203cd353814812e9b3",
+  "excluded_listing_first_day": 133,
+  "missing_replay_input_fields": 0,
+  "scope": "Operational tick export; no change to frozen daily experiment contracts or results"
+}

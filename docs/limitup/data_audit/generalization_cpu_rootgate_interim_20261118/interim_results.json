@@ -1,0 +1,454 @@
+{
+  "snapshot_utc": "2026-11-18T05:36:18.843123+00:00",
+  "status": "INTERIM_NOT_FINAL_AUDIT",
+  "source_commit": "c9ea23e",
+  "gate_receipts_verified": true,
+  "random_completed": 70,
+  "random_planned": 80,
+  "llm_status": "paused at original first-call validity gate; no new LLM calls",
+  "voided": "All hold_lgbm CUDA G3 outputs excluded; originals preserved",
+  "definitions": {
+    "F": "registered main rule",
+    "gain": "reduction in event log loss on promotion years 2024-2025; positive is better",
+    "mean": "mean over all completed runs, including zero for heads that did not move",
+    "denominator": "completed runs only; incomplete ledgers excluded"
+  },
+  "rows": [
+    {
+      "setting": "hold_logit",
+      "root": "R1",
+      "completed_runs": 10,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 7,
+          "mean_promo_gain_all_completed": 0.0031786301693104767,
+          "promo_gain_range_moved": [
+            0.0017671352425759697,
+            0.006936373798931507
+          ],
+          "per_proposal": {
+            "valid": 383,
+            "accepted": 13
+          }
+        },
+        "ttest": {
+          "runs_moved": 4,
+          "mean_promo_gain_all_completed": 0.0012708459466997197,
+          "promo_gain_range_moved": [
+            0.0017671352425759697,
+            0.004978702107778031
+          ],
+          "per_proposal": {
+            "valid": 383,
+            "accepted": 36
+          }
+        },
+        "naive": {
+          "runs_moved": 10,
+          "mean_promo_gain_all_completed": 0.004006219438278417,
+          "promo_gain_range_moved": [
+            0.00024434223411625485,
+            0.007629444437718337
+          ],
+          "per_proposal": {
+            "valid": 383,
+            "accepted": 204
+          }
+        },
+        "sign": {
+          "runs_moved": 7,
+          "mean_promo_gain_all_completed": 0.0019706467332174338,
+          "promo_gain_range_moved": [
+            -0.004826195554077389,
+            0.006936373798931507
+          ],
+          "per_proposal": {
+            "valid": 383,
+            "accepted": 166
+          }
+        }
+      }
+    },
+    {
+      "setting": "hold_logit",
+      "root": "R2",
+      "completed_runs": 10,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 4,
+          "mean_promo_gain_all_completed": 0.0016435545381332792,
+          "promo_gain_range_moved": [
+            0.002603338381821085,
+            0.005196449482324011
+          ],
+          "per_proposal": {
+            "valid": 376,
+            "accepted": 10
+          }
+        },
+        "ttest": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.0018611700494139724,
+          "promo_gain_range_moved": [
+            0.0008226485089423342,
+            0.005196449482324011
+          ],
+          "per_proposal": {
+            "valid": 376,
+            "accepted": 29
+          }
+        },
+        "naive": {
+          "runs_moved": 9,
+          "mean_promo_gain_all_completed": 0.0021008657998536203,
+          "promo_gain_range_moved": [
+            0.00045464355852539945,
+            0.005196449482324011
+          ],
+          "per_proposal": {
+            "valid": 376,
+            "accepted": 191
+          }
+        },
+        "sign": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.001549206352862976,
+          "promo_gain_range_moved": [
+            0.00018773468672647137,
+            0.004604701607675179
+          ],
+          "per_proposal": {
+            "valid": 376,
+            "accepted": 214
+          }
+        }
+      }
+    },
+    {
+      "setting": "seal_hgb",
+      "root": "R1",
+      "completed_runs": 10,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 5,
+          "mean_promo_gain_all_completed": 0.0016773534019604412,
+          "promo_gain_range_moved": [
+            0.002408247316798164,
+            0.003945101813439274
+          ],
+          "per_proposal": {
+            "valid": 317,
+            "accepted": 3
+          }
+        },
+        "ttest": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.0019773835840166316,
+          "promo_gain_range_moved": [
+            0.0019378429785070579,
+            0.004334437476690838
+          ],
+          "per_proposal": {
+            "valid": 317,
+            "accepted": 28
+          }
+        },
+        "naive": {
+          "runs_moved": 10,
+          "mean_promo_gain_all_completed": 0.0027570832059856725,
+          "promo_gain_range_moved": [
+            0.0011023182605613923,
+            0.004824186948291688
+          ],
+          "per_proposal": {
+            "valid": 317,
+            "accepted": 171
+          }
+        },
+        "sign": {
+          "runs_moved": 4,
+          "mean_promo_gain_all_completed": 0.0011054540943699308,
+          "promo_gain_range_moved": [
+            -9.16393537484004e-05,
+            0.004750160046512022
+          ],
+          "per_proposal": {
+            "valid": 317,
+            "accepted": 74
+          }
+        }
+      }
+    },
+    {
+      "setting": "seal_hgb",
+      "root": "R2",
+      "completed_runs": 10,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 0,
+          "mean_promo_gain_all_completed": 0.0,
+          "promo_gain_range_moved": null,
+          "per_proposal": {
+            "valid": 307,
+            "accepted": 0
+          }
+        },
+        "ttest": {
+          "runs_moved": 3,
+          "mean_promo_gain_all_completed": 0.00017303507537252142,
+          "promo_gain_range_moved": [
+            0.00046650917160679967,
+            0.0006598433112082504
+          ],
+          "per_proposal": {
+            "valid": 307,
+            "accepted": 17
+          }
+        },
+        "naive": {
+          "runs_moved": 9,
+          "mean_promo_gain_all_completed": 0.0002934799025122622,
+          "promo_gain_range_moved": [
+            4.618360030260152e-05,
+            0.0008461403606597131
+          ],
+          "per_proposal": {
+            "valid": 307,
+            "accepted": 151
+          }
+        },
+        "sign": {
+          "runs_moved": 2,
+          "mean_promo_gain_all_completed": -1.844744771209338e-05,
+          "promo_gain_range_moved": [
+            -0.00014334265743570616,
+            -4.1131819685227635e-05
+          ],
+          "per_proposal": {
+            "valid": 307,
+            "accepted": 89
+          }
+        }
+      }
+    },
+    {
+      "setting": "hold_mlp",
+      "root": "R1",
+      "completed_runs": 9,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 0,
+          "mean_promo_gain_all_completed": 0.0,
+          "promo_gain_range_moved": null,
+          "per_proposal": {
+            "valid": 345,
+            "accepted": 0
+          }
+        },
+        "ttest": {
+          "runs_moved": 0,
+          "mean_promo_gain_all_completed": 0.0,
+          "promo_gain_range_moved": null,
+          "per_proposal": {
+            "valid": 345,
+            "accepted": 28
+          }
+        },
+        "naive": {
+          "runs_moved": 7,
+          "mean_promo_gain_all_completed": 0.0015362941033711932,
+          "promo_gain_range_moved": [
+            0.0005736301283817432,
+            0.0029597205245927858
+          ],
+          "per_proposal": {
+            "valid": 345,
+            "accepted": 94
+          }
+        },
+        "sign": {
+          "runs_moved": 7,
+          "mean_promo_gain_all_completed": 0.0005028122005178014,
+          "promo_gain_range_moved": [
+            -0.0017726744256654646,
+            0.002395209418162857
+          ],
+          "per_proposal": {
+            "valid": 345,
+            "accepted": 169
+          }
+        }
+      }
+    },
+    {
+      "setting": "hold_mlp",
+      "root": "R2",
+      "completed_runs": 9,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 0,
+          "mean_promo_gain_all_completed": 0.0,
+          "promo_gain_range_moved": null,
+          "per_proposal": {
+            "valid": 339,
+            "accepted": 0
+          }
+        },
+        "ttest": {
+          "runs_moved": 1,
+          "mean_promo_gain_all_completed": 0.00017212724503728354,
+          "promo_gain_range_moved": [
+            0.001549145205335552,
+            0.001549145205335552
+          ],
+          "per_proposal": {
+            "valid": 339,
+            "accepted": 8
+          }
+        },
+        "naive": {
+          "runs_moved": 9,
+          "mean_promo_gain_all_completed": 0.0021388191730324206,
+          "promo_gain_range_moved": [
+            0.00014551782873050624,
+            0.005093506925073895
+          ],
+          "per_proposal": {
+            "valid": 339,
+            "accepted": 103
+          }
+        },
+        "sign": {
+          "runs_moved": 8,
+          "mean_promo_gain_all_completed": 0.0015959901503281913,
+          "promo_gain_range_moved": [
+            -0.001892293882655654,
+            0.005093506925073895
+          ],
+          "per_proposal": {
+            "valid": 339,
+            "accepted": 150
+          }
+        }
+      }
+    },
+    {
+      "setting": "hold_lgbm_cpu",
+      "root": "R1",
+      "completed_runs": 6,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 3,
+          "mean_promo_gain_all_completed": 0.002830170585316956,
+          "promo_gain_range_moved": [
+            0.002317932031207518,
+            0.008732187476010294
+          ],
+          "per_proposal": {
+            "valid": 228,
+            "accepted": 11
+          }
+        },
+        "ttest": {
+          "runs_moved": 3,
+          "mean_promo_gain_all_completed": 0.0024060440390991367,
+          "promo_gain_range_moved": [
+            0.002317932031207518,
+            0.00674007879066779
+          ],
+          "per_proposal": {
+            "valid": 228,
+            "accepted": 31
+          }
+        },
+        "naive": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.005331439080799272,
+          "promo_gain_range_moved": [
+            0.003276299714475738,
+            0.008873430420515744
+          ],
+          "per_proposal": {
+            "valid": 228,
+            "accepted": 125
+          }
+        },
+        "sign": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.005047251531252508,
+          "promo_gain_range_moved": [
+            0.003276299714475738,
+            0.00811032549123752
+          ],
+          "per_proposal": {
+            "valid": 228,
+            "accepted": 81
+          }
+        }
+      }
+    },
+    {
+      "setting": "hold_lgbm_cpu",
+      "root": "R2",
+      "completed_runs": 6,
+      "planned_runs": 10,
+      "rules": {
+        "F": {
+          "runs_moved": 1,
+          "mean_promo_gain_all_completed": 0.0002682927707773078,
+          "promo_gain_range_moved": [
+            0.0016097566246638469,
+            0.0016097566246638469
+          ],
+          "per_proposal": {
+            "valid": 224,
+            "accepted": 1
+          }
+        },
+        "ttest": {
+          "runs_moved": 5,
+          "mean_promo_gain_all_completed": 0.001030510423649104,
+          "promo_gain_range_moved": [
+            0.0009901664776582142,
+            0.0016097566246638469
+          ],
+          "per_proposal": {
+            "valid": 224,
+            "accepted": 21
+          }
+        },
+        "naive": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.0015725240156734806,
+          "promo_gain_range_moved": [
+            0.001241031106945683,
+            0.0022389650659516676
+          ],
+          "per_proposal": {
+            "valid": 224,
+            "accepted": 128
+          }
+        },
+        "sign": {
+          "runs_moved": 6,
+          "mean_promo_gain_all_completed": 0.0014448029171314982,
+          "promo_gain_range_moved": [
+            0.0009901664776582142,
+            0.0022389650659516676
+          ],
+          "per_proposal": {
+            "valid": 224,
+            "accepted": 79
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "at_utc": "2026-11-18T04:16:23.678960+00:00",
+  "reason": "Interim review: sigma0 0.43-0.64 and R1 promo gain ~0.30 require cache/root diagnosis before further G3 fitting",
+  "jobs": [
+    {
+      "run": "hold_lgbm/loop_R2_random_4",
+      "pid": 2902642
+    },
+    {
+      "run": "hold_lgbm/loop_R1_random_4",
+      "pid": 2902702
+    }
+  ],
+  "other_models": "continue",
+  "controller_pid": 2888861,
+  "status": "lgbm_only_paused_for_interim_anomaly",
+  "lock_release_verification": {
+    "at_utc": "2026-11-18T04:22:19.955649+00:00",
+    "jobs": [
+      {
+        "run": "hold_lgbm/loop_R2_random_4",
+        "pid": 2902642,
+        "previous_lock_holders": [
+          {
+            "pid": 2902673,
+            "lock": "fd:02:316819681"
+          }
+        ],
+        "release_probes": 131,
+        "held_locks_after": []
+      },
+      {
+        "run": "hold_lgbm/loop_R1_random_4",
+        "pid": 2902702,
+        "previous_lock_holders": [
+          {
+            "pid": 2902731,
+            "lock": "fd:02:316819682"
+          },
+          {
+            "pid": 2902729,
+            "lock": "fd:02:316819685"
+          }
+        ],
+        "release_probes": 9,
+        "held_locks_after": []
+      }
+    ],
+    "description": "Allowed original in-flight batches to release native GPU locks, then SIGSTOP with no held locks; no model/code change"
+  }
+}

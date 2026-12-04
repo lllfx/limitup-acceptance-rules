@@ -1,0 +1,171 @@
+{
+  "stage": "C",
+  "root": "R2",
+  "source_commit": "6eabecac036668c0e6cf6bb9480a96747658fbe6",
+  "source_sha256": {
+    "experiments/limitup_loop/core.py": "5afce1b99ac0447699cf1c257d88d06c9f79953bbe1c89bde70ec8e51d2a88f8",
+    "experiments/limitup_loop/dsl.py": "305a5e9bd910f959b7b80e44883f843c2e63adcd97396b531461a8938668cae3",
+    "experiments/limitup_loop/headroom.py": "b4fa7d9fc067e51020e1ff6978595bbc09109977c40b0edf52f8cca17911fbb7",
+    "experiments/limitup_loop/proposer.py": "6d40036a8cc15fa51d9f29fc3b9e0381e332505148b7343a35b085137ee23eb3",
+    "experiments/limitup_loop/run_loop.py": "53b7fd4c0e13c15231c39d8e6f26fe2cfeadacdff6b34a507c693096308b7745",
+    "experiments/limitup_loop/summarize.py": "24009f82c40d6d33957f53e96d7ad504cbbaefd0256d2bdb248794383aab9ba0",
+    "experiments/limitup_loop/test_loop.py": "6b58363c538c574e252314b7fbb159fe94a44d07ccd5ee1b9914b342e916ed63",
+    "experiments/limitup_loop/run_stage.sh": "1abd17848543b25f8ee0762c3d74ad00589662fbd904a06fff9cbb4c322922a4",
+    "experiments/limitup_loop/run_llm_lane.sh": "a0bc8f35c59ce55a7dad6ba27a8092e37519ff1a9cc666e86597595d44918b42",
+    "docs/limitup/LOOP_PLAN_20261115.md": "5261031cc0849e7bb7117d576c0626455285401aaaa4292533e2f59e73cdf2d9"
+  },
+  "table": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+  "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+  "started_at_utc": "2026-11-17T05:34:26.002202+00:00",
+  "prior_A_B_usd": 2.704004,
+  "prior_A_B_budget_files": {
+    "/workspace/public/paper3/limitup_pilot/loop_budget.json": {
+      "sha256": "498ae2ca79c35c75855ee7b0372bf845a5ef0d5d0c77b63b4e85242686d29c34",
+      "budget": {
+        "usd": 0.11047599999999999,
+        "calls": 3,
+        "in": 8724,
+        "out": 3779
+      }
+    },
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_budget_lane_0.json": {
+      "sha256": "8eff3ebce80699aa57d80d746c2988b5622f4d01d7a3fc6b2e4d1800a99e6d5e",
+      "budget": {
+        "usd": 1.048384,
+        "calls": 24,
+        "in": 95906,
+        "out": 33238
+      }
+    },
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_budget_lane_4.json": {
+      "sha256": "f6bd777e4aff1c390ac891fb141a53cf5fd4527277eef85c95b8d2fd37c78d65",
+      "budget": {
+        "usd": 0.7967040000000001,
+        "calls": 18,
+        "in": 73191,
+        "out": 25197
+      }
+    },
+    "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_budget_lane_7.json": {
+      "sha256": "27fb10c6c741ca7b7bc9b66ac7cd250e7c44ff55a4d2189ffc3063871d5e17eb",
+      "budget": {
+        "usd": 0.7484399999999999,
+        "calls": 18,
+        "in": 70650,
+        "out": 23292
+      }
+    }
+  },
+  "lane_cap_usd": 60,
+  "three_lane_caps_total_usd": 180,
+  "maximum_cumulative_usd": 182.704004,
+  "model": "claude-opus-5-5",
+  "official_api": "https://api.anthropic.com/v1/messages",
+  "prices_usd_per_million": {
+    "input": 4,
+    "output": 20
+  },
+  "proxy_enabled": true,
+  "random_runs": 10,
+  "llm_runs": 10,
+  "rounds": 6,
+  "per_round": 8,
+  "n_jobs_random": 32,
+  "n_jobs_llm": 24,
+  "C_reading": "Descriptive only; no directional hypothesis or B gate applied to C. No extra runs.",
+  "requested_post_runs": [
+    "summarize.py R2",
+    "headroom.py frozen_table C_cache"
+  ],
+  "sequestered_market_data_2026_read": false,
+  "expected_random_driver_exit": "After all ten random runs, pre-existing loop_R2_llm_0 causes FileExistsError; no duplicate LLM call/fitting.",
+  "runtime_instrumentation_sha256": "987e3ddc642faccb504abb582fa5fac857ba5045dc67e25e82e733f9d8028dd0",
+  "commands": [
+    {
+      "label": "random",
+      "run_ids": null,
+      "command": [
+        "bash",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_stage.sh",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "4",
+        "20"
+      ],
+      "pid": 2805511,
+      "budget_file": "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_budget.json"
+    },
+    {
+      "label": "a",
+      "run_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "command": [
+        "bash",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_llm_lane.sh",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "4",
+        "20",
+        "60",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "pid": 2805513,
+      "budget_file": "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_budget_lane_0.json"
+    },
+    {
+      "label": "b",
+      "run_ids": [
+        4,
+        5,
+        6
+      ],
+      "command": [
+        "bash",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_llm_lane.sh",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "4",
+        "20",
+        "60",
+        "4",
+        "5",
+        "6"
+      ],
+      "pid": 2805515,
+      "budget_file": "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_budget_lane_4.json"
+    },
+    {
+      "label": "c",
+      "run_ids": [
+        7,
+        8,
+        9
+      ],
+      "command": [
+        "bash",
+        "/tmp/recap_stage_C_6eabeca/experiments/limitup_loop/run_llm_lane.sh",
+        "R2",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "4",
+        "20",
+        "60",
+        "7",
+        "8",
+        "9"
+      ],
+      "pid": 2805517,
+      "budget_file": "/workspace/public/paper3/limitup_pilot/loop_C_001/loop_budget_lane_7.json"
+    }
+  ]
+}

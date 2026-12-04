@@ -1,0 +1,48 @@
+{
+  "individual_days_checked": 9843,
+  "issues": [],
+  "issue_count": 0,
+  "missing_source_duplicate_counters_rows": 0,
+  "source_duplicate_conflict_stock_days": [
+    [
+      "20250813",
+      "002104"
+    ],
+    [
+      "20250828",
+      "000070"
+    ],
+    [
+      "20250828",
+      "002195"
+    ],
+    [
+      "20250828",
+      "002829"
+    ]
+  ],
+  "no_continuous_seal_record_days": [
+    {
+      "trade_date": "20250114",
+      "ts_code": "002826.SZ",
+      "reason": "record_U",
+      "continuous_rows": 66,
+      "min_ask_qty_on_continuous_tape_rows": 97300,
+      "any_seal_row": false,
+      "close_at_limit": true
+    },
+    {
+      "trade_date": "20250826",
+      "ts_code": "000029.SZ",
+      "reason": "record_U",
+      "continuous_rows": 337,
+      "min_ask_qty_on_continuous_tape_rows": 253981,
+      "any_seal_row": false,
+      "close_at_limit": true
+    }
+  ],
+  "known_bad_dates_match_2025": true,
+  "raw_ticks_read": false,
+  "cpp_executed": false,
+  "limitations": "Source-root-cause claims and 149-day binary equivalence are not independently reproduced. Individual day and queue tape audits do not reconstruct missing Wind orders."
+}

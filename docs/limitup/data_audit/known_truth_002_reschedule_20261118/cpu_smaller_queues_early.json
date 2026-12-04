@@ -1,0 +1,63 @@
+{
+  "label": "smaller_queues_early",
+  "at": "2026-11-17T16:29:10.525661+00:00",
+  "seconds": 30.043682537972927,
+  "task_cpu_cores_lower_bound": 86.7433609946484,
+  "host_busy_fraction": 0.6814991033385996,
+  "host_iowait_fraction": 0.001998943266970846,
+  "task_processes": 161,
+  "queue": {
+    "pending": [
+      "loop_R1_planted00_5",
+      "loop_R1_planted10_5",
+      "loop_R1_planted20_5",
+      "loop_R2_planted00_5",
+      "loop_R2_planted10_5",
+      "loop_R2_planted20_5",
+      "loop_R1_planted00_6",
+      "loop_R1_planted10_6",
+      "loop_R1_planted20_6",
+      "loop_R2_planted00_6",
+      "loop_R2_planted10_6",
+      "loop_R2_planted20_6",
+      "loop_R1_planted00_7",
+      "loop_R1_planted10_7",
+      "loop_R1_planted20_7",
+      "loop_R2_planted00_7",
+      "loop_R2_planted10_7",
+      "loop_R2_planted20_7",
+      "loop_R1_planted00_8",
+      "loop_R1_planted10_8",
+      "loop_R1_planted20_8",
+      "loop_R2_planted00_8",
+      "loop_R2_planted10_8",
+      "loop_R2_planted20_8",
+      "loop_R1_planted00_9",
+      "loop_R1_planted10_9",
+      "loop_R1_planted20_9",
+      "loop_R2_planted00_9",
+      "loop_R2_planted10_9",
+      "loop_R2_planted20_9"
+    ],
+    "running": 11,
+    "worker_slots": 128,
+    "updated_utc": "2026-11-17T16:29:05.782169+00:00"
+  },
+  "progress_before": {
+    "single_edits": {
+      "R1": 207,
+      "R2": 179
+    },
+    "runs_completed": 21,
+    "proposals_evaluated": 1080
+  },
+  "progress_after": {
+    "single_edits": {
+      "R1": 209,
+      "R2": 180
+    },
+    "runs_completed": 21,
+    "proposals_evaluated": 1080
+  },
+  "note": "Short utilization sample; exited processes are excluded. Not a causal throughput speedup measurement."
+}

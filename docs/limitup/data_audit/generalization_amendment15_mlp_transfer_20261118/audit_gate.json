@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-11-18T14:55:50.311955+00:00",
+  "audit_exitcode": 0,
+  "ledgers": 40,
+  "failures": 0,
+  "refitted_models": 6,
+  "max_per_event_difference": 0.0,
+  "tolerance": 1e-09,
+  "missing_cache_files": 0,
+  "evaluated_proposals": 1648,
+  "passed": true,
+  "decision_uses_only_development_data": true
+}

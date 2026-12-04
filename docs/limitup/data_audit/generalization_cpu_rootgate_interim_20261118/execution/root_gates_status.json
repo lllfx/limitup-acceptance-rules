@@ -1,0 +1,217 @@
+{
+  "status": "completed",
+  "controller_pid": 2917352,
+  "source_commit": "c9ea23e",
+  "started_utc": "2026-11-18T05:01:35.068872+00:00",
+  "jobs": {
+    "hold_lgbm_cpu_R1": {
+      "pid": 2917353,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/cache",
+        "hold",
+        "lgbm_cpu",
+        "R1",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.069587+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_lgbm_cpu_R1.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:04:16.252203+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "hold_lgbm_cpu_R2": {
+      "pid": 2917354,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_lgbm_cpu/cache",
+        "hold",
+        "lgbm_cpu",
+        "R2",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.070386+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_lgbm_cpu_R2.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:04:38.276208+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "hold_logit_R1": {
+      "pid": 2917355,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "hold",
+        "logit",
+        "R1",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.071079+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_logit_R1.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:01:49.091409+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "hold_logit_R2": {
+      "pid": 2917357,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/cache",
+        "hold",
+        "logit",
+        "R2",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.072658+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_logit_R2.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:01:49.092336+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "seal_hgb_R1": {
+      "pid": 2917358,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/seal_hgb/cache",
+        "seal",
+        "hgb",
+        "R1",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.073543+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_seal_hgb_R1.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:01:57.101279+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "seal_hgb_R2": {
+      "pid": 2917359,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/seal_hgb/cache",
+        "seal",
+        "hgb",
+        "R2",
+        "16"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.074521+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_seal_hgb_R2.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:02:01.108007+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "hold_mlp_R1": {
+      "pid": 2917360,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache",
+        "hold",
+        "mlp",
+        "R1",
+        "5"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.075244+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_mlp_R1.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:01:58.103235+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    },
+    "hold_mlp_R2": {
+      "pid": 2917361,
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "root_gate.py",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache",
+        "hold",
+        "mlp",
+        "R2",
+        "5"
+      ],
+      "status": "passed",
+      "started_utc": "2026-11-18T05:01:35.076335+00:00",
+      "report": "/workspace/public/paper3/limitup_pilot/generalization_001/gate_hold_mlp_R2.json",
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T05:01:58.104135+00:00",
+      "checks": {
+        "spread": true,
+        "level": true,
+        "tail": true,
+        "repeat": true
+      },
+      "max_abs_difference_on_refit": 0.0
+    }
+  },
+  "ended_utc": "2026-11-18T05:04:39.279171+00:00"
+}

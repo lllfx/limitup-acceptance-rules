@@ -1,0 +1,73 @@
+{
+  "execution": {
+    "command": [
+      "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+      "/workspace/public/paper3/Recap/experiments/limitup_tick/limit_tape.py",
+      "--root",
+      "/workspace/public/paper3/limitup_pilot/tick_tape_001",
+      "--out",
+      "/workspace/public/paper3/limitup_pilot/tick_tape_validation_001b"
+    ],
+    "returncode": 1,
+    "elapsed_seconds": 0.39180144388228655,
+    "prior_launch_failure": "/usr/bin/time absent; frozen reader did not start on that attempt"
+  },
+  "examples": [
+    {
+      "stock_day": "20230103/000032.day.csv",
+      "missing_required_day_fields": [
+        "ts_code",
+        "upper"
+      ],
+      "checks_after_only_in_memory_field_aliases": [
+        "seq not strictly increasing",
+        "F/C row refers to an order without an A row",
+        "limit_bid_qty differs from the sum of order remainders",
+        "first_seal_seq 11240430 differs from tape 11240421"
+      ],
+      "tape_rows": 9705,
+      "aggr_values": [
+        "",
+        "B",
+        "N",
+        "S"
+      ]
+    },
+    {
+      "stock_day": "20230103/000045.day.csv",
+      "missing_required_day_fields": [
+        "ts_code",
+        "upper"
+      ],
+      "checks_after_only_in_memory_field_aliases": [
+        "first_seal_seq 328383 differs from tape 381452"
+      ],
+      "tape_rows": 15049,
+      "aggr_values": [
+        "",
+        "N",
+        "S"
+      ]
+    },
+    {
+      "stock_day": "20230103/000409.day.csv",
+      "missing_required_day_fields": [
+        "ts_code",
+        "upper"
+      ],
+      "checks_after_only_in_memory_field_aliases": [
+        "seq not strictly increasing",
+        "F/C row refers to an order without an A row",
+        "limit_bid_qty differs from the sum of order remainders",
+        "first_seal_seq 7540894 differs from tape 7540855"
+      ],
+      "tape_rows": 6718,
+      "aggr_values": [
+        "",
+        "B",
+        "N",
+        "S"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 9,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 37,
+ "rejected": {
+  "feature is identical to an existing base column": 7,
+  "feature is missing on more than 95% of the training events": 2,
+  "feature is constant on the training events": 2
+ },
+ "head": [
+  "open-mkt_z_prev",
+  "a_CNTN5-a_ROC30",
+  "zscore(a_QTLU30)",
+  "(a_WVMA5-a_KSFT)/total_mv"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 616.0425431728363,
+ "sigma0": 0.0018508415019754313,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  }
+ }
+}

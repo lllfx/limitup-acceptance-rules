@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "year": 2024,
+      "path": "/workspace/public/paper3/limitup_pilot/tick_tape_2024_001_validation/fills.csv",
+      "sha256": "1ef0fcac64bec6081c23da82768accaca22e58c392f8f652cbb2e2804ec5ae6b",
+      "rows": 32252
+    },
+    {
+      "year": 2025,
+      "path": "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001_validation/fills.csv",
+      "sha256": "79ff7a7b06b0cce2338665ee4df1d1737020408f47522735cef54fb7c533bb28",
+      "rows": 31072
+    }
+  ],
+  "output": "/workspace/public/paper3/limitup_pilot/decision_tape_inputs_002/fills_2024_2025.csv",
+  "sha256": "69b1965ee9f704fa88c21360b32b17ad0681de7808ba7aa5c31c9b52e596693b",
+  "rows": 63324,
+  "stock_days": 15831,
+  "sorting": "Concatenate original 2024 then 2025; preserve within-year rows",
+  "new_exclusions": false
+}

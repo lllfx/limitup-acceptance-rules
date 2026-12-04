@@ -1,0 +1,104 @@
+{
+  "root": "R2",
+  "unique_ordered_models": 797,
+  "aliased_feature_sets": 8,
+  "ordered_models_to_refit": 17,
+  "seed_fits_expected": 255,
+  "refit_expressions": [
+    [
+      "streak - dmax(streak)",
+      "rank(streak)"
+    ],
+    [
+      "last_secs - first_secs",
+      "54000 - last_secs"
+    ],
+    [
+      "log(amount * 1000 + 1) - log_amt20",
+      "zscore(turnover_ratio)"
+    ],
+    [
+      "54000 - last_secs",
+      "last_secs - first_secs"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "mkt_u / (mkt_u_prev + 1)",
+      "mkt_break - mkt_break_prev"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "(low >= up_limit * 0.999) * 1",
+      "low / up_limit - 1"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "rank(turnover_ratio)",
+      "log(amount * 1000 + 1) - log_amt20"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "log((mkt_u + 1) / (mkt_u_prev + 1))",
+      "mkt_break - mkt_break_prev"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "rank(fd_to_cap)",
+      "rank(fd_amount)",
+      "float_mv / total_mv",
+      "rank(log_float_cap)"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "mkt_break - mkt_break_prev",
+      "mkt_u / (mkt_u_prev + 1)"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "rank(log_float_cap)",
+      "float_mv / total_mv",
+      "rank(fd_to_cap)",
+      "rank(fd_amount)"
+    ],
+    [
+      "zscore(turnover_ratio)",
+      "log(amount * 1000 + 1) - log_amt20"
+    ],
+    [
+      "streak - dmax(streak)",
+      "rank(streak)",
+      "log(amount * 1000 + 1) - log_amt20",
+      "rank(turnover_ratio)"
+    ],
+    [
+      "rank(streak)",
+      "streak - dmax(streak)"
+    ],
+    [
+      "rank(streak)",
+      "streak - dmax(streak)",
+      "log((mkt_u+1)/(mkt_u_prev+1))",
+      "mkt_break - mkt_break_prev"
+    ],
+    [
+      "rank(streak)",
+      "streak - dmax(streak)",
+      "(low >= up_limit*0.999) * 1",
+      "low/up_limit - 1"
+    ],
+    [
+      "rank(streak)",
+      "streak - dmax(streak)",
+      "log(amount*1000+1) - log_amt20",
+      "rank(turnover_ratio)"
+    ]
+  ],
+  "missing_cache_files": []
+}

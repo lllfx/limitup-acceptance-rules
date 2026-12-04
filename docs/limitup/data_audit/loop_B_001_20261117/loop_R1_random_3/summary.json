@@ -1,0 +1,105 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 3,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 34,
+ "rejected": {
+  "feature is identical to an existing base column": 12,
+  "feature is missing on more than 95% of the training events": 1,
+  "duplicate of a feature already in the model or in this proposal": 1
+ },
+ "head": [
+  "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+  "last_secs/dmean(last_secs)",
+  "a_QTLD30/a_STD5",
+  "rank(a_SUMD5)",
+  "a_KUP/dmean(a_KUP)",
+  "open-a_BETA20",
+  "a_MAX10/a_VSUMN5",
+  "zscore(turnover_ratio)",
+  "amount/open",
+  "zscore(a_BETA20)",
+  "rank(a_SUMN5)-rank(fd_amount)",
+  "a_STD10/dmean(a_STD10)",
+  "a_MAX20/dmean(a_MAX20)",
+  "rank(a_IMIN20)-rank(a_CNTD5)",
+  "rank(limit_times)",
+  "(a_SUMP20-a_RANK60)/mkt_u",
+  "where(open>dmean(open),close,0)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 528.9143481254578,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+    "last_secs/dmean(last_secs)",
+    "a_QTLD30/a_STD5",
+    "rank(a_SUMD5)",
+    "a_KUP/dmean(a_KUP)",
+    "open-a_BETA20",
+    "a_MAX10/a_VSUMN5",
+    "zscore(turnover_ratio)",
+    "amount/open",
+    "zscore(a_BETA20)",
+    "rank(a_SUMN5)-rank(fd_amount)"
+   ],
+   "promo_gain_over_root": 0.008373445339687835
+  },
+  "naive": {
+   "features": [
+    "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+    "last_secs/dmean(last_secs)",
+    "a_QTLD30/a_STD5",
+    "rank(a_SUMD5)",
+    "a_KUP/dmean(a_KUP)",
+    "open-a_BETA20",
+    "a_MAX10/a_VSUMN5",
+    "zscore(turnover_ratio)",
+    "amount/open",
+    "zscore(a_BETA20)",
+    "rank(a_SUMN5)-rank(fd_amount)",
+    "a_STD10/dmean(a_STD10)",
+    "a_MAX20/dmean(a_MAX20)",
+    "rank(a_IMIN20)-rank(a_CNTD5)"
+   ],
+   "promo_gain_over_root": 0.008522632152190944
+  },
+  "ttest": {
+   "features": [
+    "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+    "last_secs/dmean(last_secs)",
+    "a_QTLD30/a_STD5",
+    "rank(a_SUMD5)",
+    "a_KUP/dmean(a_KUP)",
+    "open-a_BETA20"
+   ],
+   "promo_gain_over_root": 0.0068540983768991415
+  },
+  "sign": {
+   "features": [
+    "where(a_MA5>dmean(a_MA5),a_KSFT,0)",
+    "last_secs/dmean(last_secs)",
+    "a_QTLD30/a_STD5",
+    "rank(a_SUMD5)",
+    "a_KUP/dmean(a_KUP)",
+    "open-a_BETA20",
+    "a_MAX10/a_VSUMN5",
+    "zscore(turnover_ratio)",
+    "amount/open",
+    "zscore(a_BETA20)",
+    "rank(a_SUMN5)-rank(fd_amount)",
+    "a_STD10/dmean(a_STD10)",
+    "a_MAX20/dmean(a_MAX20)",
+    "rank(a_IMIN20)-rank(a_CNTD5)",
+    "rank(limit_times)",
+    "(a_SUMP20-a_RANK60)/mkt_u",
+    "where(open>dmean(open),close,0)"
+   ],
+   "promo_gain_over_root": 0.008118485181033629
+  }
+ }
+}

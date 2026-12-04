@@ -1,0 +1,41 @@
+{
+  "prepared_at_utc": "2026-11-15T11:40:30.772323+00:00",
+  "cpp_commit": "c640b14b6e6f6d61b668c37362f98d53b55abfb4",
+  "cpp_branch": "limit-tape-r3",
+  "tracked_cpp_worktree_clean": true,
+  "ready_sha256": "561533d95a6df90fae61f8442092ef8652e43c01cbc2f97af787bc26eccc6aad",
+  "ready_rows": 59142,
+  "launcher_sha256": "829e2290dedde4529558688a24c19b9c8f16b1b30e9fce18bd213dee24bfecf0",
+  "scope": "2024/2025 only; same frozen ready list, all reason categories retained; no C++ execution in the Python container",
+  "years": {
+    "2024": {
+      "rows": 12102,
+      "days": 242,
+      "range": [
+        "20240102",
+        "20241231"
+      ],
+      "reason_counts": {
+        "record_U": 7419,
+        "record_Z": 3089,
+        "price_only": 1594
+      },
+      "sha256": "7dbd6cee60010ea8a81acba47b2e187da9ac33bc15930ade2e6d97768df517fe"
+    },
+    "2025": {
+      "rows": 9889,
+      "days": 243,
+      "range": [
+        "20250102",
+        "20251231"
+      ],
+      "reason_counts": {
+        "record_U": 6898,
+        "record_Z": 2531,
+        "price_only": 460
+      },
+      "sha256": "780de4d1e8215d27b5a68da8db5c0069b80a45de61a1d7504d0a8d6210b2f3d2"
+    }
+  },
+  "csv_line_ending": "LF"
+}

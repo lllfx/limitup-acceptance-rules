@@ -1,0 +1,524 @@
+{
+  "passed": false,
+  "run_commit": "ac9cf3651660e911b4473b38abb62d44077ed997",
+  "queue_status": "completed",
+  "completed": [
+    "pilot_c2_001",
+    "decision_c2_001",
+    "decision_c2_002",
+    "pilot_szmain_001",
+    "decision_szmain_001",
+    "decision_szmain_002"
+  ],
+  "forecasts": {
+    "pilot_c2_001": {
+      "seal": {
+        "passed": false,
+        "verdict": "讨论",
+        "a_years": [
+          2023,
+          2025
+        ],
+        "a_passed": true,
+        "b_groups": [
+          "seal_time"
+        ],
+        "b_passed": false,
+        "b_group_years": {
+          "alpha158": [
+            2025
+          ],
+          "seal_time": [
+            2023,
+            2025
+          ],
+          "size": [
+            2023
+          ],
+          "price_history": [
+            2025
+          ],
+          "streak": [],
+          "market": []
+        },
+        "c_years": [
+          2023,
+          2024,
+          2025
+        ],
+        "c_passed": true,
+        "c_details": [
+          {
+            "year": 2023,
+            "mde80": 0.0016294510927391613,
+            "max_group": "alpha158",
+            "half_max_gain": 0.0016490284138409304
+          },
+          {
+            "year": 2024,
+            "mde80": 0.002297838401547455,
+            "max_group": "alpha158",
+            "half_max_gain": 0.0029850248809527202
+          },
+          {
+            "year": 2025,
+            "mde80": 0.0007558494581403599,
+            "max_group": "seal_time",
+            "half_max_gain": 0.0017295184134023573
+          }
+        ]
+      },
+      "hold": {
+        "passed": true,
+        "verdict": "继续",
+        "a_years": [
+          2023,
+          2025
+        ],
+        "a_passed": true,
+        "b_groups": [
+          "alpha158",
+          "seal_quality",
+          "streak"
+        ],
+        "b_passed": true,
+        "b_group_years": {
+          "alpha158": [
+            2024,
+            2025
+          ],
+          "size": [
+            2023
+          ],
+          "price_history": [],
+          "streak": [
+            2023,
+            2025
+          ],
+          "market": [],
+          "seal_quality": [
+            2023,
+            2025
+          ]
+        },
+        "c_years": [
+          2023,
+          2024,
+          2025
+        ],
+        "c_passed": true,
+        "c_details": [
+          {
+            "year": 2023,
+            "mde80": 0.0018490147843239148,
+            "max_group": "seal_quality",
+            "half_max_gain": 0.003154552845122722
+          },
+          {
+            "year": 2024,
+            "mde80": 0.0027263750259615854,
+            "max_group": "alpha158",
+            "half_max_gain": 0.002843582463451948
+          },
+          {
+            "year": 2025,
+            "mde80": 0.0011607104693380237,
+            "max_group": "seal_quality",
+            "half_max_gain": 0.005161219755642461
+          }
+        ]
+      }
+    },
+    "pilot_szmain_001": {
+      "seal": {
+        "passed": false,
+        "verdict": "讨论",
+        "a_years": [
+          2023,
+          2025
+        ],
+        "a_passed": true,
+        "b_groups": [],
+        "b_passed": false,
+        "b_group_years": {
+          "alpha158": [
+            2023
+          ],
+          "seal_time": [
+            2024
+          ],
+          "size": [],
+          "price_history": [],
+          "streak": [],
+          "market": []
+        },
+        "c_years": [
+          2023,
+          2024
+        ],
+        "c_passed": true,
+        "c_details": [
+          {
+            "year": 2023,
+            "mde80": 0.0021063777552333524,
+            "max_group": "alpha158",
+            "half_max_gain": 0.0023812673612555444
+          },
+          {
+            "year": 2024,
+            "mde80": 0.0028635809566244052,
+            "max_group": "alpha158",
+            "half_max_gain": 0.003710749511844646
+          },
+          {
+            "year": 2025,
+            "mde80": 0.0015572856401199443,
+            "max_group": "alpha158",
+            "half_max_gain": 0.0012171036983222086
+          }
+        ]
+      },
+      "hold": {
+        "passed": false,
+        "verdict": "讨论",
+        "a_years": [
+          2023,
+          2025
+        ],
+        "a_passed": true,
+        "b_groups": [],
+        "b_passed": false,
+        "b_group_years": {
+          "alpha158": [],
+          "size": [
+            2023
+          ],
+          "price_history": [],
+          "streak": [
+            2025
+          ],
+          "market": [],
+          "seal_quality": [
+            2025
+          ]
+        },
+        "c_years": [
+          2025
+        ],
+        "c_passed": false,
+        "c_details": [
+          {
+            "year": 2023,
+            "mde80": 0.0025080625236914935,
+            "max_group": "size",
+            "half_max_gain": 0.0015220455844523239
+          },
+          {
+            "year": 2024,
+            "mde80": 0.00388186984451846,
+            "max_group": "seal_quality",
+            "half_max_gain": 0.0028711496030728962
+          },
+          {
+            "year": 2025,
+            "mde80": 0.001647904272074782,
+            "max_group": "seal_quality",
+            "half_max_gain": 0.004349100760222557
+          }
+        ]
+      }
+    }
+  },
+  "decisions": {
+    "decision_c2_001": {
+      "hold": {
+        "verdict": "介于两者之间",
+        "qualifying_groups": [],
+        "group_years_z_ge_3": {
+          "alpha158": [
+            2024
+          ],
+          "size": [],
+          "price_history": [],
+          "streak": [],
+          "market": [],
+          "seal_quality": [
+            2023
+          ]
+        }
+      },
+      "seal": {
+        "verdict": "介于两者之间",
+        "qualifying_groups": [],
+        "qualifying_years_by_group": {
+          "alpha158": [],
+          "seal_time": [],
+          "size": [],
+          "price_history": [],
+          "streak": [],
+          "market": []
+        },
+        "rule": "At least two years in which all three gains are positive and at least two scenario z values >=3."
+      }
+    },
+    "decision_szmain_001": {
+      "hold": {
+        "verdict": "介于两者之间",
+        "qualifying_groups": [],
+        "group_years_z_ge_3": {
+          "alpha158": [],
+          "size": [],
+          "price_history": [],
+          "streak": [],
+          "market": [],
+          "seal_quality": []
+        }
+      },
+      "seal": {
+        "verdict": "介于两者之间",
+        "qualifying_groups": [],
+        "qualifying_years_by_group": {
+          "alpha158": [],
+          "seal_time": [],
+          "size": [],
+          "price_history": [],
+          "streak": [],
+          "market": []
+        },
+        "rule": "At least two years in which all three gains are positive and at least two scenario z values >=3."
+      }
+    }
+  },
+  "proportional": {
+    "decision_c2_002": {
+      "verdict": "可确认",
+      "qualifying_groups": [
+        "seal_quality"
+      ],
+      "group_years_z_ge_3": {
+        "alpha158": [
+          2025
+        ],
+        "size": [],
+        "price_history": [],
+        "streak": [],
+        "market": [],
+        "seal_quality": [
+          2023,
+          2025
+        ]
+      }
+    },
+    "decision_szmain_002": {
+      "verdict": "可确认",
+      "qualifying_groups": [
+        "seal_quality"
+      ],
+      "group_years_z_ge_3": {
+        "alpha158": [],
+        "size": [],
+        "price_history": [],
+        "streak": [],
+        "market": [],
+        "seal_quality": [
+          2023,
+          2025
+        ]
+      }
+    }
+  },
+  "threshold_consistency": {
+    "decision_c2_002": {
+      "passed": false,
+      "compared_to": "decision_c2_001",
+      "max_absolute_difference": 0.7342834560411264,
+      "failed_years": [
+        2025
+      ],
+      "differences": [
+        {
+          "year": 2025,
+          "field": "level.mean",
+          "reference": 0.15517169128907737,
+          "observed": 0.15313118139274448,
+          "absolute_difference": 0.0020405098963328927
+        },
+        {
+          "year": 2025,
+          "field": "level.se",
+          "reference": 0.020079576346378365,
+          "observed": 0.019698963349793343,
+          "absolute_difference": 0.00038061299658502176
+        },
+        {
+          "year": 2025,
+          "field": "level.z",
+          "reference": 7.727836913106226,
+          "observed": 7.773565475177705,
+          "absolute_difference": 0.045728562071478684
+        },
+        {
+          "year": 2025,
+          "field": "edits.alpha158.mean",
+          "reference": 0.018956741008229135,
+          "observed": 0.01691623111189626,
+          "absolute_difference": 0.0020405098963328754
+        },
+        {
+          "year": 2025,
+          "field": "edits.alpha158.se",
+          "reference": 0.009814017872214267,
+          "observed": 0.010019673545735113,
+          "absolute_difference": 0.00020565567352084577
+        },
+        {
+          "year": 2025,
+          "field": "edits.alpha158.z",
+          "reference": 1.9315983784684163,
+          "observed": 1.68830162326962,
+          "absolute_difference": 0.24329675519879634
+        },
+        {
+          "year": 2025,
+          "field": "edits.size.mean",
+          "reference": -0.002439168782490933,
+          "observed": -0.00447967867882381,
+          "absolute_difference": 0.0020405098963328767
+        },
+        {
+          "year": 2025,
+          "field": "edits.size.se",
+          "reference": 0.002833885285041523,
+          "observed": 0.002819837772222213,
+          "absolute_difference": 1.4047512819309691e-05
+        },
+        {
+          "year": 2025,
+          "field": "edits.size.z",
+          "reference": -0.8607154267556012,
+          "observed": -1.5886299286265448,
+          "absolute_difference": 0.7279145018709436
+        },
+        {
+          "year": 2025,
+          "field": "edits.price_history.mean",
+          "reference": -0.0008995275856263708,
+          "observed": -0.002940037481959246,
+          "absolute_difference": 0.0020405098963328754
+        },
+        {
+          "year": 2025,
+          "field": "edits.price_history.se",
+          "reference": 0.002591317456314602,
+          "observed": 0.002718695364545293,
+          "absolute_difference": 0.00012737790823069087
+        },
+        {
+          "year": 2025,
+          "field": "edits.price_history.z",
+          "reference": -0.3471313726669707,
+          "observed": -1.0814148287080971,
+          "absolute_difference": 0.7342834560411264
+        },
+        {
+          "year": 2025,
+          "field": "edits.streak.mean",
+          "reference": -0.004318242399466537,
+          "observed": -0.006358752295799413,
+          "absolute_difference": 0.0020405098963328762
+        },
+        {
+          "year": 2025,
+          "field": "edits.streak.se",
+          "reference": 0.002303560632166618,
+          "observed": 0.0026655365086793487,
+          "absolute_difference": 0.0003619758765127305
+        },
+        {
+          "year": 2025,
+          "field": "edits.streak.z",
+          "reference": -1.8745946337019166,
+          "observed": -2.385543126156574,
+          "absolute_difference": 0.5109484924546572
+        },
+        {
+          "year": 2025,
+          "field": "edits.market.mean",
+          "reference": -0.007699431312453122,
+          "observed": -0.009739941208785994,
+          "absolute_difference": 0.002040509896332872
+        },
+        {
+          "year": 2025,
+          "field": "edits.market.se",
+          "reference": 0.008704053836831422,
+          "observed": 0.008779775804860872,
+          "absolute_difference": 7.572196802945082e-05
+        },
+        {
+          "year": 2025,
+          "field": "edits.market.z",
+          "reference": -0.884579927558902,
+          "observed": -1.109361038967935,
+          "absolute_difference": 0.2247811114090329
+        },
+        {
+          "year": 2025,
+          "field": "edits.seal_quality.mean",
+          "reference": 0.028306604308438652,
+          "observed": 0.026266094412105773,
+          "absolute_difference": 0.002040509896332879
+        },
+        {
+          "year": 2025,
+          "field": "edits.seal_quality.se",
+          "reference": 0.00962022741141104,
+          "observed": 0.009078903950189888,
+          "absolute_difference": 0.0005413234612211514
+        },
+        {
+          "year": 2025,
+          "field": "edits.seal_quality.z",
+          "reference": 2.942404903533024,
+          "observed": 2.893090901303831,
+          "absolute_difference": 0.04931400222919313
+        },
+        {
+          "year": 2025,
+          "field": "null_seed.se_mean",
+          "reference": 0.00785350853012507,
+          "observed": 0.008002158587210926,
+          "absolute_difference": 0.00014865005708585705
+        },
+        {
+          "year": 2025,
+          "field": "null_seed.mde80_mean",
+          "reference": 0.019555236240011424,
+          "observed": 0.01992537488215521,
+          "absolute_difference": 0.0003701386421437851
+        }
+      ],
+      "acceptance_tolerance": {
+        "relative": 1e-12,
+        "absolute": 1e-12
+      }
+    },
+    "decision_szmain_002": {
+      "passed": true,
+      "compared_to": "decision_szmain_001",
+      "max_absolute_difference": 0.0,
+      "failed_years": [],
+      "differences": [],
+      "acceptance_tolerance": {
+        "relative": 1e-12,
+        "absolute": 1e-12
+      }
+    }
+  },
+  "interpretation": "forecast gate uses binary labels only; c requires at least two years; all tests use full precision",
+  "all_market_hold_gate": true,
+  "szmain_hold_gate": false,
+  "structural_checks_passed": true,
+  "threshold_consistency_all_passed": false,
+  "no_rerun_or_output_changes": true
+}

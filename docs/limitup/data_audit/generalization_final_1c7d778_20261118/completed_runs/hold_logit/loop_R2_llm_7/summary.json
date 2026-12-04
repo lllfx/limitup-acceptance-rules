@@ -1,0 +1,89 @@
+{
+ "root": "R2",
+ "proposer": "llm",
+ "run_id": 7,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 3,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "slog(fd_to_cap*1000)",
+  "slog(fd_to_amount)",
+  "log_float_cap - dmean(log_float_cap)",
+  "log(turnover_ratio + 0.01)",
+  "log(turnover_ratio + 0.01)*slog(streak)",
+  "clip((up_limit - low)/(up_limit - pre_close + 1e-9), 0, 2)",
+  "clip((up_limit - open)/(up_limit - pre_close + 1e-9), 0, 2)",
+  "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+  "slog(fd_to_amount) - dmean(slog(fd_to_amount))",
+  "log(close + 0.01)",
+  "log(close + 0.01) - dmean(log(close + 0.01))",
+  "dmean(slog(fd_to_cap*1000))",
+  "dmean(ret5)",
+  "dmean(slog(streak))"
+ ],
+ "spend_usd": 0.29465600000000003,
+ "seconds": 457.43720030784607,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "log_float_cap - dmean(log_float_cap)",
+    "log(turnover_ratio + 0.01)",
+    "log(turnover_ratio + 0.01)*slog(streak)",
+    "clip((up_limit - low)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "clip((up_limit - open)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "slog(fd_to_amount) - dmean(slog(fd_to_amount))"
+   ],
+   "promo_gain_over_root": 0.008164867927509386
+  },
+  "naive": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "log_float_cap - dmean(log_float_cap)",
+    "log(turnover_ratio + 0.01)",
+    "log(turnover_ratio + 0.01)*slog(streak)",
+    "clip((up_limit - low)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "clip((up_limit - open)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "slog(fd_to_amount) - dmean(slog(fd_to_amount))",
+    "log(close + 0.01)",
+    "log(close + 0.01) - dmean(log(close + 0.01))"
+   ],
+   "promo_gain_over_root": 0.008697491609909423
+  },
+  "ttest": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)"
+   ],
+   "promo_gain_over_root": 0.0034981020696410368
+  },
+  "sign": {
+   "features": [
+    "slog(fd_to_cap*1000)",
+    "slog(fd_to_amount)",
+    "log_float_cap - dmean(log_float_cap)",
+    "log(turnover_ratio + 0.01)",
+    "log(turnover_ratio + 0.01)*slog(streak)",
+    "clip((up_limit - low)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "clip((up_limit - open)/(up_limit - pre_close + 1e-9), 0, 2)",
+    "slog(fd_to_cap*1000) - dmean(slog(fd_to_cap*1000))",
+    "slog(fd_to_amount) - dmean(slog(fd_to_amount))",
+    "log(close + 0.01)",
+    "log(close + 0.01) - dmean(log(close + 0.01))",
+    "dmean(slog(fd_to_cap*1000))",
+    "dmean(ret5)",
+    "dmean(slog(streak))"
+   ],
+   "promo_gain_over_root": 0.005590934566535791
+  }
+ }
+}

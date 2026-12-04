@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch83Eo86QnNAR5DENwA8u",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"relative_momentum_vol\", \"rationale\": \"Cross-sectional ranks of 20-day momentum, 60-day range and volatility showed consistent positive gains across quarters.\", \"features\": [{\"name\": \"rank_ret20\", \"expr\": \"rank(ret20)\"}, {\"name\": \"rank_range60\", \"expr\": \"rank(a_MAX60 - a_MIN60)\"}, {\"name\": \"z_vol20\", \"expr\": \"zscore(vol20)\"}]},\n{\"name\": \"turnover_relative\", \"rationale\": \"Turnover relative to the day's limit-up peers captures how crowded the stock is versus the market.\", \"features\": [{\"name\": \"to_rel_mean\", \"expr\": \"turnover_ratio / (dmean(turnover_ratio) + 0.01)\"}, {\"name\": \"rank_to\", \"expr\": \"rank(turnover_ratio)\"}]},\n{\"name\": \"market_sentiment_prev\", \"rationale\": \"The previous day's market regime and the share of streak boards measure how strongly the market supports follow-through.\", \"features\": [{\"name\": \"share_streak2\", \"expr\": \"dmean(streak >= 2)\"}, {\"name\": \"mbreak_prev\", \"expr\": \"mkt_break_prev\"}, {\"name\": \"lmu_prev\", \"expr\": \"log(mkt_u_prev + 1)\"}]},\n{\"name\": \"vol_price_ranks\", \"rationale\": \"Cross-sectional ranks of the volume trend and short-term momentum separate fresh breakouts from extended moves.\", \"features\": [{\"name\": \"r_vsumd5\", \"expr\": \"rank(a_VSUMD5)\"}, {\"name\": \"r_roc10\", \"expr\": \"rank(a_ROC10)\"}, {\"name\": \"r_vma5\", \"expr\": \"rank(a_VMA5)\"}]},\n{\"name\": \"seal_timing_rank\", \"rationale\": \"Last-seal time ranked within the day, combined with seal strength, separates late weak seals from late strong ones.\", \"features\": [{\"name\": \"rank_last\", \"expr\": \"rank(54000 - last_secs)\"}, {\"name\": \"seal_x_late\", \"expr\": \"rank(log(fd_amount + 1) - log_amt20) * rank(54000 - last_secs)\"}]},\n{\"name\": \"board_adjusted_turnover\", \"rationale\": \"Turnover means different things on 10% and 20% boards, so normalizing by board type and float size clarifies it.\", \"features\": [{\"name\": \"to_board\", \"expr\": \"turnover_ratio * (1 - 0.5 * board20)\"}, {\"name\": \"to_minus_cap\", \"expr\": \"log(turnover_ratio + 0.01) - zscore(log_float_cap)\"}]},\n{\"name\": \"streak_relative_cap\", \"rationale\": \"A high streak on a small cap acts as market leadership, and the leader's status depends on its size relative to peers.\", \"features\": [{\"name\": \"streak_rel\", \"expr\": \"streak - dmean(streak)\"}, {\"name\": \"cap_rel_streak\", \"expr\": \"rank(log_float_cap) * (streak >= dmax(streak))\"}]},\n{\"name\": \"market_breadth_change\", \"rationale\": \"Changes in sealed-board counts from yesterday indicate whether sentiment is warming or cooling.\", \"features\": [{\"name\": \"mu_ratio\", \"expr\": \"log(mkt_u + 1) - log(mkt_u_prev + 1)\"}, {\"name\": \"net_breadth\", \"expr\": \"(mkt_u - mkt_z) / (mkt_u + mkt_z + 1) - (mkt_u_prev - mkt_z_prev) / (mkt_u_prev + mkt_z_prev + 1)\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 6012,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1242,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

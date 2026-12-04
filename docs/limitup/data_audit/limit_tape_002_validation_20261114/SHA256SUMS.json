@@ -1,0 +1,22 @@
+{
+  "LIMIT_TAPE_FORMAT_20261114.md.source": "5e73ff9f85229f0d11b60e72986eae0c8acb253326b2cd786d3da867039319ad",
+  "checks.json": "46881d74cb3b4c0d432aed3bb8db8b0ad75143e45d8e6ae823e0ad0d28a515d4",
+  "cpp_manifest_2023.json": "5000dba72840c9e91a2388b638dd759797bfe99eed8b634408700279ebd412c1",
+  "day_input_sha256.json.gz": "f874fcf1155bc08728b5a69372246676eb091557168281b04a8226b3f2014216",
+  "diagnose_tick_tape_002.py": "b63a560da6766ab0d2937fb32f1fb135af2fc76bf34e8c25195a746ba2e13b19",
+  "execution.json": "c593f27ad405ddb7ea8e70a2a37aba38f29c00ab9a4e6ef1dbf139a2bb086311",
+  "external_outputs.json": "883dcd7d992413df13ffbd4f9f908e8960b48f8168bb39736f288170e9b14e72",
+  "failed_stock_days.csv": "16dccc1ff775ef8ed29f488e98fc72f86f28982a54981dad93f11a39e3b3062c",
+  "failed_tape_sha256.json": "56dee39cf5d863a7acbd68c5d275d59727d9306ee376304a6bccd4048c1ead32",
+  "failure_examples.json": "18a74912070d15d920579fb8776256f53b4488853344bb433aa6f9f2bc23a9f2",
+  "failure_summary.json": "488033779a5de2bff7a76078f4a0674bfcdce0f37fb7430e6602d943afe87558",
+  "fills_qc_audit.json": "b6247921c14172e7947832d41c1756264cd00ed791a401f37111499dba7b0616",
+  "input_inventory.json": "c04805c6c07f22f0987dc7c64a1906ec8357ca72c7512c876e7b04db498e7557",
+  "inventory_tick_tape_002.py": "51e04ee4e3a55041e2c89248471016e9a2f79071b07031049c3f9a4c58a999d0",
+  "limit_tape.py.source": "9754e3ea89fc5ab4d78ceb8f4e9e14276c6d62999fa939e6c5f294bee9044b90",
+  "qc_bad_stock_days.csv": "2d2d76255c80051c57115d1e1a98522b364f63152eef833e88f7c2fa792ecbf5",
+  "run_limit_tape_002.py": "62a90ad08d6f1958f2e32124e966f9d0a9865b648ea110e8830eb1dd7262c806",
+  "source_r2.patch.gz": "0fc4308a2fa598e7086f4490680f392481234ae42ba7d131b25f9cacbb89538a",
+  "terminal.log": "2df52d07d1eb81890c8b8f73ac66e282f3fa9bc41bc7057f137036729675f8e8",
+  "test_limit_tape.py.source": "97b2b253807eda8ee2e7a640f630fc9de4c4ba2ac1bf0703e254fa5a577cee58"
+}

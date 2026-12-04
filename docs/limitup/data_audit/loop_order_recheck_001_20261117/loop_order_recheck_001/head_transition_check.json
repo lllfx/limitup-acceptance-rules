@@ -1,0 +1,47 @@
+{
+  "B": {
+    "head_test_rule_comparisons": 472,
+    "changes": [],
+    "read_only_cache_loads": true,
+    "no_fits": true
+  },
+  "C": {
+    "head_test_rule_comparisons": 396,
+    "changes": [
+      {
+        "run": "loop_R2_llm_6",
+        "round": 2,
+        "rule": "sign",
+        "stored_accepted": false,
+        "corrected_accepted": true,
+        "stored_against": [
+          "streak - dmax(streak)",
+          "rank(streak)"
+        ],
+        "corrected_against": [
+          "streak - dmax(streak)",
+          "rank(streak)"
+        ]
+      },
+      {
+        "run": "loop_R2_llm_6",
+        "round": 3,
+        "rule": "sign",
+        "stored_accepted": true,
+        "corrected_accepted": true,
+        "stored_against": [
+          "streak - dmax(streak)",
+          "rank(streak)"
+        ],
+        "corrected_against": [
+          "streak - dmax(streak)",
+          "rank(streak)",
+          "log(amount * 1000 + 1) - log_amt20",
+          "rank(turnover_ratio)"
+        ]
+      }
+    ],
+    "read_only_cache_loads": true,
+    "no_fits": true
+  }
+}

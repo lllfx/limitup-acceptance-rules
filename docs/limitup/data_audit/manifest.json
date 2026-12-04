@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-11-14T08:45:03.251788+00:00",
+  "files": {
+    "2023_mismatches_shsz_nonst.csv": "dcab9d445cf436d390c7cc712eb9747dc11b868b737e5be9bfbae1c5370af3fb",
+    "audit_validation.json": "bb9e25b86d13a53f25916b1e6392ec526102fe74ead3c6ec134f30d14285f3d2",
+    "independent_2023_two_stock_check.json": "101319e55877db60dcedb2c6cfefdc1b0dcbe8812df52fb3be6379854cf35912",
+    "price_alignment_2020_2025_mismatches.csv.gz": "04135ec4e3a39c0e1d4024adefd72843e552903e47c30e38131b57f527e6ad0c",
+    "price_alignment_2020_2025_summary.json": "4b2bd7fba0a5e65d9cc86340dab29dcd1b2ade82f475e189fa2d8f711dfd545e",
+    "price_alignment_input_sha256.json.gz": "50a7dcdfa25ee20695c0f67d0c32e383d135080e1350b213700b0cc9b6b345e0",
+    "tushare_limit_list_contract_excerpt.json": "b76b10e7cee4c37b81186a3b847a82298f05fce5aa9b834e71663adfc3964054",
+    "tushare_requery_2023_summary.json": "e247b671cf83034760d4d919afa947b0ddd8d623cc7e0919c17d66c78666884b",
+    "300114_to_302132_20250215_cninfo.pdf": "dd68049c48df826848f361fd9e7b23dd20b6805144a2e5bc36e54db638611488",
+    "300114_to_302132_20250215_cninfo.txt": "c8b053b2d04afcfac9715a8fcaa91e1c2d7135fc63c64463c3b82e6970fb7936",
+    "300114_302132_identity_check_20261114.json": "fdcda49c27f518a6e9687a0a6b7e31936c2b84f2c63cc2884f0a5550a29c7a5e"
+  },
+  "raw_files_changed": false,
+  "models_refit": false,
+  "source_cutoff": "20251231",
+  "identity_check_added_date": "2026-11-14"
+}

@@ -1,0 +1,65 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 8,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 38,
+ "rejected": {
+  "feature is identical to an existing base column": 10
+ },
+ "head": [
+  "rank(a_IMAX5)",
+  "a_STD30-a_WVMA5",
+  "zscore(a_IMIN10)",
+  "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+  "a_KSFT2/dmean(a_KSFT2)",
+  "zscore(turnover_ratio)",
+  "total_mv",
+  "a_QTLD30*a_QTLD10",
+  "a_CNTN30*a_CNTD20",
+  "a_MA60/a_STD60",
+  "(a_KMID-a_BETA10)/high",
+  "a_QTLU60/dmean(a_QTLU60)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 359.38256311416626,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "rank(a_IMAX5)",
+    "a_STD30-a_WVMA5",
+    "zscore(a_IMIN10)",
+    "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+    "a_KSFT2/dmean(a_KSFT2)",
+    "zscore(turnover_ratio)",
+    "total_mv",
+    "a_QTLD30*a_QTLD10",
+    "a_CNTN30*a_CNTD20",
+    "a_MA60/a_STD60",
+    "(a_KMID-a_BETA10)/high",
+    "a_QTLU60/dmean(a_QTLU60)"
+   ],
+   "promo_gain_over_root": 0.00024434223411625485
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "rank(a_IMAX5)",
+    "a_STD30-a_WVMA5",
+    "zscore(a_IMIN10)",
+    "where(a_IMIN5>dmean(a_IMIN5),a_WVMA20,0)",
+    "a_KSFT2/dmean(a_KSFT2)"
+   ],
+   "promo_gain_over_root": -0.0006613970472804056
+  }
+ }
+}

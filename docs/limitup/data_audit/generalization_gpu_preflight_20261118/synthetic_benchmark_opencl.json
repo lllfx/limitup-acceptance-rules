@@ -1,0 +1,61 @@
+{
+  "synthetic_only": true,
+  "rows": 40000,
+  "features": 158,
+  "train_rows": 30000,
+  "results": {
+    "lgbm": {
+      "entries": [
+        {
+          "backend": "cpu_original",
+          "seconds": [
+            7.948702858295292,
+            7.792260351590812,
+            7.885733167640865
+          ],
+          "median_seconds": 7.885733167640865,
+          "max_same_seed_loss_difference": 0.0
+        },
+        {
+          "backend": "gpu_amended",
+          "seconds": [
+            13.765680945944041,
+            12.168056161142886,
+            11.832803870085627
+          ],
+          "median_seconds": 12.168056161142886,
+          "max_same_seed_loss_difference": 0.0
+        }
+      ],
+      "observed_median_speed_ratio": 0.6480684394622482,
+      "identical_estimator_implementation": false
+    },
+    "mlp": {
+      "entries": [
+        {
+          "backend": "cpu_original",
+          "seconds": [
+            2.5811219103634357,
+            2.4867190029472113,
+            3.410063005052507
+          ],
+          "median_seconds": 2.5811219103634357,
+          "max_same_seed_loss_difference": 0.0
+        },
+        {
+          "backend": "gpu_amended",
+          "seconds": [
+            4.450386316981167,
+            1.416264726780355,
+            1.0268506212159991
+          ],
+          "median_seconds": 1.416264726780355,
+          "max_same_seed_loss_difference": 0.0
+        }
+      ],
+      "observed_median_speed_ratio": 1.822485487039695,
+      "identical_estimator_implementation": false
+    }
+  },
+  "note": "OpenCL double-precision gradients and PyTorch CUDA graphs are pre-run implementation revisions, not bitwise-equivalent sklearn fits."
+}

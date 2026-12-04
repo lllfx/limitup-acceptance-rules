@@ -1,0 +1,34 @@
+{
+  "requests_match_frozen_hash": true,
+  "rows": 200,
+  "comparator_passed": true,
+  "per_run_config_plan_seal_cursor_and_no_cancel_checks": 200,
+  "filled_100": 144,
+  "unfilled": 56,
+  "partial": 0,
+  "first_fill_time_matches_python": 144,
+  "aggregate_fills_match_per_run": true,
+  "all_fills_passive": true,
+  "model_arrival_offset_from_raw_label_ns": {
+    "9999999": 188,
+    "1": 12
+  },
+  "fact_status": {
+    "cancelled": 56,
+    "filled": 144
+  },
+  "binary_hash_matches_manifest": true,
+  "current_tracked_diff_hash_matches_manifest": true,
+  "board_case": {
+    "result": "fails_required_ask_semantics",
+    "queue_before": 500,
+    "incoming_sell_qty": 1000,
+    "expected_sell_rest": 500,
+    "observed_ask1_px": 0,
+    "observed_ask1_qty": 0,
+    "F_written_before_sell_rest_in_book": true
+  },
+  "delivery_files": 2410,
+  "delivery_bytes": 494060217,
+  "source_market_scope": "2023 delivery only; no original market parquet read; no C++ process launched"
+}

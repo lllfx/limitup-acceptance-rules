@@ -1,0 +1,39 @@
+{
+  "recorded_before_diagnosis_and_evaluation_at_utc": "2026-11-17T10:14:06.708634+00:00",
+  "user_instruction": "应该是数据还没有更新 结束日期改成 20261116",
+  "source_commit": "28301473acd41adeac256025e09cf753ce9d13cf",
+  "effective_input_end": "20261116",
+  "expected_last_scored_event_day": "20261113",
+  "reason_for_last_event": "2026-11-14/15 are weekends; 11-16 supplies the next-trading-day label",
+  "unchanged": [
+    "model",
+    "seeds",
+    "features",
+    "acceptance_thresholds",
+    "primary_endpoint_definition",
+    "strict_subwindow_start"
+  ],
+  "raw_files_modified": false,
+  "fresh_symlink_view": "/workspace/public/paper3/data/raw_sealed_2026_to_20261116_001",
+  "counts": {
+    "daily": 209,
+    "stk_limit": 209,
+    "limit_list_d": 209,
+    "stock_st": 11
+  },
+  "excluded_filenames": {
+    "daily": [
+      "20261117.csv.gz"
+    ],
+    "stk_limit": [
+      "20261117.csv.gz"
+    ],
+    "limit_list_d": [
+      "20261117.csv.gz"
+    ],
+    "stock_st": []
+  },
+  "stock_st_note": "Monthly file retained; frozen builder filters ST rows to --end",
+  "previous_failed_execution": "sealed_execution_002",
+  "formal_evaluation_previously_started": false
+}

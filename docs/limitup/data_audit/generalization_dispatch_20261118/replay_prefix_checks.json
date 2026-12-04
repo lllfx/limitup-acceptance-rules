@@ -1,0 +1,66 @@
+[
+  {
+    "run": "hold_logit/loop_R1_random_5",
+    "old": 8,
+    "new": 16,
+    "compared": 8,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_logit/loop_R2_random_5",
+    "old": 32,
+    "new": 40,
+    "compared": 32,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "seal_hgb/loop_R2_random_2",
+    "old": 8,
+    "new": 8,
+    "compared": 8,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "seal_hgb/loop_R1_random_2",
+    "old": 32,
+    "new": 40,
+    "compared": 32,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_lgbm/loop_R1_random_1",
+    "old": 16,
+    "new": 16,
+    "compared": 16,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_lgbm/loop_R2_random_1",
+    "old": 16,
+    "new": 24,
+    "compared": 16,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_mlp/loop_R2_random_0",
+    "old": 8,
+    "new": 16,
+    "compared": 8,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_mlp/loop_R1_random_0",
+    "old": 8,
+    "new": 8,
+    "compared": 8,
+    "exact": true,
+    "complete": true
+  }
+]

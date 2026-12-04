@@ -1,0 +1,52 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_limit_tape_r4_07dfb63/experiments/limitup_tick/limit_tape.py",
+    "--root",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001_review_001b/validation",
+    "--exclude",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/excluded_stock_days_2025.csv"
+  ],
+  "source_commit": "2f18ef564052b34952f1dadcc90e4e35a9e91295",
+  "source_sha256": {
+    "experiments/limitup_tick/limit_tape.py": "d79b841c0b097daf501aecb5ece86a7f4a3e63e97bda87b276d45a39587d3693",
+    "experiments/limitup_tick/test_limit_tape.py": "5cebc78d546439ca7203d059d7ad3dc5d2bb6af72d36a4e16ba9098b114adb86",
+    "docs/limitup/LIMIT_TAPE_FORMAT_20261114.md": "02faf3b7ece70f0d778ec17e0e2f2d067f62f170028d3a5475729e29fd601e51"
+  },
+  "input_metadata_sha256": {
+    "/workspace/public/paper3/limitup_pilot/tick_export_2024_2025_001/request_2025.csv": "780de4d1e8215d27b5a68da8db5c0069b80a45de61a1d7504d0a8d6210b2f3d2",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/days_2025.csv": "f02c27f41787a0688a80998acdcc0e95749f3c9f59e388a3a98f9fa79d36c5ce",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/manifest_2025.json": "f0a75455f85398f6b40af8f2a95fefa0c6ab1adb3cf3e0dcd8f3182a42f1ae49",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_2025_001/excluded_stock_days_2025.csv": "6354faf97df61ad4f3eab810c8c15834719dc2f4e32f35a92211828f3e427cfe"
+  },
+  "delivered_validation_sha256_before": {
+    "checks.json": "481e94cf67a932e5ed07bc65d90a34d1ddf998a0dcd516964796a63ebcad44a9",
+    "fills.csv": "79ff7a7b06b0cce2338665ee4df1d1737020408f47522735cef54fb7c533bb28"
+  },
+  "input_tape_manifest_sha256": "a6d3c79235b4346d6dad581a741a6139d858ac083af3bf54d3455c701c495092",
+  "cpp_current_commit": "a6b21c8fb64c64dbad02167e34d51267cb384552",
+  "cpp_current_binary_sha256": "867b16b503f4dd94e79257c9895dcbae49a4e9f4b58db07ec594a68ddc428ba1",
+  "known_answer_tests_returncode": 0,
+  "default_rules_and_latencies": true,
+  "scope": "Independent Python r4 validation; no C++ execution, raw tick reading, model evaluation or paid calls.",
+  "returncode": 0,
+  "seconds": 530.2888098778203,
+  "started_at_utc": "2026-11-17T02:12:35.295895+00:00",
+  "finished_at_utc": "2026-11-17T02:21:25.584727+00:00",
+  "sources_unchanged": true,
+  "metadata_unchanged": true,
+  "tape_file_stats_unchanged": true,
+  "delivered_validation_unchanged": true,
+  "artifacts": {
+    "checks.json": {
+      "sha256": "481e94cf67a932e5ed07bc65d90a34d1ddf998a0dcd516964796a63ebcad44a9",
+      "bytes": 34781
+    },
+    "fills.csv": {
+      "sha256": "79ff7a7b06b0cce2338665ee4df1d1737020408f47522735cef54fb7c533bb28",
+      "bytes": 2074200
+    }
+  }
+}

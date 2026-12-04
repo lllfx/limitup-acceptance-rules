@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch82yVxYh68PJCf6LFaP7",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"streak_market_rel\", \"rationale\": \"A stock's streak relative to the day's average streak and to market breadth captures its height in the leader ladder.\", \"features\": [{\"name\": \"streak_minus_mean\", \"expr\": \"streak - dmean(streak)\"}, {\"name\": \"streak_per_mkt\", \"expr\": \"streak / (mkt_u + 1)\"}]}, {\"name\": \"mkt_momentum\", \"rationale\": \"Changes in limit-up breadth and break rate from day t-1 to day t measure whether market sentiment is improving or fading.\", \"features\": [{\"name\": \"dmkt_u\", \"expr\": \"slog(mkt_u - mkt_u_prev)\"}, {\"name\": \"dbreak\", \"expr\": \"mkt_break - mkt_break_prev\"}]}, {\"name\": \"seal_vs_cap_cross\", \"rationale\": \"Seal strength relative to the day's maximum and median, normalized by size, shows which stocks have the strongest bids that day.\", \"features\": [{\"name\": \"fdcap_z\", \"expr\": \"zscore(log(fd_to_cap + 0.000001))\"}, {\"name\": \"fdcap_rel_max\", \"expr\": \"log(fd_to_cap + 0.000001) - log(dmax(fd_to_cap) + 0.000001)\"}]}, {\"name\": \"seal_time_rank_interaction\", \"rationale\": \"An early seal combined with a large seal relative to turnover signals strong conviction; ranking the timing within the day removes day effects.\", \"features\": [{\"name\": \"early_strong\", \"expr\": \"rank(fd_to_amount) - rank(first_secs)\"}, {\"name\": \"late_seal_flag_fd\", \"expr\": \"where(last_secs > 52200, 1, 0) * rank(fd_to_amount)\"}]}, {\"name\": \"size_turnover_cross\", \"rationale\": \"A small cap with relatively low turnover tends to keep its limit-up streak, so ranked size and turnover relative to cap matter.\", \"features\": [{\"name\": \"turn_minus_cap\", \"expr\": \"zscore(turnover_ratio) - zscore(log_float_cap)\"}, {\"name\": \"cap_rank\", \"expr\": \"rank(log_float_cap)\"}]}, {\"name\": \"first_board_breakout\", \"rationale\": \"For first-board stocks, a breakout to a 60-day high with prior low volatility differs from a rebound off lows.\", \"features\": [{\"name\": \"fb_rsv60\", \"expr\": \"where(streak <= 1, a_RSV60, -1)\"}, {\"name\": \"fb_ret20_vol\", \"expr\": \"where(streak <= 1, ret20 / (vol20 + 0.001), -99)\"}]}, {\"name\": \"amount_cross_section\", \"rationale\": \"Absolute turnover rank within the day captures capital attention, which drives follow-through on the next day.\", \"features\": [{\"name\": \"amt_rank\", \"expr\": \"rank(amount)\"}, {\"name\": \"amt_rel_mean\", \"expr\": \"log(amount + 1) - dmean(log(amount + 1))\"}]}, {\"name\": \"intraday_shape\", \"rationale\": \"A one-word board (open at the limit) and the depth of the intraday low indicate how contested the limit-up was.\", \"features\": [{\"name\": \"low_to_limit\", \"expr\": \"low / up_limit\"}, {\"name\": \"open_to_limit\", \"expr\": \"open / up_limit\"}, {\"name\": \"range_rank\", \"expr\": \"rank((high - low) / pre_close)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 5282,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1169,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

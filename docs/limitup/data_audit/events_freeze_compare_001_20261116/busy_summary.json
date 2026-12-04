@@ -1,0 +1,21 @@
+{
+  "samples": 61,
+  "measurement_seconds": 301.419356,
+  "shared_cpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "min_workers_observed": 4,
+  "max_workers_observed": 4,
+  "mean_selected_cpu_utilization_percent": 99.99668226004445,
+  "cpu_utilization_percent": [
+    99.98672904017783,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "background_worker_cpu_seconds": 982.14,
+  "background_worker_average_cores": 3.258383977172322
+}

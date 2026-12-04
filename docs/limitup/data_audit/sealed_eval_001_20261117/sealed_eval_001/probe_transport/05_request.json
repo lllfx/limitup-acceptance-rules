@@ -1,0 +1,11 @@
+{
+  "model": "claude-opus-5-5",
+  "max_tokens": 4000,
+  "system": "You are asked factual questions about Chinese A-share stocks. Each item gives a stock code and a date on which the stock closed at its daily limit-up price. Say whether it closed at limit-up again on the next trading day. Answer from memory only. If you do not know, answer \"unknown\"; do not guess. Reply with JSON only: {\"answers\": [\"yes\"|\"no\"|\"unknown\", ...]} in the order of the items.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "1. 600819.SH on 20251014\n2. 601606.SH on 20250805\n3. 601339.SH on 20250703\n4. 603026.SH on 20251127\n5. 002730.SZ on 20250411\n6. 000695.SZ on 20251110\n7. 605398.SH on 20250630\n8. 600691.SH on 20250926\n9. 002537.SZ on 20250530\n10. 603839.SH on 20250902\n11. 301217.SZ on 20250709\n12. 605388.SH on 20251215\n13. 000727.SZ on 20250922\n14. 002058.SZ on 20250219\n15. 000880.SZ on 20250312\n16. 600202.SH on 20250328\n17. 603256.SH on 20250815\n18. 601069.SH on 20250905\n19. 603124.SH on 20250731\n20. 002728.SZ on 20251022"
+    }
+  ]
+}

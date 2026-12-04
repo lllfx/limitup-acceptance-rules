@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "registered_commit": "045ecc3e81ec9e759fa72b64388551cc04b4be7f",
+  "registered_after_interim": true,
+  "manuscript_changed": false,
+  "started_utc": "2026-11-17T17:33:42.280923+00:00",
+  "pid": 2855738,
+  "script_sha256": "1aed032475906f6827c2949dad0aa71bd5eab33d62e29eb0244503aa5a22fc6d",
+  "cache_only_guard": true,
+  "out": "/workspace/public/paper3/limitup_pilot/known_truth_002",
+  "evaluation_started_utc": "2026-11-17T18:17:14.777548+00:00",
+  "original_postprocess": {
+    "calibration_summary": {
+      "exitcode": 0
+    },
+    "planted_summary": {
+      "exitcode": 0
+    },
+    "audit_original": {
+      "exitcode": 1
+    }
+  },
+  "exitcode": 0,
+  "ended_utc": "2026-11-17T18:17:20.736387+00:00",
+  "json": "/workspace/public/paper3/limitup_pilot/known_truth_002/seed_pairs.json",
+  "markdown": "/workspace/public/paper3/limitup_pilot/known_truth_002/seed_pairs.md"
+}

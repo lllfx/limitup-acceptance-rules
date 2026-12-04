@@ -1,0 +1,26 @@
+# 涨停实验记录
+
+**当前口径与门槛以[标签与样本合同 v2](LABEL_CONTRACT_V2_20261114.md)和[第 1 关结果](STAGE1_V2_SZMAIN_RESULTS_20261115.md)为准。** 原始差异证据见[价格与明细口径审计](PRICE_ALIGNMENT_AUDIT_20261114.md)；旧口径结果保留，不替代更正性验证。
+
+- [全期数据审计与 977 笔差异](PRICE_ALIGNMENT_AUDIT_20261114.md)
+- [2023 年逐笔差异](data_audit/2023_mismatches_shsz_nonst.csv)
+- [300114 → 302132 官方换码核实与 9 笔重复记录](SECURITY_CODE_300114_302132_20261114.md)
+- [逐笔清单：135 条缺失量与 10% 比值范围核查](TICK_REQUEST_SCOPE_AUDIT_20261114.md)
+- [昨日成交量补值完成与可直接交付的逐笔清单](TICK_REQUEST_VOLUME_BACKFILL_20261114.md)
+- [深市主板 10% 范围：133 条排除名单运行前核查](SZMAIN_SCOPE_PREFLIGHT_20261114.md)
+- [方向与原小试冻结方案](DIRECTION_AND_PILOT_20261113.md)
+- [原小试结果](PILOT_RESULTS_001_20261113.md)
+- [第二阶段方案与冻结记录](STAGE2_PLAN_DRAFT_20261113.md)
+- [2a、2b 结果](STAGE2_RESULTS_2A_2B_20261114.md)
+- [按比例规则 decision_002 输出](outputs/decision_002_b875543_terminal_outputs.md)
+- [tick_tape_002：2023 年全量校验、48 个失败股票日与重跑差异](LIMIT_TAPE_002_VALIDATION_20261114.md)
+- [tick_tape_003：缺失记录剔除规则、前瞻修簿隔离与首封语义核查](LIMIT_TAPE_003_QC_DECISION_20261114.md)
+- [tick_tape_004：r3 全量校验、未定占比与订单注入交付](LIMIT_TAPE_004_VALIDATION_20261114.md)
+- [tick_tape_004：给 C++ 侧的 200 股票日执行清单与回传格式](LIMIT_TAPE_004_CPP_INJECTION_HANDOFF_20261114.md)
+- [tick_tape_004：200 条订单注入独立复核与砸板缺口](LIMIT_TAPE_INJECTION_004_REVIEW_20261115.md)
+- [r4 保守修订草案：队列清空后记未定](LIMIT_TAPE_R4_CONSERVATIVE_REVISION_20261115.md)
+- [tick_tape_004：默认 r4 真实结果与机械预览核对](LIMIT_TAPE_R4_001_RESULTS_20261115.md)
+- [逐单成交决策 decision_tape_001：2023 年正式结果与冻结判读](DECISION_TAPE_001_RESULTS_20261115.md)
+- [第 1 关：合同 v2 更正性重跑与深市主板子集正式结果](STAGE1_V2_SZMAIN_RESULTS_20261115.md)
+- [2025 年复现诊断：两种线程模式均未复现，问题仍未解释](DETERMINISM_001_RESULTS_20261115.md)
+- [给 C++ 容器：2024、2025 年导出清单与后台执行命令](TICK_EXPORT_2024_2025_HANDOFF_20261115.md)

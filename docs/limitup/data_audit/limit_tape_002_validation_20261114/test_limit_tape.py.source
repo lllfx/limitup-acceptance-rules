@@ -1,0 +1,90 @@
+"""Hand-built tapes with known answers."""
+import pandas as pd
+
+from limit_tape import TAPE_COLS, check_tape, from_ms, simulate_fill, to_ms
+
+U = 110000
+
+
+def tape(rows):
+    return pd.DataFrame(rows, columns=TAPE_COLS)
+
+
+def day(first_seq, close=U):
+    return {"upper": U, "close_px": close, "first_seal_seq": first_seq}
+
+
+assert from_ms(to_ms(93059990) + 10) == 93100000 and from_ms(to_ms(145959450)) == 145959450
+
+# 1: order 10 (1000) seals at 10:00:00.000, order 20 (500) joins 5 ms later, order 30 (300) joins at +100 ms.
+#    A sell fills 10 fully, then 20 fully, then 200 of order 30.
+t1 = tape([
+    [10, 100000000, "A", 10, 1000, "", 1000, 1000, 0, 0],
+    [20, 100000005, "A", 20, 500, "", 500, 1500, 0, 0],
+    [30, 100000100, "A", 30, 300, "", 300, 1800, 0, 0],
+    [41, 100500000, "F", 10, 1000, "S", 0, 800, 0, 0],
+    [42, 100500000, "F", 20, 500, "S", 0, 300, 0, 0],
+    [43, 100500000, "F", 30, 200, "S", 100, 100, 0, 0],
+])
+assert check_tape(t1, day(10)) == []
+r = simulate_fill(t1, 100000000, 10)        # arrives after 10 and 20, before 30
+assert (r["front_qty"], r["filled"], r["fill_kind"], r["fill_time"]) == (1500, 1, "behind_filled", 100500000), r
+r = simulate_fill(t1, 100000000, 1000)      # arrives after 30: nobody behind is filled
+assert (r["front_qty"], r["filled"]) == (1800, 0), r
+
+# 2: cancels ahead help, the board then opens with an ask left
+t2 = tape([
+    [10, 100000000, "A", 10, 1000, "", 1000, 1000, 0, 0],
+    [50, 100100000, "C", 10, 600, "", 400, 400, 0, 0],
+    [61, 100200000, "F", 10, 400, "S", 0, 0, U, 5000],
+])
+assert check_tape(t2, day(10, close=U - 100)) == []
+r = simulate_fill(t2, 100000000, 50)
+assert (r["filled"], r["fill_kind"]) == (1, "board_opened"), r
+
+# 3: the queue is emptied by a cancel and no ask is left: reported, not a fill
+t3 = tape([[10, 100000000, "A", 10, 1000, "", 1000, 1000, 0, 0], [50, 100100000, "C", 10, 1000, "", 0, 0, 0, 0]])
+r = simulate_fill(t3, 100000000, 50)
+assert (r["filled"], r["fill_kind"]) == (0, "emptied_without_ask"), r
+
+# 4: the board is already open on arrival
+r = simulate_fill(t3, 100000000, 200000)
+assert (r["relation"], r["filled"]) == ("open_at_arrival", 1), r
+
+# 5: an aggressive buy at the limit (aggr B) behind us is not evidence of a fill; arrival inside lunch moves to 13:00
+t5 = tape([
+    [10, 112959990, "A", 10, 1000, "", 1000, 1000, 0, 0],
+    [70, 130000010, "A", 70, 300, "", 300, 1300, 0, 0],
+    [71, 130000010, "F", 70, 100, "B", 200, 1200, 0, 0],
+])
+r = simulate_fill(t5, 112959990, 50)
+assert (r["arrival_time"], r["front_qty"], r["filled"]) == (130000000, 1000, 0), r
+
+# 6: checks catch a wrong queue total and a wrong first seal
+bad = t1.copy(); bad.loc[3, "limit_bid_qty"] = 900
+assert check_tape(bad, day(10)) and check_tape(t1, day(20))
+# 7: the closing call clears below the limit (X rows): the whole queue, including our order, trades at the close
+t7 = tape([
+    [10, 140000000, "A", 10, 1000, "", 1000, 1000, 0, 0],
+    [20, 140000100, "A", 20, 500, "", 500, 1500, 0, 0],
+    [90, 150000000, "X", 10, 1000, "S", 0, 500, 0, 0],
+    [91, 150000000, "X", 20, 500, "S", 0, 0, 0, 0],
+])
+assert check_tape(t7, day(10, close=U - 300)) == []
+r = simulate_fill(t7, 140000000, 50)
+assert (r["front_qty"], r["filled"], r["fill_kind"], r["fill_time"]) == (1000, 1, "call_below_limit", 150000000), r
+
+# 8: the opening call clears below the limit: X rows before 09:30 drain the pre-open queue; the seal comes later
+t8 = tape([
+    [5, 91600000, "A", 5, 800, "", 800, 800, 0, 0],
+    [9, 92500000, "X", 5, 800, "S", 0, 0, 0, 0],
+    [30, 100000000, "A", 30, 300, "", 300, 300, 0, 0],
+])
+assert check_tape(t8, day(30)) == []
+
+# 9: checks catch an X row in continuous trading and an F row before its A row
+bad9 = t7.copy(); bad9.loc[2, "time"] = 140500000; bad9.loc[3, "time"] = 140500000
+assert "X row inside continuous trading" in check_tape(bad9, day(10, close=U - 300))
+bad10 = tape([[10, 100000000, "F", 20, 100, "B", 0, 0, 0, 0], [20, 100000000, "A", 20, 100, "", 0, 0, 0, 0]])
+assert "F/C/X row precedes the A row of its order" in check_tape(bad10, day(0))
+print("limit_tape: fill rules and checks OK")

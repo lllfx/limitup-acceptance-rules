@@ -1,0 +1,7 @@
+# GPU implementation preflight — synthetic data only
+
+No formal generalization fit or proposer call preceded this amendment. CPU logit/HGB predictions and cache IDs remain unchanged. LightGBM uses official 4.6.0 OpenCL double precision, without gradient quantization. PyTorch uses CUDA graphs with the original scheduled update count. Learning/repeated-fit checks, CPU preservation, cache isolation and graph equivalence pass; original loop checks pass. Every model retains the 1e-9 refit loss audit tolerance.
+
+Failed CUDA and quantized-gradient trials are retained. These do not support an attribution to upstream LightGBM versus build/environment. The minimal CPU/CUDA contrast localizes the constant model to the tested CUDA quantization path. The selected OpenCL model learns and repeats exactly on both the small and larger synthetic tests. The benchmark records startup and repeats; OpenCL is slower than CPU on this particular small workload. No overall runtime claim follows.
+
+Execution transport files contain no credentials. They prioritize the first registered logit proposer round for the interface/validity gate; official API and proxy credentials remain outside the repository. After that gate, independent queues run concurrently. Request bodies and responses are archived locally without headers or keys. All selection rules and counts are unchanged. Generalization transfer evaluation remains descriptive and does not rerun the registered primary sealed evaluation.

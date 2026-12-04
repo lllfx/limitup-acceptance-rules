@@ -1,0 +1,64 @@
+# 封存期执行记录：第 2 步报错后停止
+
+冻结源提交：`7ccae988bd036c0abde180866d6cc7675ca01040`；登记稿：[SEALED_EVAL_PLAN_20261117.md](SEALED_EVAL_PLAN_20261117.md)。
+
+**正式封存期评价尚未启动，没有封存期增益或投递判定。** 第 2 步在代码别名合并时退出，尚未到达开发期逐值一致性检查；按登记要求停止，不修改冻结代码、不改数据、不重跑。
+
+## 1. 下载完成
+
+原开发期下载脚本保持不变，范围 2026-01-01 至 2026-11-17，日历返回 210 个交易日（20260105 至 20261117），退出码 0，0 个任务错误。
+
+| 类别 | 文件数 |
+|---|---:|
+| daily | 210 |
+| stk_limit | 210 |
+| limit_list_d | 210 |
+| stock_st（月文件） | 11 |
+
+独立目录：`/workspace/public/paper3/data/raw_sealed_2026_001`（实验容器对应 `/data/paper3/data/raw_sealed_2026_001`）。下载后仅检查文件名和数量；2026 文件内容第一次读取发生在获授权的第 2 步。原下载脚本自动产出的 static/index_weight 辅助文件没有被构表脚本使用。
+
+[下载完整输出](data_audit/sealed_preparation_001_20261117/execution/step1_download.md) · [文件名与计数](data_audit/sealed_preparation_001_20261117/execution/download_file_counts.json)
+
+## 2. 构表报错，退出码 1
+
+完整错误：
+
+```text
+stk_limit: rows of a changed code disagree with the rows of its old code
+```
+
+这是 `limitup_pilot.py` 的 `unify_codes()` 在 `stk_limit` 上触发的冲突保护：新旧代码映射到相同股票日后，记录不完全一致。未额外打开封存原始文件查具体股票、日期或价格差异，未自行改映射、删行或改价。
+
+只创建了新目录 `events_sealed_001/raw_merged/` 中的输入符号链接；没有生成 `events_sealed.parquet` 或 `events_sealed.json`。失败目录与原始日志保留。
+
+[第 2 步完整输出](data_audit/sealed_preparation_001_20261117/execution/step2_build.md) · [执行命令与状态](data_audit/sealed_preparation_001_20261117/execution/preparation.json)
+
+## 3. 正式评价与 4. 知识探测
+
+**均未启动。** `sealed_eval_001/` 不存在，未拟合封存模型，没有语言模型调用，没有新增代理费用。一次性正式评价没有执行。
+
+## 5. 晋级窗分解诊断已完成
+
+登记稿允许此步骤随时运行，本次在下载期间执行一次；仅使用开发期冻结表和阶段 C 既有缓存，退出码 0，不拟合、不选择，不读取封存期数据。
+
+人工完整特征根模型相对 Alpha158 根模型，逐事件对数损失增益（正为人工特征更好）：
+
+| 年份 | 事件数 | 平均增益 | 标准误 | z |
+|---|---:|---:|---:|---:|
+| 2023 | 8764 | +0.01602325 | 0.00234697 | +6.827 |
+| 2024 | 17503 | +0.00197094 | 0.01374193 | +0.143 |
+| 2025 | 15272 | +0.01422337 | 0.00136717 | +10.403 |
+
+[完整打印结果（含季度、极端交易日与损失分位数）](data_audit/sealed_preparation_001_20261117/execution/step5_promo.md) · [执行记录](data_audit/sealed_preparation_001_20261117/execution/step5_promo.json)
+
+## 完整性
+
+- 前后 9603 个原输入文件 SHA256 一致，冻结表、开发期原始文件、阶段 B/C 原缓存和账本均未改。
+- 使用原冻结表相同的科学 Python 环境，源特征构造与原冻结版本哈希一致。
+- 未读取 2026 年逐笔数据。
+- 第 1、2 步开始 UTC：2026-11-17T09:35:52.600061+00:00；结束 UTC：2026-11-17T09:41:52.091328+00:00；合计 359.5 秒。
+- `development_inputs_before.sha256.json.gz` 与 `development_inputs_after_preparation.sha256.json.gz` 保留输入核验；`environment.json`、原始 stdout/stderr、Markdown 与命令记录保留。
+
+后续需要先处理并登记这次构表冲突，再决定新的构表运行；本次没有继续到第 3 步。
+
+归档说明：[原始输出、执行源码与哈希证据](data_audit/sealed_preparation_001_20261117/README.md)。原始报告按原字节保留；本页仅调整仓库内导航链接。

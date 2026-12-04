@@ -1,0 +1,54 @@
+[
+  {
+    "request": {
+      "secid": "0.302132",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "klt": "101",
+      "fqt": "0",
+      "beg": "20230101",
+      "end": "20231231",
+      "lmt": "1000"
+    },
+    "source": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "rc": 0,
+    "returned_code": "302132",
+    "status": "ok",
+    "rows": 232,
+    "20230106": [
+      {
+        "date": "2023-01-06",
+        "open": "10.69",
+        "close": "10.65",
+        "high": "10.80",
+        "low": "10.62"
+      }
+    ]
+  },
+  {
+    "request": {
+      "secid": "1.603806",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+      "klt": "101",
+      "fqt": "0",
+      "beg": "20230101",
+      "end": "20231231",
+      "lmt": "1000"
+    },
+    "source": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "rc": 0,
+    "returned_code": "603806",
+    "status": "ok",
+    "rows": 242,
+    "20230106": [
+      {
+        "date": "2023-01-06",
+        "open": "70.00",
+        "close": "74.80",
+        "high": "74.80",
+        "low": "70.00"
+      }
+    ]
+  }
+]

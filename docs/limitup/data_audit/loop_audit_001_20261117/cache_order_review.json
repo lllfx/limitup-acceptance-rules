@@ -1,0 +1,797 @@
+{
+  "method": "Read-only grouping of existing valid proposal records by root and sorted canonical expressions; no fits or score recalculation",
+  "phases": {
+    "B": {
+      "unordered_model_groups_with_multiple_orders": 2,
+      "proposal_records_in_these_groups": 6,
+      "groups": [
+        {
+          "root": "R1",
+          "orders": [
+            {
+              "expressions": [
+                "log(float_mv)",
+                "turnover_ratio",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R1_llm_1",
+                  "round": 1,
+                  "index": 4,
+                  "expressions": [
+                    "log(float_mv)",
+                    "turnover_ratio",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.008921807337404627,
+                  "promo_mean": 0.000837673944388755
+                },
+                {
+                  "run": "loop_R1_llm_2",
+                  "round": 1,
+                  "index": 4,
+                  "expressions": [
+                    "log(float_mv)",
+                    "turnover_ratio",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.008921807337404627,
+                  "promo_mean": 0.000837673944388755
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "turnover_ratio",
+                "log(float_mv)",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R1_llm_3",
+                  "round": 1,
+                  "index": 4,
+                  "expressions": [
+                    "turnover_ratio",
+                    "log(float_mv)",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.008921807337404627,
+                  "promo_mean": 0.000837673944388755
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R1",
+          "orders": [
+            {
+              "expressions": [
+                "fd_amount / float_mv",
+                "fd_amount / (amount * 1000)",
+                "log(float_mv)",
+                "turnover_ratio",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R1_llm_1",
+                  "round": 2,
+                  "index": 0,
+                  "expressions": [
+                    "fd_amount / float_mv",
+                    "fd_amount / (amount * 1000)",
+                    "log(float_mv)",
+                    "turnover_ratio",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.001702497912541683,
+                  "promo_mean": -0.00010358486300649524
+                },
+                {
+                  "run": "loop_R1_llm_2",
+                  "round": 2,
+                  "index": 0,
+                  "expressions": [
+                    "fd_amount / float_mv",
+                    "fd_amount / (amount * 1000)",
+                    "log(float_mv)",
+                    "turnover_ratio",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.001702497912541683,
+                  "promo_mean": -0.00010358486300649524
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "fd_amount / float_mv",
+                "fd_amount / (amount * 1000)",
+                "turnover_ratio",
+                "log(float_mv)",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R1_llm_3",
+                  "round": 2,
+                  "index": 0,
+                  "expressions": [
+                    "fd_amount / float_mv",
+                    "fd_amount / (amount * 1000)",
+                    "turnover_ratio",
+                    "log(float_mv)",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.001702497912541683,
+                  "promo_mean": -0.00010358486300649524
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        }
+      ]
+    },
+    "C": {
+      "unordered_model_groups_with_multiple_orders": 8,
+      "proposal_records_in_these_groups": 30,
+      "groups": [
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_0",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_2",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_3",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_4",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_5",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_6",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                },
+                {
+                  "run": "loop_R2_llm_9",
+                  "round": 1,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "rank(streak)",
+                "streak - dmax(streak)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_8",
+                  "round": 1,
+                  "index": 0,
+                  "expressions": [
+                    "rank(streak)",
+                    "streak - dmax(streak)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0008414893432995654,
+                  "promo_mean": 0.0018397608588871335
+                }
+              ]
+            }
+          ],
+          "any_adopted": true,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "54000 - last_secs",
+                "last_secs - first_secs"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_2",
+                  "round": 1,
+                  "index": 3,
+                  "expressions": [
+                    "54000 - last_secs",
+                    "last_secs - first_secs"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00024944829098334017,
+                  "promo_mean": 0.00044411755757115136
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "last_secs - first_secs",
+                "54000 - last_secs"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_0",
+                  "round": 1,
+                  "index": 3,
+                  "expressions": [
+                    "last_secs - first_secs",
+                    "54000 - last_secs"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00024944829098334017,
+                  "promo_mean": 0.00044411755757115136
+                },
+                {
+                  "run": "loop_R2_llm_7",
+                  "round": 1,
+                  "index": 3,
+                  "expressions": [
+                    "last_secs - first_secs",
+                    "54000 - last_secs"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00024944829098334017,
+                  "promo_mean": 0.00044411755757115136
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "log(amount * 1000 + 1) - log_amt20",
+                "zscore(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_0",
+                  "round": 1,
+                  "index": 5,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                },
+                {
+                  "run": "loop_R2_llm_3",
+                  "round": 1,
+                  "index": 5,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                },
+                {
+                  "run": "loop_R2_llm_4",
+                  "round": 1,
+                  "index": 4,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                },
+                {
+                  "run": "loop_R2_llm_5",
+                  "round": 1,
+                  "index": 3,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                },
+                {
+                  "run": "loop_R2_llm_7",
+                  "round": 1,
+                  "index": 5,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                },
+                {
+                  "run": "loop_R2_llm_9",
+                  "round": 1,
+                  "index": 5,
+                  "expressions": [
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "zscore(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "zscore(turnover_ratio)",
+                "log(amount * 1000 + 1) - log_amt20"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_6",
+                  "round": 1,
+                  "index": 5,
+                  "expressions": [
+                    "zscore(turnover_ratio)",
+                    "log(amount * 1000 + 1) - log_amt20"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00034969690593439763,
+                  "promo_mean": 0.000668466473904637
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "mkt_break - mkt_break_prev",
+                "mkt_u / (mkt_u_prev + 1)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_4",
+                  "round": 2,
+                  "index": 3,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "mkt_break - mkt_break_prev",
+                    "mkt_u / (mkt_u_prev + 1)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": -0.000226806291659824,
+                  "promo_mean": -0.0016387562553125702
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "mkt_u / (mkt_u_prev + 1)",
+                "mkt_break - mkt_break_prev"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_2",
+                  "round": 2,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "mkt_u / (mkt_u_prev + 1)",
+                    "mkt_break - mkt_break_prev"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": -0.000226806291659824,
+                  "promo_mean": -0.0016387562553125702
+                },
+                {
+                  "run": "loop_R2_llm_6",
+                  "round": 2,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "mkt_u / (mkt_u_prev + 1)",
+                    "mkt_break - mkt_break_prev"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": -0.000226806291659824,
+                  "promo_mean": -0.0016387562553125702
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "(low >= up_limit * 0.999) * 1",
+                "low / up_limit - 1"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_2",
+                  "round": 2,
+                  "index": 3,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "(low >= up_limit * 0.999) * 1",
+                    "low / up_limit - 1"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": -0.0002656489301836738,
+                  "promo_mean": -0.00046114605917302
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "rank(streak)",
+                "streak - dmax(streak)",
+                "(low >= up_limit*0.999) * 1",
+                "low/up_limit - 1"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_8",
+                  "round": 2,
+                  "index": 3,
+                  "expressions": [
+                    "rank(streak)",
+                    "streak - dmax(streak)",
+                    "(low >= up_limit*0.999) * 1",
+                    "low/up_limit - 1"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": -0.0002656489301836738,
+                  "promo_mean": -0.00046114605917302
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "log(amount * 1000 + 1) - log_amt20",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_6",
+                  "round": 2,
+                  "index": 2,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "log(amount * 1000 + 1) - log_amt20",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 9.085501011530846e-05,
+                  "promo_mean": 7.201966532431443e-05
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "rank(turnover_ratio)",
+                "log(amount * 1000 + 1) - log_amt20"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_2",
+                  "round": 2,
+                  "index": 5,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "rank(turnover_ratio)",
+                    "log(amount * 1000 + 1) - log_amt20"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 9.085501011530846e-05,
+                  "promo_mean": 7.201966532431443e-05
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "rank(streak)",
+                "streak - dmax(streak)",
+                "log(amount*1000+1) - log_amt20",
+                "rank(turnover_ratio)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_8",
+                  "round": 2,
+                  "index": 4,
+                  "expressions": [
+                    "rank(streak)",
+                    "streak - dmax(streak)",
+                    "log(amount*1000+1) - log_amt20",
+                    "rank(turnover_ratio)"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 9.085501011530846e-05,
+                  "promo_mean": 7.201966532431443e-05
+                }
+              ]
+            }
+          ],
+          "any_adopted": true,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "log((mkt_u + 1) / (mkt_u_prev + 1))",
+                "mkt_break - mkt_break_prev"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_3",
+                  "round": 2,
+                  "index": 1,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "log((mkt_u + 1) / (mkt_u_prev + 1))",
+                    "mkt_break - mkt_break_prev"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00024729909627769933,
+                  "promo_mean": -0.0013118786467330515
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "rank(streak)",
+                "streak - dmax(streak)",
+                "log((mkt_u+1)/(mkt_u_prev+1))",
+                "mkt_break - mkt_break_prev"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_8",
+                  "round": 2,
+                  "index": 1,
+                  "expressions": [
+                    "rank(streak)",
+                    "streak - dmax(streak)",
+                    "log((mkt_u+1)/(mkt_u_prev+1))",
+                    "mkt_break - mkt_break_prev"
+                  ],
+                  "adopted": false,
+                  "F_accepted": false,
+                  "search_mean": 0.00024729909627769933,
+                  "promo_mean": -0.0013118786467330515
+                }
+              ]
+            }
+          ],
+          "any_adopted": false,
+          "final_deployed_heads": []
+        },
+        {
+          "root": "R2",
+          "orders": [
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "rank(fd_to_cap)",
+                "rank(fd_amount)",
+                "float_mv / total_mv",
+                "rank(log_float_cap)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_3",
+                  "round": 3,
+                  "index": 0,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "rank(fd_to_cap)",
+                    "rank(fd_amount)",
+                    "float_mv / total_mv",
+                    "rank(log_float_cap)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.00020521907698226486,
+                  "promo_mean": 0.0003225069962823683
+                }
+              ]
+            },
+            {
+              "expressions": [
+                "streak - dmax(streak)",
+                "rank(streak)",
+                "rank(log_float_cap)",
+                "float_mv / total_mv",
+                "rank(fd_to_cap)",
+                "rank(fd_amount)"
+              ],
+              "records": [
+                {
+                  "run": "loop_R2_llm_5",
+                  "round": 3,
+                  "index": 0,
+                  "expressions": [
+                    "streak - dmax(streak)",
+                    "rank(streak)",
+                    "rank(log_float_cap)",
+                    "float_mv / total_mv",
+                    "rank(fd_to_cap)",
+                    "rank(fd_amount)"
+                  ],
+                  "adopted": true,
+                  "F_accepted": false,
+                  "search_mean": 0.0005548059962318929,
+                  "promo_mean": 0.0027692783036198875
+                }
+              ]
+            }
+          ],
+          "any_adopted": true,
+          "final_deployed_heads": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "tick_request_ready.json": "0eefbe0597f6c8903ca6b17b408e975b0d184f877b1580494ce0a577add6254a",
+    "akshare_history_002115.json": "1f48bad3b73599ddb1787a636d08e04dd81a4088d9882e61b3c1c5d7fdb61b8e",
+    "akshare_history_000029.json": "a7eba5f117f02b1a241a6cd45d93fbd23833264115dfbe1b032b20fc689b0909",
+    "tick_request.json": "15e4a4a0dc3f70db7b820217c4952a4be1a5eb70ef912fac0db009422e93435e",
+    "volume_backfill_38.csv": "22c3390668c71f1dd198b71c0daf7f0a09cd3b9147bd9dd7c071337d77220eb4",
+    "backfill_manifest.json": "4ece41f642cb0508ddf0aeffceb40a072cfc710330f9e094e025f7435c9ae796",
+    "provider_and_suspension_checks.json": "bd1df0b5be561a4e45ad05f2b899f91fb8effe1a733bd3968f1caa2b89547689",
+    "no_prior_history_133.csv": "725887a6d3236f19ce40df2906d4f3b8283b2b281d342c2e1c19eac1a50a9c63"
+  },
+  "ready_csv_sha256": "561533d95a6df90fae61f8442092ef8652e43c01cbc2f97af787bc26eccc6aad",
+  "ready_csv_path": "/workspace/public/paper3/limitup_pilot/tick_request_001_backfilled/tick_request_ready.csv",
+  "models_refit": false,
+  "v2_changed": false
+}

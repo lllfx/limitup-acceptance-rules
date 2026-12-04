@@ -1,0 +1,526 @@
+[
+  {
+    "trade_date": "20230103",
+    "ts_code": "000032.SZ",
+    "upper": 221700,
+    "rows": [
+      {
+        "seq": 328006,
+        "time": 92500000,
+        "kind": "X",
+        "order_seq": 322304,
+        "qty": 1000,
+        "aggr": "S",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 200000,
+        "ask1_qty": 43400
+      },
+      {
+        "seq": 11235317,
+        "time": 101547610,
+        "kind": "A",
+        "order_seq": 11235317,
+        "qty": 50000,
+        "aggr": "",
+        "order_rest": 45700,
+        "limit_bid_qty": 45700,
+        "ask1_px": 221700,
+        "ask1_qty": 1623100
+      },
+      {
+        "seq": 11235326,
+        "time": 101547610,
+        "kind": "F",
+        "order_seq": 11235317,
+        "qty": 45700,
+        "aggr": "B",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 221700,
+        "ask1_qty": 1577400
+      },
+      {
+        "seq": 11235331,
+        "time": 101547620,
+        "kind": "A",
+        "order_seq": 11235331,
+        "qty": 500,
+        "aggr": "",
+        "order_rest": 500,
+        "limit_bid_qty": 500,
+        "ask1_px": 221700,
+        "ask1_qty": 1577400
+      },
+      {
+        "seq": 11235332,
+        "time": 101547620,
+        "kind": "F",
+        "order_seq": 11235331,
+        "qty": 500,
+        "aggr": "B",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 221700,
+        "ask1_qty": 1576900
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000409.SZ",
+    "upper": 70500,
+    "rows": [
+      {
+        "seq": 176841,
+        "time": 91602890,
+        "kind": "C",
+        "order_seq": 172928,
+        "qty": 12900,
+        "aggr": "",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 57700,
+        "ask1_qty": 6100
+      },
+      {
+        "seq": 7540719,
+        "time": 95246540,
+        "kind": "A",
+        "order_seq": 7540719,
+        "qty": 1000000,
+        "aggr": "",
+        "order_rest": 643000,
+        "limit_bid_qty": 643000,
+        "ask1_px": 70500,
+        "ask1_qty": 813726
+      },
+      {
+        "seq": 7540774,
+        "time": 95246540,
+        "kind": "F",
+        "order_seq": 7540719,
+        "qty": 20700,
+        "aggr": "B",
+        "order_rest": 622300,
+        "limit_bid_qty": 622300,
+        "ask1_px": 70500,
+        "ask1_qty": 793026
+      },
+      {
+        "seq": 7540775,
+        "time": 95246540,
+        "kind": "F",
+        "order_seq": 7540719,
+        "qty": 5800,
+        "aggr": "B",
+        "order_rest": 616500,
+        "limit_bid_qty": 616500,
+        "ask1_px": 70500,
+        "ask1_qty": 787226
+      },
+      {
+        "seq": 7540776,
+        "time": 95246540,
+        "kind": "F",
+        "order_seq": 7540719,
+        "qty": 1000,
+        "aggr": "B",
+        "order_rest": 615500,
+        "limit_bid_qty": 615500,
+        "ask1_px": 70500,
+        "ask1_qty": 786226
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000420.SZ",
+    "upper": 48700,
+    "rows": [
+      {
+        "seq": 12450388,
+        "time": 102542760,
+        "kind": "A",
+        "order_seq": 12450388,
+        "qty": 860300,
+        "aggr": "",
+        "order_rest": 291300,
+        "limit_bid_qty": 291300,
+        "ask1_px": 48700,
+        "ask1_qty": 4352400
+      },
+      {
+        "seq": 12450517,
+        "time": 102542760,
+        "kind": "F",
+        "order_seq": 12450388,
+        "qty": 700,
+        "aggr": "B",
+        "order_rest": 290600,
+        "limit_bid_qty": 290600,
+        "ask1_px": 48700,
+        "ask1_qty": 4351700
+      },
+      {
+        "seq": 12450518,
+        "time": 102542760,
+        "kind": "F",
+        "order_seq": 12450388,
+        "qty": 22000,
+        "aggr": "B",
+        "order_rest": 268600,
+        "limit_bid_qty": 268600,
+        "ask1_px": 48700,
+        "ask1_qty": 4329700
+      },
+      {
+        "seq": 12450519,
+        "time": 102542760,
+        "kind": "F",
+        "order_seq": 12450388,
+        "qty": 600,
+        "aggr": "B",
+        "order_rest": 268000,
+        "limit_bid_qty": 268000,
+        "ask1_px": 48700,
+        "ask1_qty": 4329100
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000430.SZ",
+    "upper": 98700,
+    "rows": [
+      {
+        "seq": 336636,
+        "time": 92500000,
+        "kind": "X",
+        "order_seq": 333173,
+        "qty": 500,
+        "aggr": "S",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 96000,
+        "ask1_qty": 543848
+      },
+      {
+        "seq": 3088562,
+        "time": 93446350,
+        "kind": "A",
+        "order_seq": 3088562,
+        "qty": 996100,
+        "aggr": "",
+        "order_rest": 990952,
+        "limit_bid_qty": 990952,
+        "ask1_px": 98700,
+        "ask1_qty": 1513100
+      },
+      {
+        "seq": 3088569,
+        "time": 93446350,
+        "kind": "F",
+        "order_seq": 3088562,
+        "qty": 47600,
+        "aggr": "B",
+        "order_rest": 943352,
+        "limit_bid_qty": 943352,
+        "ask1_px": 98700,
+        "ask1_qty": 1465500
+      },
+      {
+        "seq": 3088570,
+        "time": 93446350,
+        "kind": "F",
+        "order_seq": 3088562,
+        "qty": 700,
+        "aggr": "B",
+        "order_rest": 942652,
+        "limit_bid_qty": 942652,
+        "ask1_px": 98700,
+        "ask1_qty": 1464800
+      },
+      {
+        "seq": 3088571,
+        "time": 93446350,
+        "kind": "F",
+        "order_seq": 3088562,
+        "qty": 200,
+        "aggr": "B",
+        "order_rest": 942452,
+        "limit_bid_qty": 942452,
+        "ask1_px": 98700,
+        "ask1_qty": 1464600
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000597.SZ",
+    "upper": 69400,
+    "rows": [
+      {
+        "seq": 322503,
+        "time": 92500000,
+        "kind": "X",
+        "order_seq": 314198,
+        "qty": 100,
+        "aggr": "S",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 63100,
+        "ask1_qty": 66442
+      },
+      {
+        "seq": 6804116,
+        "time": 95241220,
+        "kind": "A",
+        "order_seq": 6804116,
+        "qty": 685400,
+        "aggr": "",
+        "order_rest": 173000,
+        "limit_bid_qty": 173000,
+        "ask1_px": 69400,
+        "ask1_qty": 6135400
+      },
+      {
+        "seq": 6804237,
+        "time": 95241220,
+        "kind": "F",
+        "order_seq": 6804116,
+        "qty": 1000,
+        "aggr": "B",
+        "order_rest": 172000,
+        "limit_bid_qty": 172000,
+        "ask1_px": 69400,
+        "ask1_qty": 6134400
+      },
+      {
+        "seq": 6804238,
+        "time": 95241220,
+        "kind": "F",
+        "order_seq": 6804116,
+        "qty": 4000,
+        "aggr": "B",
+        "order_rest": 168000,
+        "limit_bid_qty": 168000,
+        "ask1_px": 69400,
+        "ask1_qty": 6130400
+      },
+      {
+        "seq": 6804239,
+        "time": 95241220,
+        "kind": "F",
+        "order_seq": 6804116,
+        "qty": 3000,
+        "aggr": "B",
+        "order_rest": 165000,
+        "limit_bid_qty": 165000,
+        "ask1_px": 69400,
+        "ask1_qty": 6127400
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000607.SZ",
+    "upper": 59400,
+    "rows": [
+      {
+        "seq": 330366,
+        "time": 92500000,
+        "kind": "X",
+        "order_seq": 325946,
+        "qty": 3900,
+        "aggr": "S",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 48600,
+        "ask1_qty": 424400
+      },
+      {
+        "seq": 26544624,
+        "time": 142050050,
+        "kind": "A",
+        "order_seq": 26544624,
+        "qty": 980000,
+        "aggr": "",
+        "order_rest": 174813,
+        "limit_bid_qty": 174813,
+        "ask1_px": 59400,
+        "ask1_qty": 5464441
+      },
+      {
+        "seq": 26544797,
+        "time": 142050050,
+        "kind": "F",
+        "order_seq": 26544624,
+        "qty": 100,
+        "aggr": "B",
+        "order_rest": 174713,
+        "limit_bid_qty": 174713,
+        "ask1_px": 59400,
+        "ask1_qty": 5464341
+      },
+      {
+        "seq": 26544798,
+        "time": 142050050,
+        "kind": "F",
+        "order_seq": 26544624,
+        "qty": 100,
+        "aggr": "B",
+        "order_rest": 174613,
+        "limit_bid_qty": 174613,
+        "ask1_px": 59400,
+        "ask1_qty": 5464241
+      },
+      {
+        "seq": 26544799,
+        "time": 142050050,
+        "kind": "F",
+        "order_seq": 26544624,
+        "qty": 100,
+        "aggr": "B",
+        "order_rest": 174513,
+        "limit_bid_qty": 174513,
+        "ask1_px": 59400,
+        "ask1_qty": 5464141
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000665.SZ",
+    "upper": 71900,
+    "rows": [
+      {
+        "seq": 165537,
+        "time": 91649050,
+        "kind": "C",
+        "order_seq": 164219,
+        "qty": 28200,
+        "aggr": "",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 58900,
+        "ask1_qty": 6600
+      },
+      {
+        "seq": 23962236,
+        "time": 141309980,
+        "kind": "A",
+        "order_seq": 23962236,
+        "qty": 12700,
+        "aggr": "",
+        "order_rest": 8970,
+        "limit_bid_qty": 8970,
+        "ask1_px": 71900,
+        "ask1_qty": 6752700
+      },
+      {
+        "seq": 23962240,
+        "time": 141309980,
+        "kind": "F",
+        "order_seq": 23962236,
+        "qty": 200,
+        "aggr": "B",
+        "order_rest": 8770,
+        "limit_bid_qty": 8770,
+        "ask1_px": 71900,
+        "ask1_qty": 6752500
+      },
+      {
+        "seq": 23962241,
+        "time": 141309980,
+        "kind": "F",
+        "order_seq": 23962236,
+        "qty": 3000,
+        "aggr": "B",
+        "order_rest": 5770,
+        "limit_bid_qty": 5770,
+        "ask1_px": 71900,
+        "ask1_qty": 6749500
+      },
+      {
+        "seq": 23962242,
+        "time": 141309980,
+        "kind": "F",
+        "order_seq": 23962236,
+        "qty": 5770,
+        "aggr": "B",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 71900,
+        "ask1_qty": 6743730
+      }
+    ]
+  },
+  {
+    "trade_date": "20230103",
+    "ts_code": "000698.SZ",
+    "upper": 60900,
+    "rows": [
+      {
+        "seq": 339251,
+        "time": 92500000,
+        "kind": "X",
+        "order_seq": 316962,
+        "qty": 700,
+        "aggr": "S",
+        "order_rest": 0,
+        "limit_bid_qty": 0,
+        "ask1_px": 49900,
+        "ask1_qty": 179400
+      },
+      {
+        "seq": 20564740,
+        "time": 131820070,
+        "kind": "A",
+        "order_seq": 20564740,
+        "qty": 1000000,
+        "aggr": "",
+        "order_rest": 285816,
+        "limit_bid_qty": 285816,
+        "ask1_px": 60900,
+        "ask1_qty": 3504500
+      },
+      {
+        "seq": 20564923,
+        "time": 131820070,
+        "kind": "F",
+        "order_seq": 20564740,
+        "qty": 100,
+        "aggr": "B",
+        "order_rest": 285716,
+        "limit_bid_qty": 285716,
+        "ask1_px": 60900,
+        "ask1_qty": 3504400
+      },
+      {
+        "seq": 20564924,
+        "time": 131820070,
+        "kind": "F",
+        "order_seq": 20564740,
+        "qty": 600,
+        "aggr": "B",
+        "order_rest": 285116,
+        "limit_bid_qty": 285116,
+        "ask1_px": 60900,
+        "ask1_qty": 3503800
+      },
+      {
+        "seq": 20564925,
+        "time": 131820070,
+        "kind": "F",
+        "order_seq": 20564740,
+        "qty": 13800,
+        "aggr": "B",
+        "order_rest": 271316,
+        "limit_bid_qty": 271316,
+        "ask1_px": 60900,
+        "ask1_qty": 3490000
+      }
+    ]
+  }
+]

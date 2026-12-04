@@ -1,0 +1,84 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 6,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 42,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 5,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "first_secs",
+  "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+  "log_float_cap_prev",
+  "log_amt20 - log_float_cap_prev",
+  "log(pre_close)",
+  "(up_limit - pre_close) / 0.01",
+  "prev_streak * a_prev_RSV60",
+  "prev_streak * a_prev_ROC60",
+  "(open - pre_close) / (up_limit - pre_close)"
+ ],
+ "spend_usd": 0.306396,
+ "seconds": 839.1855852603912,
+ "sigma0": 0.00010494363074106852,
+ "deployed": {
+  "F": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) / 0.01",
+    "prev_streak * a_prev_RSV60",
+    "prev_streak * a_prev_ROC60",
+    "(open - pre_close) / (up_limit - pre_close)"
+   ],
+   "promo_gain_over_root": 0.005963068965991569
+  },
+  "naive": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) / 0.01",
+    "prev_streak * a_prev_RSV60",
+    "prev_streak * a_prev_ROC60",
+    "(open - pre_close) / (up_limit - pre_close)"
+   ],
+   "promo_gain_over_root": 0.005963068965991569
+  },
+  "ttest": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) / 0.01",
+    "prev_streak * a_prev_RSV60",
+    "prev_streak * a_prev_ROC60",
+    "(open - pre_close) / (up_limit - pre_close)"
+   ],
+   "promo_gain_over_root": 0.005963068965991569
+  },
+  "sign": {
+   "features": [
+    "first_secs",
+    "where(first_secs > 46800, first_secs - 46800 + 7200, first_secs - 34200)",
+    "log_float_cap_prev",
+    "log_amt20 - log_float_cap_prev",
+    "log(pre_close)",
+    "(up_limit - pre_close) / 0.01",
+    "prev_streak * a_prev_RSV60",
+    "prev_streak * a_prev_ROC60",
+    "(open - pre_close) / (up_limit - pre_close)"
+   ],
+   "promo_gain_over_root": 0.005963068965991569
+  }
+ }
+}

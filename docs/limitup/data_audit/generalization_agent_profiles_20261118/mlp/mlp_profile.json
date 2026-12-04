@@ -1,0 +1,41 @@
+[
+  {
+    "year": 2023,
+    "n_train": 43575,
+    "n_test": 8764,
+    "d": 177,
+    "sgd_steps_per_fit": 1720,
+    "bench_setup_seconds": 1.1251714648678899,
+    "matrix_seconds": 0.18757622502744198,
+    "slice_seconds": 0.01729721389710903,
+    "standardization_seconds": 0.45143222995102406,
+    "sharing_seconds": 0.04636382916942239,
+    "fit_seconds": [
+      1.9618066702969372,
+      0.8375478046946228,
+      0.8036797186359763
+    ]
+  },
+  {
+    "year": 2025,
+    "n_train": 69841,
+    "n_test": 15272,
+    "d": 177,
+    "sgd_steps_per_fit": 2740,
+    "bench_setup_seconds": 1.062403113115579,
+    "matrix_seconds": 0.16201317310333252,
+    "slice_seconds": 0.01717525301501155,
+    "standardization_seconds": 0.720999414101243,
+    "sharing_seconds": 0.0804539262317121,
+    "fit_seconds": [
+      1.2577560530044138,
+      1.1942888549529016,
+      1.14654826419428
+    ],
+    "profiled_seconds": 26.13724749814719,
+    "profile_cuda_kernel_events": 567708,
+    "profile_cuda_busy_seconds": 0.849351,
+    "profile_cuda_span_seconds": 1.377143,
+    "profile_cpu_self_seconds": 1.115423
+  }
+]

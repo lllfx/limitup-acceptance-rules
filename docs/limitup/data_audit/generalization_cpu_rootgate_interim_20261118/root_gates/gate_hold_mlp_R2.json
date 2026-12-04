@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "task": "hold",
+ "model": "mlp",
+ "root": "R2",
+ "table_id": "8ae218904117",
+ "table_path": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+ "table_size": 178962661,
+ "table_mtime_ns": 1794757939878477316,
+ "implementation": [
+  "hold",
+  "mlp",
+  {
+   "implementation": "pytorch_cuda_v1",
+   "hidden": [
+    64,
+    32
+   ],
+   "activation": "relu",
+   "epochs": 20,
+   "batch_size": 512,
+   "alpha": 0.001,
+   "learning_rate": 0.001,
+   "optimizer": "Adam",
+   "betas": [
+    0.9,
+    0.999
+   ],
+   "eps": 1e-08,
+   "dtype": "float32",
+   "loss": "BCEWithLogits + alpha/(2*batch_size)*sum(weight**2)",
+   "initialization": "xavier_uniform_weights_and_same_bound_uniform_bias",
+   "shuffle": true,
+   "early_stopping": false,
+   "deterministic_algorithms": true,
+   "allow_tf32": false,
+   "cuda_graph": true
+  }
+ ],
+ "root_model_ids": [
+  "b0e6fc95151beb401e1a",
+  "e8ab387de0d3720f950d",
+  "a77f16419912d4471e11",
+  "e9fdf666e7a22386f5a3",
+  "66a48910a96801f44663",
+  "136bec1d71c9bf86c9d9",
+  "d66d8d4ace219d816f23",
+  "5e34c8b4e45ad2a010f2",
+  "a4a8a0c4a2c9455446a6"
+ ],
+ "smoke": false,
+ "at_utc": "2026-11-18T05:01:54.279715+00:00",
+ "thresholds": {
+  "spread": 0.01,
+  "level": 0.6931471805599453,
+  "tail": 0.001,
+  "repeat": 1e-09
+ },
+ "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+ "root_cache_sha256": {
+  "136bec1d71c9bf86c9d9_2024.npy": "1b403998450367437e6586dfb0ba8014e0e2575b01763a493fda9c53a379e678",
+  "136bec1d71c9bf86c9d9_2025.npy": "7c4193b864e243b22174a2aafb97b9069aad6d60da92288345f9766206c73f24",
+  "5e34c8b4e45ad2a010f2_2024.npy": "d52276ed22d491c67ccad71497cd9f4c0d5c510a24cead157d165f3d2d54c2fa",
+  "5e34c8b4e45ad2a010f2_2025.npy": "9b21289d5865a33b93588e3b744eef8e48898433156a20677d5545a9a31e875f",
+  "66a48910a96801f44663_2024.npy": "d98fa39cb360882f348cb03e0825fc45945dcb87409cc0e9b61c54e3be17ed26",
+  "66a48910a96801f44663_2025.npy": "da780bbc693c1fea84b9c6db58371f93e13b6b0b1c3809f574c9914bd55cd3a3",
+  "a4a8a0c4a2c9455446a6_2024.npy": "cf29fc139660dbed5f1d42de2b8f4d7b2fd6c9d704ebf4279b7d374761632c4f",
+  "a4a8a0c4a2c9455446a6_2025.npy": "ad616d8621fbb14cad113d93eeaeda276c8e8a67687198e97b264b36a18bed62",
+  "a77f16419912d4471e11_2024.npy": "face4f02d32e795d59b37b5c30223bf5738754a523130ed4196b4cef72bb22d9",
+  "a77f16419912d4471e11_2025.npy": "1aeb8707baa207e4ce41d73fcb4819e597b7586a0954d3addbb57f67cd2c5dc4",
+  "b0e6fc95151beb401e1a_2024.npy": "7a0e98d6a0898b974a8a1174042e2249d5ebf1993b8e1b16eb87202d14b7afee",
+  "b0e6fc95151beb401e1a_2025.npy": "04a217f587decc0ba536c80be7cd132a647b1e16ff172ffaedd78d7095cf2a62",
+  "d66d8d4ace219d816f23_2024.npy": "6e25c9872169d2f3a6525e2282be8cccde2aa789229c1bb1a6e71e492d84a4d6",
+  "d66d8d4ace219d816f23_2025.npy": "86b5621409943155dcd7c2d189e3d3ea46dee2ae107e08a5a1b7d43397fa55bb",
+  "e8ab387de0d3720f950d_2024.npy": "f25b9447504e9e6c4c2fe332882dc155a73f6003d36cc65132c4fd2627e0b301",
+  "e8ab387de0d3720f950d_2025.npy": "cb5ecc63e072444240bef22b9206b5437861a85b9e8ea835869ff57904a76eac",
+  "e9fdf666e7a22386f5a3_2024.npy": "b59ef964250191af9a6360e3cdaeb549086384c3f086df42deef0c73815a1a8d",
+  "e9fdf666e7a22386f5a3_2025.npy": "d484da5a07767b5d3d0f9dbc3ab0ffc29c98306c98eb7576858722eed6447623"
+ },
+ "mean_loss_by_year_and_seed_set": {
+  "2024": [
+   0.5548709461718997,
+   0.5529205813440987,
+   0.5528259501708992,
+   0.5533174068775015,
+   0.5587886393248991,
+   0.5533837368190183,
+   0.5552574782035928,
+   0.5503571700826024,
+   0.5509946629239736
+  ],
+  "2025": [
+   0.49373973023637857,
+   0.4935989160012883,
+   0.49304322719774907,
+   0.49490709754213863,
+   0.4954559040932119,
+   0.49571133567719033,
+   0.49409601260219194,
+   0.492792121635364,
+   0.49377369323383574
+  ]
+ },
+ "max_deviation_from_median": {
+  "2024": 0.005471232447397556,
+  "2025": 0.0019376424433545925
+ },
+ "max_share_of_losses_above_5": 0.00028566531451751126,
+ "max_abs_difference_on_refit": 0.0,
+ "checks": {
+  "spread": true,
+  "level": true,
+  "tail": true,
+  "repeat": true
+ },
+ "pass": true
+}

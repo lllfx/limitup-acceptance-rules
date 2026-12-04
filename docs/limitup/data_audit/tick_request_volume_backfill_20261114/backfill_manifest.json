@@ -1,0 +1,26 @@
+{
+  "input_sha256": {
+    "/workspace/public/paper3/data/raw/daily/20191231.csv.gz": "113dbfc73a46c90c765b99323281c8cdee837a09e34072af6620a26178f5dbfc",
+    "/workspace/public/paper3/data/raw/daily/20191218.csv.gz": "c2f06dc2d3766b7862e0b594cbf4e061aa9257c4ae26ffece7041a1ee90973ac",
+    "/workspace/public/paper3/data/raw/daily/20160913.csv.gz": "69c68d9d7e9a23d87070c91e5de10f64cb644bb4de73fc77755840feb6adcbe9"
+  },
+  "request_sha256": "bfb57398d6e9a8f4269e35b9059df9ec0066cc1a985033ca199674461f3d0c46",
+  "audit_summary_sha256": "85c605e65925223eaecbfac49a30446455b28fd9dbc6fbaa797a4eefdbe49d29",
+  "script_sha256": "1f53dc282c17414b9de2d638ff7f9dc79ebcd66807419095bcc852527f1285fd",
+  "output_sha256": {
+    "tick_request_ready.json": "0eefbe0597f6c8903ca6b17b408e975b0d184f877b1580494ce0a577add6254a",
+    "akshare_history_002115.json": "1f48bad3b73599ddb1787a636d08e04dd81a4088d9882e61b3c1c5d7fdb61b8e",
+    "akshare_history_000029.json": "a7eba5f117f02b1a241a6cd45d93fbd23833264115dfbe1b032b20fc689b0909",
+    "tick_request.json": "15e4a4a0dc3f70db7b820217c4952a4be1a5eb70ef912fac0db009422e93435e",
+    "volume_backfill_38.csv": "22c3390668c71f1dd198b71c0daf7f0a09cd3b9147bd9dd7c071337d77220eb4",
+    "tick_request.csv": "25d8baa169bc35f62120af44405f7705e841885c295b15203cd353814812e9b3",
+    "no_prior_history_133.csv": "725887a6d3236f19ce40df2906d4f3b8283b2b281d342c2e1c19eac1a50a9c63",
+    "tick_request_ready.csv": "561533d95a6df90fae61f8442092ef8652e43c01cbc2f97af787bc26eccc6aad"
+  },
+  "raw_modified": false,
+  "frozen_code_modified": false,
+  "only_changed_field": "prev_vol_shares",
+  "changed_rows": 38,
+  "units": "shares; source daily.vol in lots of 100 shares",
+  "semantics": "previous observed stock trading day, matching export groupby.shift; not previous exchange calendar day"
+}

@@ -1,0 +1,1022 @@
+[
+  {
+    "index": 0,
+    "key": "default_seed0_repeat0",
+    "mode": "default",
+    "seed": 0,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:36:53.436601+00:00",
+    "fit_elapsed_seconds": 11.14180068182759,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 1,
+    "key": "default_seed0_repeat1",
+    "mode": "default",
+    "seed": 0,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:37:04.722257+00:00",
+    "fit_elapsed_seconds": 11.115392732899636,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 2,
+    "key": "default_seed0_repeat2",
+    "mode": "default",
+    "seed": 0,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:37:15.984251+00:00",
+    "fit_elapsed_seconds": 6.013827419839799,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 3,
+    "key": "default_seed1_repeat0",
+    "mode": "default",
+    "seed": 1,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:37:22.152128+00:00",
+    "fit_elapsed_seconds": 7.660029439954087,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 4,
+    "key": "default_seed1_repeat1",
+    "mode": "default",
+    "seed": 1,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:37:29.966149+00:00",
+    "fit_elapsed_seconds": 10.203728243941441,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 5,
+    "key": "default_seed1_repeat2",
+    "mode": "default",
+    "seed": 1,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:37:40.336009+00:00",
+    "fit_elapsed_seconds": 10.148871594108641,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 6,
+    "key": "default_seed2_repeat0",
+    "mode": "default",
+    "seed": 2,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:37:50.653131+00:00",
+    "fit_elapsed_seconds": 7.1139708468690515,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 7,
+    "key": "default_seed2_repeat1",
+    "mode": "default",
+    "seed": 2,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:37:57.937505+00:00",
+    "fit_elapsed_seconds": 9.09184445394203,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 8,
+    "key": "default_seed2_repeat2",
+    "mode": "default",
+    "seed": 2,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:38:07.208040+00:00",
+    "fit_elapsed_seconds": 8.84292572317645,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 9,
+    "key": "default_seed3_repeat0",
+    "mode": "default",
+    "seed": 3,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:38:16.232633+00:00",
+    "fit_elapsed_seconds": 13.667788452934474,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 10,
+    "key": "default_seed3_repeat1",
+    "mode": "default",
+    "seed": 3,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:38:30.083670+00:00",
+    "fit_elapsed_seconds": 14.468468830920756,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 11,
+    "key": "default_seed3_repeat2",
+    "mode": "default",
+    "seed": 3,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:38:44.744461+00:00",
+    "fit_elapsed_seconds": 12.591224075993523,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 12,
+    "key": "default_seed4_repeat0",
+    "mode": "default",
+    "seed": 4,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:38:57.536291+00:00",
+    "fit_elapsed_seconds": 12.850325542967767,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  },
+  {
+    "index": 13,
+    "key": "default_seed4_repeat1",
+    "mode": "default",
+    "seed": 4,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:39:10.597709+00:00",
+    "fit_elapsed_seconds": 28.520824818871915,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  },
+  {
+    "index": 14,
+    "key": "default_seed4_repeat2",
+    "mode": "default",
+    "seed": 4,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:39:39.328413+00:00",
+    "fit_elapsed_seconds": 18.571393350837752,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 64,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 128,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  },
+  {
+    "index": 15,
+    "key": "single_seed0_repeat0",
+    "mode": "single",
+    "seed": 0,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:39:58.112080+00:00",
+    "fit_elapsed_seconds": 10.245693710166961,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 16,
+    "key": "single_seed0_repeat1",
+    "mode": "single",
+    "seed": 0,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:40:08.574831+00:00",
+    "fit_elapsed_seconds": 10.337388159008697,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 17,
+    "key": "single_seed0_repeat2",
+    "mode": "single",
+    "seed": 0,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:40:19.137478+00:00",
+    "fit_elapsed_seconds": 10.453170150984079,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+  },
+  {
+    "index": 18,
+    "key": "single_seed1_repeat0",
+    "mode": "single",
+    "seed": 1,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:40:29.822625+00:00",
+    "fit_elapsed_seconds": 10.254817242035642,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 19,
+    "key": "single_seed1_repeat1",
+    "mode": "single",
+    "seed": 1,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:40:40.311441+00:00",
+    "fit_elapsed_seconds": 11.191276201047003,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 20,
+    "key": "single_seed1_repeat2",
+    "mode": "single",
+    "seed": 1,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:40:51.741921+00:00",
+    "fit_elapsed_seconds": 10.233081018086523,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+  },
+  {
+    "index": 21,
+    "key": "single_seed2_repeat0",
+    "mode": "single",
+    "seed": 2,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:41:02.226650+00:00",
+    "fit_elapsed_seconds": 8.070221428060904,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 22,
+    "key": "single_seed2_repeat1",
+    "mode": "single",
+    "seed": 2,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:41:10.555714+00:00",
+    "fit_elapsed_seconds": 8.092442668043077,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 23,
+    "key": "single_seed2_repeat2",
+    "mode": "single",
+    "seed": 2,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:41:18.912196+00:00",
+    "fit_elapsed_seconds": 8.165509333834052,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+  },
+  {
+    "index": 24,
+    "key": "single_seed3_repeat0",
+    "mode": "single",
+    "seed": 3,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:41:27.343787+00:00",
+    "fit_elapsed_seconds": 10.242497829021886,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 25,
+    "key": "single_seed3_repeat1",
+    "mode": "single",
+    "seed": 3,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:41:37.852515+00:00",
+    "fit_elapsed_seconds": 10.050284291151911,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 26,
+    "key": "single_seed3_repeat2",
+    "mode": "single",
+    "seed": 3,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:41:48.179341+00:00",
+    "fit_elapsed_seconds": 10.017324276035652,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+  },
+  {
+    "index": 27,
+    "key": "single_seed4_repeat0",
+    "mode": "single",
+    "seed": 4,
+    "repeat": 0,
+    "started_at_utc": "2026-11-15T11:41:58.478277+00:00",
+    "fit_elapsed_seconds": 9.603988321963698,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  },
+  {
+    "index": 28,
+    "key": "single_seed4_repeat1",
+    "mode": "single",
+    "seed": 4,
+    "repeat": 1,
+    "started_at_utc": "2026-11-15T11:42:08.372233+00:00",
+    "fit_elapsed_seconds": 9.650994159979746,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  },
+  {
+    "index": 29,
+    "key": "single_seed4_repeat2",
+    "mode": "single",
+    "seed": 4,
+    "repeat": 2,
+    "started_at_utc": "2026-11-15T11:42:18.321333+00:00",
+    "fit_elapsed_seconds": 9.957390893017873,
+    "threadpools_during_fit": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libopenblas",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/numpy.libs/libopenblas64_p-r0-742d56dc.3.20.so",
+        "version": "0.3.20",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "prefix": "libgomp",
+        "filepath": "/root/mambaforge/envs/mamba_qlib_26/lib/python3.10/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+        "version": null
+      }
+    ],
+    "input_fingerprints": {
+      "train": "6350d39771af9dc16991372255f538fc5e487d391daeba41bd66d3808cfeaa6f",
+      "test": "39202858fc67f23cd5d85068275c2ef086a2453967ff7c86dbcdc8e00451f73b"
+    },
+    "prediction_sha256": "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+  }
+]

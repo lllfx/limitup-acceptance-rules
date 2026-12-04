@@ -1,0 +1,34 @@
+{
+  "accepted_r4_reproduction": true,
+  "metadata_recovered": true,
+  "all_243_gaps_closed": true,
+  "691_existing_counters_match": true,
+  "recovered_conflicts": [],
+  "original_isolation_keys_unchanged": true,
+  "source_unusable_footer_checks_all_pass": true,
+  "metadata_changed_rows_in_separate_copy": 243,
+  "metadata_changed_cells": 972,
+  "metadata_changed_columns": [
+    "src_dup_order_exact",
+    "src_dup_order_conflict",
+    "src_dup_deal_exact",
+    "src_dup_deal_conflict"
+  ],
+  "raw_tick_columns_read_dates": [
+    "20241008"
+  ],
+  "raw_footer_read_dates": [
+    "20240206",
+    "20240208",
+    "20240228",
+    "20240617",
+    "20241205",
+    "20241206"
+  ],
+  "cpp_executed": false,
+  "models_fitted": false,
+  "market_data_2026_read": false,
+  "original_files_modified": false,
+  "reconciled_days_sha256": "1d0ca1e6ce6664affed2f8ee4a73d30442730a2a7eec0915a70955c0de3a2c77",
+  "review_status": "r4 delivery validated; resume-lost counters recovered separately; no C++ rerun needed"
+}

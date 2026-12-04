@@ -1,0 +1,119 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 9,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 46,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "fd_amount / float_mv",
+  "fd_amount / (amount * 1000)",
+  "limit_times",
+  "rank(limit_times)",
+  "turnover_ratio / dmean(turnover_ratio)",
+  "log(amount) - dmean(log(amount))",
+  "amount * 1000 / float_mv",
+  "open / pre_close - 1",
+  "(high - low) / pre_close",
+  "(last_secs - 34200) * (open_times + 1)",
+  "up_limit / pre_close - 1",
+  "limit_times * (up_limit / pre_close - 1)",
+  "a_ROC5 / (limit_times + 1)",
+  "rank(fd_amount / float_mv)",
+  "rank(first_secs)",
+  "rank(fd_amount / (amount * 1000))"
+ ],
+ "spend_usd": 0.26538399999999995,
+ "seconds": 961.621119260788,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "log(amount) - dmean(log(amount))",
+    "amount * 1000 / float_mv",
+    "open / pre_close - 1",
+    "(high - low) / pre_close",
+    "(last_secs - 34200) * (open_times + 1)",
+    "up_limit / pre_close - 1",
+    "limit_times * (up_limit / pre_close - 1)",
+    "a_ROC5 / (limit_times + 1)",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.014148761890423597
+  },
+  "naive": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "log(amount) - dmean(log(amount))",
+    "amount * 1000 / float_mv",
+    "open / pre_close - 1",
+    "(high - low) / pre_close",
+    "(last_secs - 34200) * (open_times + 1)",
+    "up_limit / pre_close - 1",
+    "limit_times * (up_limit / pre_close - 1)",
+    "a_ROC5 / (limit_times + 1)",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.014148761890423597
+  },
+  "ttest": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "log(amount) - dmean(log(amount))",
+    "amount * 1000 / float_mv",
+    "open / pre_close - 1",
+    "(high - low) / pre_close",
+    "(last_secs - 34200) * (open_times + 1)",
+    "up_limit / pre_close - 1",
+    "limit_times * (up_limit / pre_close - 1)",
+    "a_ROC5 / (limit_times + 1)",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.014148761890423597
+  },
+  "sign": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "turnover_ratio / dmean(turnover_ratio)",
+    "log(amount) - dmean(log(amount))",
+    "amount * 1000 / float_mv",
+    "open / pre_close - 1",
+    "(high - low) / pre_close",
+    "(last_secs - 34200) * (open_times + 1)",
+    "up_limit / pre_close - 1",
+    "limit_times * (up_limit / pre_close - 1)",
+    "a_ROC5 / (limit_times + 1)",
+    "rank(fd_amount / float_mv)",
+    "rank(first_secs)",
+    "rank(fd_amount / (amount * 1000))"
+   ],
+   "promo_gain_over_root": 0.014148761890423597
+  }
+ }
+}

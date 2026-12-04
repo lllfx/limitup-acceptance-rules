@@ -1,0 +1,104 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 7,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 1,
+  "feature is constant on the training events": 1,
+  "invalid expression": 1
+ },
+ "head": [
+  "fd_amount / float_mv",
+  "fd_amount / (amount * 1000)",
+  "limit_times",
+  "rank(limit_times)",
+  "limit_times / dmax(limit_times)",
+  "turnover_ratio",
+  "rank(float_mv)",
+  "zscore(turnover_ratio)",
+  "up_limit / pre_close - 1",
+  "float_mv / total_mv",
+  "first_secs",
+  "open_times",
+  "last_secs - first_secs",
+  "close",
+  "rank(close)",
+  "rank(total_mv)"
+ ],
+ "spend_usd": 0.254476,
+ "seconds": 821.8839359283447,
+ "sigma0": 0.00012653615789129337,
+ "deployed": {
+  "F": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "limit_times / dmax(limit_times)",
+    "turnover_ratio",
+    "rank(float_mv)",
+    "zscore(turnover_ratio)",
+    "up_limit / pre_close - 1",
+    "float_mv / total_mv",
+    "first_secs",
+    "open_times",
+    "last_secs - first_secs",
+    "close",
+    "rank(close)",
+    "rank(total_mv)"
+   ],
+   "promo_gain_over_root": 0.011397103534087039
+  },
+  "naive": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "limit_times / dmax(limit_times)",
+    "turnover_ratio",
+    "rank(float_mv)",
+    "zscore(turnover_ratio)",
+    "up_limit / pre_close - 1",
+    "float_mv / total_mv",
+    "first_secs",
+    "open_times",
+    "last_secs - first_secs",
+    "close",
+    "rank(close)",
+    "rank(total_mv)"
+   ],
+   "promo_gain_over_root": 0.011397103534087039
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "fd_amount / float_mv",
+    "fd_amount / (amount * 1000)",
+    "limit_times",
+    "rank(limit_times)",
+    "limit_times / dmax(limit_times)",
+    "turnover_ratio",
+    "rank(float_mv)",
+    "zscore(turnover_ratio)",
+    "up_limit / pre_close - 1",
+    "float_mv / total_mv",
+    "first_secs",
+    "open_times",
+    "last_secs - first_secs",
+    "close",
+    "rank(close)",
+    "rank(total_mv)"
+   ],
+   "promo_gain_over_root": 0.011397103534087039
+  }
+ }
+}

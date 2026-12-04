@@ -1,0 +1,34 @@
+{
+  "root": "R1",
+  "unique_ordered_models": 790,
+  "aliased_feature_sets": 2,
+  "ordered_models_to_refit": 4,
+  "seed_fits_expected": 60,
+  "refit_expressions": [
+    [
+      "log(float_mv)",
+      "turnover_ratio",
+      "rank(turnover_ratio)"
+    ],
+    [
+      "fd_amount / float_mv",
+      "fd_amount / (amount * 1000)",
+      "log(float_mv)",
+      "turnover_ratio",
+      "rank(turnover_ratio)"
+    ],
+    [
+      "turnover_ratio",
+      "log(float_mv)",
+      "rank(turnover_ratio)"
+    ],
+    [
+      "fd_amount / float_mv",
+      "fd_amount / (amount * 1000)",
+      "turnover_ratio",
+      "log(float_mv)",
+      "rank(turnover_ratio)"
+    ]
+  ],
+  "missing_cache_files": []
+}

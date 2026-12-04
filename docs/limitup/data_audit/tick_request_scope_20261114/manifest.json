@@ -1,0 +1,14 @@
+{
+  "source_commit": "1d5f44a6cc066775685712e2a9762e181522d563",
+  "files": {
+    "boundary_prior_volume_36.csv": "187a6a6821ae691d57def5be0417fe61c73053a69010d7336c1f6f4d5ca81301",
+    "input_sha256.json.gz": "bf8dffd9d01a020ad6708f9a35e4dd757ed70915b37cab3772f6f893c779471b",
+    "missing_prior_volume_135.csv": "0b0b2a1114f20ac71ef97bfb45554452addefd3065930eeddaa40510880d4c87",
+    "outside_10pct_band.csv": "14e207489057fedd11ad022ef6af63586ecccedb93ede04fdfbc785e10c625ea",
+    "summary.json": "85c605e65925223eaecbfac49a30446455b28fd9dbc6fbaa797a4eefdbe49d29"
+  },
+  "validation": "135 row identities; listing-date cross-check; 191 row counts; 58 cent-rounding matches; original request SHA256 unchanged",
+  "raw_modified": false,
+  "v2_modified": false,
+  "model_refit": false
+}

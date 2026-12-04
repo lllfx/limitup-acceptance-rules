@@ -1,0 +1,47 @@
+{
+  "read_only_no_refit": true,
+  "records": [
+    {
+      "year": 2023,
+      "kept_share_reference": 0.387603964908283,
+      "kept_share_observed": 0.387603964908283,
+      "full_level_mean_difference": 0.0,
+      "implied_drop_model_level_mean_differences": {
+        "seal_quality": 0.0,
+        "streak": 0.0,
+        "size": 0.0,
+        "price_history": 0.0,
+        "market": 0.0,
+        "alpha158": 0.0
+      }
+    },
+    {
+      "year": 2024,
+      "kept_share_reference": 0.43699349389339115,
+      "kept_share_observed": 0.43699349389339115,
+      "full_level_mean_difference": 0.0,
+      "implied_drop_model_level_mean_differences": {
+        "seal_quality": 0.0,
+        "streak": 0.0,
+        "size": 0.0,
+        "price_history": 0.0,
+        "market": 0.0,
+        "alpha158": 0.0
+      }
+    },
+    {
+      "year": 2025,
+      "kept_share_reference": 0.30741998693664274,
+      "kept_share_observed": 0.30736773350751145,
+      "full_level_mean_difference": -0.0020405098963328927,
+      "implied_drop_model_level_mean_differences": {
+        "seal_quality": -2.7755575615628914e-17,
+        "streak": -2.7755575615628914e-17,
+        "size": 0.0,
+        "price_history": 0.0,
+        "market": -2.7755575615628914e-17,
+        "alpha158": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "at_utc": "2026-11-18T05:07:18.247287+00:00",
+  "checked": [
+    "hold_mlp/loop_R1_random_6",
+    "hold_mlp/loop_R2_random_6"
+  ],
+  "counts": {
+    "hold_mlp/loop_R1_random_6": 26,
+    "hold_mlp/loop_R2_random_6": 25
+  },
+  "exact": true
+}

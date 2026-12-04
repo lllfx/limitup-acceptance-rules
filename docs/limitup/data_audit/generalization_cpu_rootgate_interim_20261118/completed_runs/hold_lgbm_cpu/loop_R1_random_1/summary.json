@@ -1,0 +1,81 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 1,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 7,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "rank(a_MAX10)-rank(mkt_break_prev)",
+  "zscore(total_mv)",
+  "a_QTLD60/mkt_break",
+  "zscore(last_secs)",
+  "(a_SUMP20-a_KUP)/a_SUMN10",
+  "rank(a_IMXD5)",
+  "rank(a_IMAX60)-rank(close)",
+  "(a_IMXD20-a_ROC10)/a_VMA5",
+  "a_MIN20-limit_times",
+  "(a_BETA60-total_mv)/a_CORD10",
+  "open/dmean(open)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 770.2485685348511,
+ "sigma0": 0.00012653615789129337,
+ "deployed": {
+  "F": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)"
+   ],
+   "promo_gain_over_root": 0.005930904004683922
+  },
+  "naive": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "(a_SUMP20-a_KUP)/a_SUMN10",
+    "rank(a_IMXD5)",
+    "rank(a_IMAX60)-rank(close)"
+   ],
+   "promo_gain_over_root": 0.006782093682867565
+  },
+  "ttest": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "(a_SUMP20-a_KUP)/a_SUMN10",
+    "rank(a_IMXD5)",
+    "rank(a_IMAX60)-rank(close)",
+    "(a_IMXD20-a_ROC10)/a_VMA5"
+   ],
+   "promo_gain_over_root": 0.00674007879066779
+  },
+  "sign": {
+   "features": [
+    "rank(a_MAX10)-rank(mkt_break_prev)",
+    "zscore(total_mv)",
+    "a_QTLD60/mkt_break",
+    "zscore(last_secs)",
+    "(a_SUMP20-a_KUP)/a_SUMN10",
+    "rank(a_IMXD5)",
+    "rank(a_IMAX60)-rank(close)",
+    "(a_IMXD20-a_ROC10)/a_VMA5",
+    "a_MIN20-limit_times",
+    "(a_BETA60-total_mv)/a_CORD10",
+    "open/dmean(open)"
+   ],
+   "promo_gain_over_root": 0.006760390500518401
+  }
+ }
+}

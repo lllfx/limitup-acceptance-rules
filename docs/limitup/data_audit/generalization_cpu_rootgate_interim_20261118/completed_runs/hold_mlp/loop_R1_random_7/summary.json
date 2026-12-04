@@ -1,0 +1,37 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 7,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 40,
+ "rejected": {
+  "feature is identical to an existing base column": 5,
+  "feature is constant on the training events": 3
+ },
+ "head": [
+  "a_KMID2-a_RSV60",
+  "a_RANK60/a_VSUMP30"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 666.3941085338593,
+ "sigma0": 0.0018508415019754313,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  }
+ }
+}

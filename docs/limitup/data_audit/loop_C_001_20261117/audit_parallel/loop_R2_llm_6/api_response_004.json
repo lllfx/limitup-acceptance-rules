@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch82jPrJR6qMs81wCDFzQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [{\"name\": \"mkt_regime_change\", \"rationale\": \"Day-over-day change in market limit-up breadth and break rate captures sentiment momentum that same-day levels miss.\", \"features\": [{\"name\": \"mkt_u_diff\", \"expr\": \"slog(mkt_u - mkt_u_prev)\"}, {\"name\": \"mkt_break_diff\", \"expr\": \"mkt_break - mkt_break_prev\"}]}, {\"name\": \"seal_vs_turnover_rank\", \"rationale\": \"A seal order that is large relative to the day's trading shows strong unfilled demand, so ranking it within the day may predict a follow-through board.\", \"features\": [{\"name\": \"rank_fd_to_amount\", \"expr\": \"rank(fd_to_amount)\"}, {\"name\": \"log_fd_minus_amt\", \"expr\": \"log(fd_amount + 1) - log(amount * 1000 + 1)\"}]}, {\"name\": \"streak_relative_mean\", \"rationale\": \"A stock's streak relative to the average streak and to the number of sealed boards measures its leadership position in the day's speculation.\", \"features\": [{\"name\": \"streak_dmean\", \"expr\": \"streak - dmean(streak)\"}, {\"name\": \"streak_per_mkt\", \"expr\": \"streak / (mkt_u + 1)\"}]}, {\"name\": \"cap_turnover_z\", \"rationale\": \"Turnover in excess of what float size would predict separates heavy speculative churn from quiet seals.\", \"features\": [{\"name\": \"z_cap\", \"expr\": \"zscore(log_float_cap)\"}, {\"name\": \"z_turn_minus_cap\", \"expr\": \"zscore(turnover_ratio) - zscore(log_float_cap)\"}]}, {\"name\": \"seal_time_rank_strength\", \"rationale\": \"An early, clean seal combined with a large seal relative to float signals a strong board, and ranking both within the day adds context.\", \"features\": [{\"name\": \"early_strong\", \"expr\": \"rank(fd_to_cap) - rank(first_secs)\"}, {\"name\": \"clean_seal\", \"expr\": \"where(open_times < 1, 1, 0) * rank(fd_to_cap)\"}]}, {\"name\": \"intraday_shape\", \"rationale\": \"One-word boards (open at the limit) and the depth of the intraday dip separate forced demand from boards bought on weakness.\", \"features\": [{\"name\": \"low_to_limit\", \"expr\": \"low / up_limit\"}, {\"name\": \"open_to_limit\", \"expr\": \"open / up_limit\"}, {\"name\": \"range_rank\", \"expr\": \"rank((high - low) / pre_close)\"}]}, {\"name\": \"first_board_breakout\", \"rationale\": \"For first boards, a breakout to the 60-day high with position near the top of the range matters more than for continuation boards.\", \"features\": [{\"name\": \"first_board_rsv\", \"expr\": \"where(streak <= 1, a_RSV60, -1)\"}, {\"name\": \"close_vs_max60\", \"expr\": \"where(streak <= 1, a_MAX60, -1)\"}]}, {\"name\": \"fd_amount_market_share\", \"rationale\": \"A stock's share of total same-day seal money approximates how much of the market's capital is concentrated in it.\", \"features\": [{\"name\": \"fd_share\", \"expr\": \"fd_amount / (dmean(fd_amount) * (mkt_u + 1))\"}, {\"name\": \"fd_vs_max\", \"expr\": \"log(fd_amount + 1) - log(dmax(fd_amount) + 1)\"}]}]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 4559,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1168,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

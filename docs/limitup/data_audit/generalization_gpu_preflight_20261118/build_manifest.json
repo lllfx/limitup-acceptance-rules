@@ -1,0 +1,24 @@
+{
+  "source": {
+    "package": "lightgbm",
+    "version": "4.6.0",
+    "url": "https://files.pythonhosted.org/packages/68/0b/a2e9f5c5da7ef047cc60cef37f86185088845e8433e54d2e7ed439cce8a3/lightgbm-4.6.0.tar.gz",
+    "sha256": "cb1c59720eb569389c0ba74d14f52351b573af489f230032a1c9f314f8bab7fe"
+  },
+  "library": "/tmp/recap_generalization_opencl_deps/lightgbm/lib/lib_lightgbm.so",
+  "sha256": "4227febfe22c0079f6be3dc4555801b72b002e61403153c4b7a220def1dade47",
+  "compiler": "gcc/g++ 9.3.0",
+  "cmake": "3.28.4",
+  "boost": "1.71",
+  "opencl_loader": "/usr/local/cuda/lib64/libOpenCL.so",
+  "nvidia_driver": "580.178.04",
+  "torch": "2.1.1+cu118",
+  "formal_runs_started": false,
+  "synthetic_gpu_tests": "5 tests passed, including learning and repeatability, CPU preservation, cache separation and graph equivalence",
+  "loop_tests": "expression language, input whitelist and rules: OK",
+  "flags": {
+    "USE_GPU": true,
+    "USE_CUDA": false,
+    "BUILD_CLI": false
+  }
+}

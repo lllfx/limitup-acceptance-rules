@@ -1,0 +1,89 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 6,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is identical to an existing base column": 8,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "a_RSQR20-a_CNTD30",
+  "a_IMXD30/limit_times",
+  "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+  "close",
+  "rank(a_KLOW2)-rank(a_WVMA20)",
+  "rank(a_WVMA60)",
+  "(a_CNTP10-a_MA20)/a_LOW0",
+  "a_VMA5-a_STD30",
+  "turnover_ratio/dmean(turnover_ratio)",
+  "rank(a_VSUMD60)-rank(a_SUMP10)",
+  "rank(a_KMID2)-rank(a_VSTD60)",
+  "a_VMA30/dmean(a_VMA30)",
+  "a_VMA10*vol"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 572.2547686100006,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "a_RSQR20-a_CNTD30",
+    "a_IMXD30/limit_times",
+    "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+    "close",
+    "rank(a_KLOW2)-rank(a_WVMA20)"
+   ],
+   "promo_gain_over_root": 0.003055991051916004
+  },
+  "naive": {
+   "features": [
+    "a_RSQR20-a_CNTD30",
+    "a_IMXD30/limit_times",
+    "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+    "close",
+    "rank(a_KLOW2)-rank(a_WVMA20)",
+    "rank(a_WVMA60)",
+    "(a_CNTP10-a_MA20)/a_LOW0",
+    "a_VMA5-a_STD30",
+    "turnover_ratio/dmean(turnover_ratio)",
+    "rank(a_VSUMD60)-rank(a_SUMP10)",
+    "rank(a_KMID2)-rank(a_VSTD60)",
+    "a_VMA30/dmean(a_VMA30)"
+   ],
+   "promo_gain_over_root": 0.003790972115508649
+  },
+  "ttest": {
+   "features": [
+    "a_RSQR20-a_CNTD30",
+    "a_IMXD30/limit_times",
+    "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+    "close",
+    "rank(a_KLOW2)-rank(a_WVMA20)",
+    "rank(a_WVMA60)",
+    "(a_CNTP10-a_MA20)/a_LOW0"
+   ],
+   "promo_gain_over_root": 0.0033440944430478832
+  },
+  "sign": {
+   "features": [
+    "a_RSQR20-a_CNTD30",
+    "a_IMXD30/limit_times",
+    "(a_VSUMN20-a_VSUMD5)/a_IMIN60",
+    "close",
+    "rank(a_KLOW2)-rank(a_WVMA20)",
+    "rank(a_WVMA60)",
+    "(a_CNTP10-a_MA20)/a_LOW0",
+    "a_VMA5-a_STD30",
+    "turnover_ratio/dmean(turnover_ratio)",
+    "rank(a_VSUMD60)-rank(a_SUMP10)",
+    "rank(a_KMID2)-rank(a_VSTD60)",
+    "a_VMA30/dmean(a_VMA30)",
+    "a_VMA10*vol"
+   ],
+   "promo_gain_over_root": 0.0032384383090061294
+  }
+ }
+}

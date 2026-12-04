@@ -1,0 +1,70 @@
+{
+  "registration_commit": "a126239",
+  "status": "completed_descriptive_transfer_uninterpreted",
+  "started_utc": "2026-11-18T14:51:29.018637+00:00",
+  "controller_pid": 3003474,
+  "steps": [
+    {
+      "name": "audit_hold_mlp",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "audit_loop.py",
+        "--runs",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp/cache",
+        "--ordered-ids",
+        "--task",
+        "hold",
+        "--fit",
+        "mlp",
+        "--refit",
+        "6"
+      ],
+      "cwd": "/tmp/recap_generalization_amendment15_001/experiments/limitup_loop",
+      "started_utc": "2026-11-18T14:51:29.282604+00:00",
+      "stdout": "audit_hold_mlp.log",
+      "stderr": "audit_hold_mlp.stderr.log",
+      "pid": 3003477,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T14:55:50.310641+00:00"
+    },
+    {
+      "name": "transfer_hold_mlp",
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "sealed_eval.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_sealed_003/events_sealed.parquet",
+        "--runs",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/hold_mlp",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/checks_amendment15_001/transfer_cache/hold_mlp",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/generalization_001/checks_amendment15_001/transfer_hold_mlp.json",
+        "--task",
+        "hold",
+        "--fit",
+        "mlp",
+        "--n-jobs",
+        "5"
+      ],
+      "cwd": "/tmp/recap_generalization_amendment15_001/experiments/limitup_loop",
+      "started_utc": "2026-11-18T14:55:50.601329+00:00",
+      "stdout": "transfer_hold_mlp.log",
+      "stderr": "transfer_hold_mlp.stderr.log",
+      "pid": 3004157,
+      "exitcode": 0,
+      "ended_utc": "2026-11-18T15:07:08.802094+00:00"
+    }
+  ],
+  "automatic_retries": 0,
+  "scientific_interpretation": false,
+  "sealed_table_read_authorized": true,
+  "updated_utc": "2026-11-18T15:07:08.804070+00:00",
+  "ended_utc": "2026-11-18T15:07:08.804060+00:00"
+}

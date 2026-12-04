@@ -1,0 +1,22 @@
+{
+  "end": "20261116",
+  "new_raw_files": {
+    "daily": 209,
+    "stk_limit": 209,
+    "limit_list_d": 209,
+    "stock_st": 11
+  },
+  "rows": 140415,
+  "development_rows": 120488,
+  "development_rows_new_on_last_days": 77,
+  "rows_2026": 19850,
+  "days_2026": 208,
+  "last_day": "20261116",
+  "development_identical_to_frozen": true,
+  "alias_conflict_rule": "current",
+  "alias_conflicts_resolved": {
+    "stk_limit": 32
+  },
+  "problems": [],
+  "sha256": "4befd1e22508abf703279d396f05160ff7402f23f5cecf040e728433dc78f25e"
+}

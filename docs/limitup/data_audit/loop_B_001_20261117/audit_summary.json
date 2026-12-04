@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "gate_3_verdict": "通过",
+  "R1_llm_F_runs_moved": 8,
+  "random_F_runs_moved": 6,
+  "API_calls": 60,
+  "stage_B_usd": 2.593528,
+  "stage_A_plus_B_usd": 2.704004,
+  "all_60_prompts_exact_search_only_reconstruction": true,
+  "frozen_summary_matches_audit": true,
+  "fit_groups": 804,
+  "fit_group_seconds_mean": 18.164025040560016,
+  "stage_A_excluded_from_gate": true,
+  "stage_C_started": false,
+  "concurrent_execution_authorized_by_user": true,
+  "source_versions": {
+    "random": "808561d4da1fa46d760572b01738069bd110218b",
+    "llm": "8b1cd9c8b955f5f4d22a0f5435800531a2e60954"
+  },
+  "expected_original_driver_exit_not_experiment_failure": true,
+  "lane_budgets": {
+    "0": {
+      "usd": 1.048384,
+      "calls": 24,
+      "in": 95906,
+      "out": 33238
+    },
+    "4": {
+      "usd": 0.7967040000000001,
+      "calls": 18,
+      "in": 73191,
+      "out": 25197
+    },
+    "7": {
+      "usd": 0.7484399999999999,
+      "calls": 18,
+      "in": 70650,
+      "out": 23292
+    }
+  },
+  "known_improvement_space_R2_reference": "Not computed by the frozen stage driver; this audit adds no fits."
+}

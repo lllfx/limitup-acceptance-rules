@@ -1,0 +1,97 @@
+{
+  "source_commit": "8c03b01bc69330cfe4c980bb08860c97d3adfa86",
+  "registered_amendments": [
+    1,
+    2
+  ],
+  "started_at_utc": "2026-11-17T14:00:27.302151+00:00",
+  "steps": {
+    "step1_build": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/tmp/recap_sealed_8c03b01/experiments/limitup_pilot/freeze_events_sealed.py",
+        "--raw",
+        "/workspace/public/paper3/data/raw",
+        "--raw-2026",
+        "/workspace/public/paper3/data/raw_sealed_2026_to_20261116_001",
+        "--frozen",
+        "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+        "--end",
+        "20261116",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/events_sealed_003",
+        "--alias-conflict",
+        "current"
+      ],
+      "started_at_utc": "2026-11-17T14:00:28.594889+00:00",
+      "pid": 2842134,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T14:04:51.272713+00:00"
+    },
+    "step2_sealed_eval": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/tmp/recap_sealed_8c03b01/experiments/limitup_loop/sealed_eval.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_sealed_003/events_sealed.parquet",
+        "--runs",
+        "/workspace/public/paper3/limitup_pilot/loop_B_001",
+        "/workspace/public/paper3/limitup_pilot/loop_C_001",
+        "--cache",
+        "/workspace/public/paper3/limitup_pilot/sealed_eval_001/cache",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/sealed_eval_001/sealed_eval.json"
+      ],
+      "started_at_utc": "2026-11-17T14:04:51.489473+00:00",
+      "pid": 2842580,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T14:07:43.244006+00:00"
+    },
+    "step3_knowledge_probe": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/workspace/public/paper3/limitup_pilot/sealed_execution_004/probe_transport_wrapper.py",
+        "--table",
+        "/workspace/public/paper3/limitup_pilot/events_sealed_003/events_sealed.parquet",
+        "--out",
+        "/workspace/public/paper3/limitup_pilot/sealed_eval_001/probe.json",
+        "--price-in",
+        "4",
+        "--price-out",
+        "20",
+        "--budget-file",
+        "/workspace/public/paper3/limitup_pilot/sealed_eval_001/probe_budget.json"
+      ],
+      "started_at_utc": "2026-11-17T14:07:43.244854+00:00",
+      "pid": 2844117,
+      "returncode": 0,
+      "finished_at_utc": "2026-11-17T14:08:24.474066+00:00"
+    }
+  },
+  "build_attempt": 3,
+  "end": "20261116",
+  "expected_last_event_date": "20261113",
+  "formal_evaluation_started": true,
+  "knowledge_probe_started": true,
+  "raw": "/workspace/public/paper3/data/raw",
+  "raw_2026": "/workspace/public/paper3/data/raw_sealed_2026_to_20261116_001",
+  "table_directory": "/workspace/public/paper3/limitup_pilot/events_sealed_003",
+  "evaluation_directory": "/workspace/public/paper3/limitup_pilot/sealed_eval_001",
+  "defaults_unchanged": true,
+  "no_2026_tick_data": true,
+  "original_failed_builds_preserved": [
+    "events_sealed_001",
+    "events_sealed_002"
+  ],
+  "formal_evaluation_started_at_utc": "2026-11-17T14:04:51.489304+00:00",
+  "sealed_table_sha256": "4befd1e22508abf703279d396f05160ff7402f23f5cecf040e728433dc78f25e",
+  "complete": true,
+  "original_inputs_unchanged": true,
+  "input_files": 10260,
+  "sealed_table_unchanged": true,
+  "seconds": 478.58308326499537,
+  "finished_at_utc": "2026-11-17T14:08:25.885236+00:00"
+}

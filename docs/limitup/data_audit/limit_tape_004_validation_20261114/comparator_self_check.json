@@ -1,0 +1,15 @@
+{
+  "data": "synthetic only; no C++ replay results",
+  "checks": {
+    "synthetic_consistent_200": true,
+    "wrong_front": true,
+    "wrong_arrival": true,
+    "unprocessed_same_timestamp": true,
+    "wrong_price": true,
+    "wrong_mode": true,
+    "missing_row": true,
+    "duplicate_row": true,
+    "wrong_fill": true,
+    "cli_writes_md_without_console_results": true
+  }
+}

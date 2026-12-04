@@ -1,0 +1,247 @@
+{
+  "audit_passed": true,
+  "verdict": "两种线程模式均未复现；原 2025 年差异仍未解释，不能记为已解决",
+  "default_has_within_seed_differences": false,
+  "single_has_within_seed_differences": false,
+  "within_mode": [
+    {
+      "mode": "default",
+      "seed": 0,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547",
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547",
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+      ]
+    },
+    {
+      "mode": "default",
+      "seed": 1,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e",
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e",
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+      ]
+    },
+    {
+      "mode": "default",
+      "seed": 2,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee",
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee",
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+      ]
+    },
+    {
+      "mode": "default",
+      "seed": 3,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8",
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8",
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+      ]
+    },
+    {
+      "mode": "default",
+      "seed": 4,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592",
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592",
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+      ]
+    },
+    {
+      "mode": "single",
+      "seed": 0,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547",
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547",
+        "6dc25f208465a31b220f083fcf778acaced34ef70f52d5f95797eddb6e032547"
+      ]
+    },
+    {
+      "mode": "single",
+      "seed": 1,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e",
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e",
+        "b2424a6abfd44be244b40087e18944d394ada325b57682f3cba618f7b4f5264e"
+      ]
+    },
+    {
+      "mode": "single",
+      "seed": 2,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee",
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee",
+        "a216936016355cc59d362cca9c2ee2a3e7f0e3dedeccb9cf8aff10379de690ee"
+      ]
+    },
+    {
+      "mode": "single",
+      "seed": 3,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8",
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8",
+        "2491cfe05c5696dbf0b8e8189121bec8af28b0ad647ce2860e41ceb978bc68e8"
+      ]
+    },
+    {
+      "mode": "single",
+      "seed": 4,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips_vs_first": [
+        0,
+        0,
+        0
+      ],
+      "full_prediction_sha256": [
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592",
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592",
+        "6c09d63608115afa756274af30fb8713aaeaafc4ceba25465ee1e4912fd0d592"
+      ]
+    }
+  ],
+  "between_modes": [
+    {
+      "seed": 0,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips": 0
+    },
+    {
+      "seed": 1,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips": 0
+    },
+    {
+      "seed": 2,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips": 0
+    },
+    {
+      "seed": 3,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips": 0
+    },
+    {
+      "seed": 4,
+      "max_abs_diff": 0.0,
+      "events_with_any_diff": 0,
+      "decision_flips": 0
+    }
+  ],
+  "raw_files_identical_to_stage1_sha256": true,
+  "raw_files": 4437,
+  "frozen_outputs_unchanged": [
+    "pilot_c2_001",
+    "decision_c2_001",
+    "decision_c2_002",
+    "pilot_szmain_001",
+    "decision_szmain_001",
+    "decision_szmain_002"
+  ],
+  "same_input_frames_before_all_30_fits": true,
+  "actual_single_thread_pools_verified": true,
+  "diagnostic_reconstructed_summary": {
+    "kept_share": 0.30736773350751145,
+    "sel_level": {
+      "mean": 0.15313118139274448,
+      "se": 0.019698963349793343,
+      "z": 7.773565475177705
+    }
+  },
+  "historical_summary_comparison": [
+    {
+      "reference": "decision_c2_001",
+      "reference_kept_share": 0.30741998693664274,
+      "kept_share_difference": -5.2253429131288165e-05,
+      "net_held_seed_event_count_difference": -4,
+      "sel_level_difference": {
+        "mean": -0.0020405098963328927,
+        "se": -0.00038061299658502176,
+        "z": 0.045728562071478684
+      },
+      "matches_within_1e_12": false
+    },
+    {
+      "reference": "decision_c2_002",
+      "reference_kept_share": 0.30736773350751145,
+      "kept_share_difference": 0.0,
+      "net_held_seed_event_count_difference": 0,
+      "sel_level_difference": {
+        "mean": 0.0,
+        "se": 0.0,
+        "z": 0.0
+      },
+      "matches_within_1e_12": true
+    }
+  ],
+  "limits": "One process and one build_events call. Does not test independent processes or the complete historical call order. Not used to accept a model or revise frozen verdicts."
+}

@@ -1,0 +1,68 @@
+{
+  "at_utc": "2026-11-18T03:52:00.702989+00:00",
+  "epoch": 1794973920.7029994,
+  "authorization": "\u8fd9\u4e2a\u65f6\u95f4\u6211\u53ef\u4ee5\u63a5\u53d7 \u7ee7\u7eed\u8dd1\u5b9e\u9a8c\u5427",
+  "scope": "Resume random-only existing process groups after speed profiling; no code migration",
+  "source_commit": "326e240ffb8ad68ed4c171200f745ae6abfce202",
+  "controller_pid": 2888861,
+  "jobs": [
+    {
+      "run": "hold_lgbm/loop_R1_random_2",
+      "pid": 2888889
+    },
+    {
+      "run": "hold_lgbm/loop_R2_random_2",
+      "pid": 2888890
+    },
+    {
+      "run": "hold_mlp/loop_R2_random_2",
+      "pid": 2890458
+    },
+    {
+      "run": "hold_mlp/loop_R1_random_2",
+      "pid": 2890749
+    },
+    {
+      "run": "seal_hgb/loop_R2_random_5",
+      "pid": 2891560
+    },
+    {
+      "run": "seal_hgb/loop_R1_random_6",
+      "pid": 2892173
+    }
+  ],
+  "allowed_gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "forbidden_gpus": [
+    5,
+    6,
+    7
+  ],
+  "baseline": {
+    "proposals": {
+      "hold_lgbm/R1": 128,
+      "hold_lgbm/R2": 136,
+      "hold_mlp/R1": 112,
+      "hold_mlp/R2": 112,
+      "hold_logit/R1": 480,
+      "hold_logit/R2": 480,
+      "seal_hgb/R1": 288,
+      "seal_hgb/R2": 248
+    },
+    "cache_files": {
+      "hold_lgbm": 674,
+      "hold_mlp": 569,
+      "hold_logit": 2304,
+      "seal_hgb": 1073
+    },
+    "completed_runs": 39
+  },
+  "llm": "unchanged: paused at first-round validity gate",
+  "signals_sent_utc": "2026-11-18T03:52:00.752059+00:00",
+  "observer_pid": 2897793
+}

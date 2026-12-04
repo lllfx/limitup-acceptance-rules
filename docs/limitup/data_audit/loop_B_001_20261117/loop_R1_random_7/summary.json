@@ -1,0 +1,85 @@
+{
+ "root": "R1",
+ "proposer": "random",
+ "run_id": 7,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 40,
+ "rejected": {
+  "feature is identical to an existing base column": 5,
+  "feature is constant on the training events": 3
+ },
+ "head": [
+  "rank(last_secs)-rank(a_QTLU30)",
+  "a_VSUMN20/dmean(a_VSUMN20)",
+  "a_QTLU20/dmean(a_QTLU20)",
+  "zscore(a_VSUMN20)",
+  "a_RESI10/limit_times",
+  "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+  "(a_VSTD5-a_VSUMN20)/float_mv",
+  "a_RSV5*a_VSUMP60",
+  "a_CNTN60/dmean(a_CNTN60)",
+  "where(a_SUMN20>dmean(a_SUMN20),a_CNTD10,0)",
+  "zscore(a_BETA10)",
+  "where(a_QTLU10>dmean(a_QTLU10),total_mv,0)",
+  "a_CNTN20/dmean(a_CNTN20)",
+  "where(a_CNTN30>dmean(a_CNTN30),a_SUMP60,0)",
+  "rank(a_QTLU5)-rank(up_limit)",
+  "where(a_SUMP20>dmean(a_SUMP20),total_mv,0)",
+  "a_MA20-a_RESI30"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 604.0949213504791,
+ "sigma0": 0.000282174117666461,
+ "deployed": {
+  "F": {
+   "features": [
+    "rank(last_secs)-rank(a_QTLU30)",
+    "a_VSUMN20/dmean(a_VSUMN20)"
+   ],
+   "promo_gain_over_root": 0.004192737399510485
+  },
+  "naive": {
+   "features": [
+    "rank(last_secs)-rank(a_QTLU30)",
+    "a_VSUMN20/dmean(a_VSUMN20)",
+    "a_QTLU20/dmean(a_QTLU20)",
+    "zscore(a_VSUMN20)",
+    "a_RESI10/limit_times",
+    "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+    "(a_VSTD5-a_VSUMN20)/float_mv",
+    "a_RSV5*a_VSUMP60",
+    "a_CNTN60/dmean(a_CNTN60)",
+    "where(a_SUMN20>dmean(a_SUMN20),a_CNTD10,0)",
+    "zscore(a_BETA10)",
+    "where(a_QTLU10>dmean(a_QTLU10),total_mv,0)",
+    "a_CNTN20/dmean(a_CNTN20)",
+    "where(a_CNTN30>dmean(a_CNTN30),a_SUMP60,0)",
+    "rank(a_QTLU5)-rank(up_limit)",
+    "where(a_SUMP20>dmean(a_SUMP20),total_mv,0)",
+    "a_MA20-a_RESI30"
+   ],
+   "promo_gain_over_root": 0.006445307520174194
+  },
+  "ttest": {
+   "features": [
+    "rank(last_secs)-rank(a_QTLU30)",
+    "a_VSUMN20/dmean(a_VSUMN20)"
+   ],
+   "promo_gain_over_root": 0.004192737399510485
+  },
+  "sign": {
+   "features": [
+    "rank(last_secs)-rank(a_QTLU30)",
+    "a_VSUMN20/dmean(a_VSUMN20)",
+    "a_QTLU20/dmean(a_QTLU20)",
+    "zscore(a_VSUMN20)",
+    "a_RESI10/limit_times",
+    "where(a_CORR30>dmean(a_CORR30),a_VMA20,0)",
+    "(a_VSTD5-a_VSUMN20)/float_mv",
+    "a_RSV5*a_VSUMP60"
+   ],
+   "promo_gain_over_root": 0.005606151367562231
+  }
+ }
+}

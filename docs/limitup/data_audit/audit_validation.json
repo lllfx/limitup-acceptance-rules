@@ -1,0 +1,7 @@
+{
+  "all_primary_keys_unique": true,
+  "all_annual_counts_match_csv": true,
+  "2023_exactly_reproduces_all_977_rows": true,
+  "2023_input_hashes_unchanged": true,
+  "independent_example_price_agrees": true
+}

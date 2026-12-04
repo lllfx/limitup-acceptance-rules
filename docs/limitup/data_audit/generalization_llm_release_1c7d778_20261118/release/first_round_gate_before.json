@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "first_run": "/workspace/public/paper3/limitup_pilot/generalization_001/hold_logit/loop_R1_llm_0",
+  "required_returned": 8,
+  "required_valid": 8,
+  "at_utc": "2026-11-18T01:45:50.035121+00:00",
+  "result": {
+    "passed": false,
+    "returned": 8,
+    "valid": 7,
+    "meta": {
+      "model": "claude-opus-5-5",
+      "input_tokens": 2290,
+      "output_tokens": 1051,
+      "usd": 0.03018,
+      "stop_reason": "end_turn",
+      "prompt_chars": 2553
+    },
+    "rejections": [
+      "feature is constant on the training events"
+    ],
+    "checked": "interface/model/proposal validity only; no gain used"
+  },
+  "checked_utc": "2026-11-18T01:47:30.516094+00:00",
+  "reason": "Execution error; see controller status"
+}

@@ -1,0 +1,715 @@
+{
+  "archived_utc": "2026-11-18T00:33:00.221156+00:00",
+  "formal_output_root": "/workspace/public/paper3/limitup_pilot/known_truth_002",
+  "frozen_fitting_commit": "c3c8526a8a2134c27190f858c9df9334eebdc15e",
+  "A1_commit": "045ecc3e81ec9e759fa72b64388551cc04b4be7f",
+  "manuscript_changed": false,
+  "validation": "All final summary counts and means matched saved completed records; original audit exit 1 retained, compatible level 1/2 audit exit 0; no additional refits.",
+  "sources": [
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/REPORT.md",
+      "length": 4786,
+      "sha256": "f521727272f6a01c1e2ee5bac5ef223d9b5dfaac2ab7b31ddece8fab00900c83"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/PROGRESS.md",
+      "length": 428,
+      "sha256": "31d04a8cb5c297196ba2d04aea5b925806785c4e9fff2036c46614906bf40beb"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/progress.json",
+      "length": 5966,
+      "sha256": "0646ab3bf8afd34941de1636aa839cefec6bcf0384a78816c765fd93aee0de4f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/status.json",
+      "length": 12412,
+      "sha256": "8685ed2cae31ad1b84cd896529086990f43ab7f7b6637abb74d6d4c4b471b9ac"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/manifest.json",
+      "length": 4633,
+      "sha256": "a22328a5b3bf057bb65cf15d1d9c112b129436c50d1ce2e40628b084ceba71f0"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calibration_summary.md",
+      "length": 21547,
+      "sha256": "6b427d60f45c7a68b9d5fba7c0f756b8edf4950a2f5a9ebea1350f8f6ddad3ca"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calibration_summary.json",
+      "length": 24435,
+      "sha256": "bd5c04d5be94e05ce5c4ab38accb3f98ec9699c49804488470ad1da5a8d46033"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/planted_summary.md",
+      "length": 7038,
+      "sha256": "b5f4348ca009b629eb16abecbe7776923d368555b92a906670fd95a093cc9d6a"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/planted_summary.json",
+      "length": 5843,
+      "sha256": "e44f16a8834d7e8511fc7153ba5f812e25716304561f7e063c60ac2f8dc8ed73"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/audit_original.md",
+      "length": 5121,
+      "sha256": "82f81395c7e8693965f0f72159f8f26139890e282a75d317625c256cb7bf5e6d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/audit_compatible.md",
+      "length": 3899,
+      "sha256": "35840096f457c25503f33fb9436b30fe33c077abb5fca44c03831b5a0608d8bf"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/observer_status.json",
+      "length": 141,
+      "sha256": "2ba489a956cd1e34186e4ac7d046dfc9fa74caaaa8c9a1492aec32925aa76460"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/seed_pairs.md",
+      "length": 990,
+      "sha256": "81a0fa60976cad3d46c6c805b8ac1055b016d52a7710b172369cfd612c3cd0cf"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/seed_pairs.json",
+      "length": 853,
+      "sha256": "bd990ef0bf4285573c079e6383991e67730fc58e3e110c75bd6a8dbe293fd6e7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/seed_pairs_execution.json",
+      "length": 908,
+      "sha256": "6b782f75ce0ddf9e3c8f2d87478caa2449b994125d120593f61cca70e149d72a"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/scheduling_preservation_check.json",
+      "length": 93,
+      "sha256": "7c4e9245b109613ec02a9269b537914c7c2ed2e0545192b14811c6f6f42f2635"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/reschedule_controller.md",
+      "length": 3620,
+      "sha256": "4268cb5fc6aecb41085d6daad06d21a8f4148b733b0469eb8f8218422520b7b4"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calib_R1/edits.jsonl",
+      "length": 409240,
+      "sha256": "f3ea4ffdcfbe61e8228d7478af2e7bf293a5585c337acc8226b36a7d7510507f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calib_R1/meta.json",
+      "length": 156,
+      "sha256": "269cb7a7d79b28512a65b5f7645a327ca1d22a6aa16cf346976c5f5699a10b88"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_0/summary.json",
+      "length": 549,
+      "sha256": "1bcb4e0cd01f8729ff86d512b1a5496616379f8af0b1ffaa0f575bb9b51185d6"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_0/ledger.jsonl",
+      "length": 60108,
+      "sha256": "d12c27753fac7f5faa2b7f14f2973166cfa055c91aff3a8fc9d9790bbba37ca2"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_1/summary.json",
+      "length": 580,
+      "sha256": "8a295f008a7bc3d1132e1f4dc2e3ddd2e3e74cb06373ef0cb8d7dc997aba0ea3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_1/ledger.jsonl",
+      "length": 62116,
+      "sha256": "5f2c95acd7c9f725e94eecc64573a853894aad73f8ead0b0476276911e6878dd"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_2/summary.json",
+      "length": 542,
+      "sha256": "ddb7b891f7e49a95454d0c7d2f6956a2d14991c23122104dce149804edf9d2b9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_2/ledger.jsonl",
+      "length": 62900,
+      "sha256": "7f68dbafc74250d2d371e53419db433b629545655b9b64089949af92697a475d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_3/summary.json",
+      "length": 580,
+      "sha256": "1e280a8c1482521d96461b776b429c030b8e9987bf8c4ac6fd8338684363612c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_3/ledger.jsonl",
+      "length": 62626,
+      "sha256": "b027680feb65bda808b27832ac14aef40c096459f2ca6b7bd571f27a9cb6604f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_4/summary.json",
+      "length": 552,
+      "sha256": "950a8dde9d573d156ea96d5a29512e5cdaee08bf77de88f9fc6d8028cb9bb7cc"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_4/ledger.jsonl",
+      "length": 61044,
+      "sha256": "1bf8fce0b37a711f6d695816e234959d5389077fd8561b41674b3c765781f9b9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_5/summary.json",
+      "length": 514,
+      "sha256": "e18ffe347123b6c839df1e18c102b04044f5430dccd258a34fb02aae09b29a63"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_5/ledger.jsonl",
+      "length": 61189,
+      "sha256": "dc9b6dee0964ecd494e4d0e223dbf22d5339ed98af8c9be9e506b44151e64f61"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_6/summary.json",
+      "length": 528,
+      "sha256": "bd93d0c1f132a6b6c9c3b5aabfecbe82a3be99b2c2bff3229e67cb77167b6526"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_6/ledger.jsonl",
+      "length": 62065,
+      "sha256": "46491c57a188e6b76ebe5df01edbcd3dd12eecc56e0eed9849c7995018d6db51"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_7/summary.json",
+      "length": 582,
+      "sha256": "48bd16613b8daf5c7744a5995088c2aecb3f72c42961042b0172361f8b6888e7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_7/ledger.jsonl",
+      "length": 61999,
+      "sha256": "006f00bf8e106b2046b5b87254e795b67aca5d79696428720382e762ce663b11"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_8/summary.json",
+      "length": 527,
+      "sha256": "d8dc7adb04e5617009d691bb49c4fde1a27937a335cba74b802a3046ad13d21d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_8/ledger.jsonl",
+      "length": 61941,
+      "sha256": "e4b82c3c1b98f545e99c493ebfd0e08faba573263fd78c84cdbdde6fab13993b"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_9/summary.json",
+      "length": 566,
+      "sha256": "35541ba98b43846e3378c2cab1f8e2b038e9406dbd51034105b91a6d193a582b"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted00_9/ledger.jsonl",
+      "length": 62048,
+      "sha256": "506e7286726e852ee115eedfa00b2787c3fec9562e79ab9c5f0e962d9926f73d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_0/summary.json",
+      "length": 778,
+      "sha256": "c0906cf214a3bd03454e30ce076c22a5d570e94db4630733d05d01196aff5579"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_0/ledger.jsonl",
+      "length": 63670,
+      "sha256": "d578620bcd76cf8d1810b14bfcb9fc74a03f6a4c0ea444b17bca3a6575356842"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_1/summary.json",
+      "length": 1072,
+      "sha256": "4aa7468c5e0ba6aa53ee94c8bbff363b04475c8a97d087f9c30dfe62e92ca356"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_1/ledger.jsonl",
+      "length": 66814,
+      "sha256": "f5cd9f93833d78f4e7719b8ff2b6b4dd32dae6bef605fd55fbfcb76ed2e3d99c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_2/summary.json",
+      "length": 1066,
+      "sha256": "2693e5e0fabbd256bd0d584e459a19b6d1e4cfd9c9d0d3866202f327f115073b"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_2/ledger.jsonl",
+      "length": 66785,
+      "sha256": "8c3b1c94aef8cdc8c04162df1ed3a0cc4472c4aeabfb2d6db8128329baace9b9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_3/summary.json",
+      "length": 905,
+      "sha256": "4f74d9946755c3c5dceeda32f671a58a1e9f186a9ea144eec6a72b9c4e1a9a16"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_3/ledger.jsonl",
+      "length": 66389,
+      "sha256": "b09db2f6371861edee12bef4f05fb96c9da607d1b0050209c40b3baa4af766bc"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_4/summary.json",
+      "length": 1102,
+      "sha256": "d27c6debdf790ee325c4135027c80b1863bd8491bce6ecfbb4784bd1d14893c6"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_4/ledger.jsonl",
+      "length": 66476,
+      "sha256": "e1aa6677649cc3d1afa868fcc0888a9e51b08576887fbfb557eb9a736cd66429"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_5/summary.json",
+      "length": 1088,
+      "sha256": "6ab48453980fd8d652e6d034fc5785551c4068d88371e41eb1cdc31f92d765df"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_5/ledger.jsonl",
+      "length": 66501,
+      "sha256": "63d47a2c78c9c9437f5f07fa8edb85c12f149265ed2ca270e21dc47f6606b9c8"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_6/summary.json",
+      "length": 971,
+      "sha256": "b2095e1dada266960fd15a7b403709bd41f602f65430f8b74d13dd74d1459de1"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_6/ledger.jsonl",
+      "length": 66479,
+      "sha256": "d4b7e1aec2160f203190591bcc09fbc1ffe4a832372f24fa6ede3c345ac88587"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_7/summary.json",
+      "length": 908,
+      "sha256": "5ae41eb5150ae3fac084b615fabbabd9499cd8073af0b49d8bddcbb78de8c5b3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_7/ledger.jsonl",
+      "length": 64599,
+      "sha256": "2ad0252c8c94a0629a990d83e6e6c22b217a3d417b9bf523265df0550f49c04c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_8/summary.json",
+      "length": 1056,
+      "sha256": "58ad1b0d60a7611dcf70b75772996c2664abc7ae2cba46e8f0701310bd6e89f3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_8/ledger.jsonl",
+      "length": 66374,
+      "sha256": "828718cf361a85bb4fafc2dbbd3f981fe72a053c8e964b910d27e1e660f5c281"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_9/summary.json",
+      "length": 846,
+      "sha256": "77c143174c88a32511f48b16fafb6e2a471fb2c8651d2fa892c7ca0d301543e2"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted10_9/ledger.jsonl",
+      "length": 65401,
+      "sha256": "54ba29bc99291360c728d73e801fe5aeb8659f5245ecfb6682e096d7483466f3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_0/summary.json",
+      "length": 1047,
+      "sha256": "d5e05bb5b8645070d80e3b034f45334499dab5be108c70555091444d7b42af76"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_0/ledger.jsonl",
+      "length": 65968,
+      "sha256": "7cc689cca1c177b31604a8c7c79232cc3867f992261f2be99bba72efbbd54172"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_1/summary.json",
+      "length": 1108,
+      "sha256": "c4ea0c46c9ca84e1aa1118031a681f84f0b7c64cd30425178ed4066a125a24c7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_1/ledger.jsonl",
+      "length": 66939,
+      "sha256": "f07149cdf498a59b986e50155479e4d47c7146553f6b6d0eeb1675f28142cee3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_2/summary.json",
+      "length": 1107,
+      "sha256": "8338c147210c2fba4c53a65a55570e42c70b8806e9306e32d9587b395b256c06"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_2/ledger.jsonl",
+      "length": 66633,
+      "sha256": "a1002098f9022455202831d93cdd99c3de42cb5855facffe17897d3073e1240f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_3/summary.json",
+      "length": 1108,
+      "sha256": "3673855c04a94de7869cc811bb666d9c621e23eff8041cbe02ebef3b77916453"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_3/ledger.jsonl",
+      "length": 66750,
+      "sha256": "da0f680216b682aba6e094f31292841bce2de5ccc50d3ee266ce8065259f7be5"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_4/summary.json",
+      "length": 1102,
+      "sha256": "e7149bd04ec8dbb2e24b4e6a534ff792e9669ef1534e7bc8d2dd823df36737fd"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_4/ledger.jsonl",
+      "length": 66618,
+      "sha256": "9fc58df5e06a79a8f78e5aa4e5023e114a83ccefcfc6496b51bac44129c23f9b"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_5/summary.json",
+      "length": 1102,
+      "sha256": "24a48595a5c22552ded8c8c846e3ade0bcf8a8a815e0dc1dd98aaf43d80a69f8"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_5/ledger.jsonl",
+      "length": 66775,
+      "sha256": "4d3fa2433ead15b81403dc8a5e1dbc246a6f9786a57d311cb36f790b81268944"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_6/summary.json",
+      "length": 1108,
+      "sha256": "474548961e63df0c4dc3e95b58da1f0cc379b090ecfb2540a0eab508489512f8"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_6/ledger.jsonl",
+      "length": 66667,
+      "sha256": "3c9a1381c1e35faa47ab1a14902d1d3bc64025ac3308a3965ae0dec34dcecc51"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_7/summary.json",
+      "length": 1104,
+      "sha256": "611bb3ed300242761d5a0b067bd364c88c0a15b83f4beb5df2d7dedfc9d990f7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_7/ledger.jsonl",
+      "length": 66739,
+      "sha256": "1b1563eb74d4d926a92bda1d32264fc0e87cac1fc9c0b304784d7dfb17a7446a"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_8/summary.json",
+      "length": 1108,
+      "sha256": "07fc105814002c7382e0a3ceb03a0f1bab6242c2315f863c857e5bc48dbc40cd"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_8/ledger.jsonl",
+      "length": 66665,
+      "sha256": "646e1847919949566a306d2b6e0c1d9ab4124ac9f8313368939469f1e26f1ae1"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_9/summary.json",
+      "length": 1104,
+      "sha256": "2f6b1267acb134f84305a7c7ea72902273663fb5ccefe385e196b9a73984688a"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R1_planted20_9/ledger.jsonl",
+      "length": 66797,
+      "sha256": "a2eae41100d25ba61e13e6ceca5d2136f6bea9a1ed1bccce315356d5b1b9ba4f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calib_R2/edits.jsonl",
+      "length": 407502,
+      "sha256": "56625a59c4d5790f8724a95efa7da5b6cbd475535e95b948f09cfb69090ac7eb"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/calib_R2/meta.json",
+      "length": 156,
+      "sha256": "5a17c700d2d3ab60f1535a0c674af035194a652d30cb44bfa332c81f499a3709"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_0/summary.json",
+      "length": 598,
+      "sha256": "d5e69b6335b2c1f8f5fc15a340ed752817b4d10c66967f0572c512a913f1c38d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_0/ledger.jsonl",
+      "length": 63140,
+      "sha256": "66d7546c4bf9e484b6feb5fd329240d5e0171b0f2fb7657cd86cc0c1a1ef8b4d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_1/summary.json",
+      "length": 596,
+      "sha256": "5c1440a1d928e11b5fb2f8c8e6b80e8c0c6e210df0c02e02df9784b58e35a9c1"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_1/ledger.jsonl",
+      "length": 62867,
+      "sha256": "435907b4088819b9f8a66e0a53bc735f293f0be7c9eee403b7610eea133f0135"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_2/summary.json",
+      "length": 636,
+      "sha256": "c896bee7a1637a3f576a93491357e44d0b67e237a2832d73376ee11750ec5be9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_2/ledger.jsonl",
+      "length": 65558,
+      "sha256": "0b2d488875b277f3c5887e2c03e5b743ce3414d8d8bc6d999aa21fbb3f0679f8"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_3/summary.json",
+      "length": 563,
+      "sha256": "b8e24444eaa946783696ae961ada2af4f42939160017bd8cf15e3069b1574c70"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_3/ledger.jsonl",
+      "length": 61889,
+      "sha256": "fe9102fe6468b3e5fe5d4d5c309d082e3382c03f4de67f49a06361811fd6f706"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_4/summary.json",
+      "length": 551,
+      "sha256": "6fafa74797f775757272669274d0da662edab3091f6459429e1ffb4d167da60a"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_4/ledger.jsonl",
+      "length": 60873,
+      "sha256": "0b4f7d398e4a6e7568ce67495aef5f4f2474621dd33fe21d1b4cdbc9180f621d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_5/summary.json",
+      "length": 564,
+      "sha256": "63d1140bf734ce80f6d17c57d41fed7c9d1fb996c58c86c862c2453d14926799"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_5/ledger.jsonl",
+      "length": 61983,
+      "sha256": "31e004a65a70ded546a9f8ca7840b30cc5f342691d961695ccdd89fe9b5c9a21"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_6/summary.json",
+      "length": 580,
+      "sha256": "0c397753bcc9ae7da1594563c69a9753b42c881ff10b641262b59c68a3ae3876"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_6/ledger.jsonl",
+      "length": 61769,
+      "sha256": "db1e7c9ef78b19533b2c632e04fceb3403209d6781c017fd07b409b4490d2b8d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_7/summary.json",
+      "length": 580,
+      "sha256": "45c72866bbe51e07d242d2cf875e9b65c80afbec18f14e552cc8aa49a688571d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_7/ledger.jsonl",
+      "length": 62080,
+      "sha256": "0150aa7db5b51e3dc8506489fe7682e072ddce9bca5e4aed660fe657613131f0"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_8/summary.json",
+      "length": 596,
+      "sha256": "378386122ac8db591a11450e6773007a9bb7d8a5182c8d290a77a804f92952d9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_8/ledger.jsonl",
+      "length": 62790,
+      "sha256": "d8b12b57b23ddbdf4ef8bffe917e0e0cdc7c5267ec7347b10661ef6ec07be18e"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_9/summary.json",
+      "length": 551,
+      "sha256": "ad69374ed4caaa4083938d99339079412d8e06acea4d6cb61c90e16b1ddc79b0"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted00_9/ledger.jsonl",
+      "length": 60985,
+      "sha256": "dce4cd6549b7ee71a4b1e6f89b87357cd184b8dc36e682565d2f390f367fb4a7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_0/summary.json",
+      "length": 910,
+      "sha256": "c070dc2de095d8d9d1f6e6dafc7d7edafdd69f147ff4c05fdf0d4b75d02a77a9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_0/ledger.jsonl",
+      "length": 65657,
+      "sha256": "7227f68755d4ef24b84d3090a0fd3981aaa45f5715c6c62f92eccdec857c2fd2"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_1/summary.json",
+      "length": 1052,
+      "sha256": "c4637471e32bb4b707534b5b167eff1da86f403daaf99d334a174192b2318374"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_1/ledger.jsonl",
+      "length": 66672,
+      "sha256": "67a2d79be45c892fae0c4501eabcb9468ed63773d2d57ccc14f77a1c83ead81c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_2/summary.json",
+      "length": 938,
+      "sha256": "ff3771832ce3a9042ea51103d05e436feeba0e6372489ed642ea42e6cb29e3cc"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_2/ledger.jsonl",
+      "length": 65931,
+      "sha256": "f959ffeac4c27f882a4157d44af00b777df3e9c3b5725b90970bc0e9a1e58315"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_3/summary.json",
+      "length": 873,
+      "sha256": "a9fbf0063662747298e0ce2dce84a0dca91aa604887cdfbb786d7ebf7339fbac"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_3/ledger.jsonl",
+      "length": 65042,
+      "sha256": "312ed0d8d09773037c801e6a0f29af2826513837771ed44564fb10af2b3a639d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_4/summary.json",
+      "length": 970,
+      "sha256": "8a152a9197186186a07694b93a4e931129df4de2138aafcd776f4023c50deb68"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_4/ledger.jsonl",
+      "length": 66369,
+      "sha256": "a07dc05fee7d065a8092db1c7d29c92f829e2244d8d5a8aa4e9d504e81dada57"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_5/summary.json",
+      "length": 1102,
+      "sha256": "8d45a2cdbf02a540cf66ff4a4237c9fbe7b943165214f844ecf5a8bbb3516b2d"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_5/ledger.jsonl",
+      "length": 66486,
+      "sha256": "2f0ab214f30f580f3308885fe6eb5833b7a1aa09ed96d267d18dd3c5f7d6e190"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_6/summary.json",
+      "length": 843,
+      "sha256": "d32659655d506746cade798b16ec5defccfc93bdddb61b8b8f669516185dd78f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_6/ledger.jsonl",
+      "length": 63732,
+      "sha256": "7abdc7a852836533d98cd4a6165e67b345e5a7e365916c890cfdc2f4b2ba07c6"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_7/summary.json",
+      "length": 879,
+      "sha256": "b3e6d063e3980a67660f1fe8add2b43b84c6a76d507599c1db17c4a34ecd87be"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_7/ledger.jsonl",
+      "length": 65237,
+      "sha256": "09733e289ddb02c8c319313c718d1d98e833b3aa8c56692c04fc32870ff8ce04"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_8/summary.json",
+      "length": 955,
+      "sha256": "cbbf57bc0a20eb7f8656b72e6cde4e62f75d720e2c5c50b496507a8eb3265c5c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_8/ledger.jsonl",
+      "length": 66270,
+      "sha256": "91a74715b6721cb3734424507ffa7a4b707b812c213c6228c698004f827149a7"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_9/summary.json",
+      "length": 907,
+      "sha256": "2fad0b27ca7b0e51aed815265d387ba3a8115e2bdd61763a67433ace1950979c"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted10_9/ledger.jsonl",
+      "length": 65324,
+      "sha256": "f166c3a151e4194e8e9aff4abf9d9fdf5757c59e1ac4cda5a509c444fb0ccfaa"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_0/summary.json",
+      "length": 1047,
+      "sha256": "2c3444e81467f83663a62da498f7648e567ed6624f7ea02b3526d64ea5d573b9"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_0/ledger.jsonl",
+      "length": 65798,
+      "sha256": "9c917e77659803bea861b83e1911a0bb5964392158d47210c4a9ad0cb71aa922"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_1/summary.json",
+      "length": 1090,
+      "sha256": "8494364043a1050346789319a2caf2bd853763f87bcff5c6dee39ef05e7323b3"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_1/ledger.jsonl",
+      "length": 66662,
+      "sha256": "2b82cb2133f18f21e219a08c784a0bcf8f80b30109960db9673f951436d93516"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_2/summary.json",
+      "length": 1087,
+      "sha256": "dad3527573548a92eaac0d22e47485103947b84b414d896a8b21dc0051ab9df2"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_2/ledger.jsonl",
+      "length": 66675,
+      "sha256": "3ec1a5f286829dafe08ce7ebca38970e5a6e10452a8d2dc85f5f2cc1b2a7374f"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_3/summary.json",
+      "length": 1107,
+      "sha256": "2c051cdb9e9b5ec3b02348f38f018e8fa522bd3f67d8806f2cfc668e56ce8740"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_3/ledger.jsonl",
+      "length": 66737,
+      "sha256": "fd3720533867bc6168830b0e79c998a572c34f2dec95e9d7bbe4eb992b78a081"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_4/summary.json",
+      "length": 1104,
+      "sha256": "d70052fd079882f33e485173dd0f6fd4d58a2383709c1014a3f8e6deae392b09"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_4/ledger.jsonl",
+      "length": 66631,
+      "sha256": "a1dbc65bf3654d2bb6343a0205ac6fd09f6d56f731ba2de47fc8169b4bafbe57"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_5/summary.json",
+      "length": 1085,
+      "sha256": "1804965ae7cc4d5e805cc3ea9a9b0fb615f2ebe5b6fb7cfa7a9d1be994175b66"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_5/ledger.jsonl",
+      "length": 66757,
+      "sha256": "a7c12f038fc6817dad8006c1fa945703d8a0acb2d4e62adf3a1735f5b3885a36"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_6/summary.json",
+      "length": 1104,
+      "sha256": "570169516494b9153a43aa6e3d91f3d56b854351c2fad77139dc0378a0e775e0"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_6/ledger.jsonl",
+      "length": 66662,
+      "sha256": "b5ab8d7d3cd439e135869b59fd548d75d96991334a06b0c9d9831ee6574f4050"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_7/summary.json",
+      "length": 1108,
+      "sha256": "d94647ea333eeff3318e8d4c4dc26bc51fd5d4becee7891ad014d8449235d1a5"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_7/ledger.jsonl",
+      "length": 66751,
+      "sha256": "d435fb7471680ddd31ff8874d85bcad66978c1d362a6ea715dd83ccd6a25d8b6"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_8/summary.json",
+      "length": 1002,
+      "sha256": "03b9ed82fde6350de0be12c0bc749d2c3d444e1e786f0628fda016983182df0e"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_8/ledger.jsonl",
+      "length": 65695,
+      "sha256": "14456f6de6b74b375a9e167f472d14b8b2402ff17b1c1b504c30e467f414eaeb"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_9/summary.json",
+      "length": 1087,
+      "sha256": "9c2ab85156d9710379e7a3943f075c294732418c73974eeee1ed01558e9eac77"
+    },
+    {
+      "path": "/workspace/public/paper3/limitup_pilot/known_truth_002/loop_R2_planted20_9/ledger.jsonl",
+      "length": 66707,
+      "sha256": "0545e33cc017e5ec014b8c051cdd23d457249abdf32e09ffb7f0f324c6e0c67a"
+    }
+  ]
+}

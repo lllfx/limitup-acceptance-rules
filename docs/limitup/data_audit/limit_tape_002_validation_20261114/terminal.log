@@ -1,0 +1,16 @@
+{
+ "stock_days": 6059,
+ "failed_checks": 48,
+ "fill_rate_by_latency": {
+  "10": 0.8841272760713629,
+  "50": 0.8350193121206547,
+  "200": 0.8258230641898106,
+  "1000": 0.7894059223836675
+ },
+ "fill_kind": {
+  "marketable": 13509,
+  "behind_filled": 4620,
+  "": 3607,
+  "emptied_without_ask": 12
+ }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "device": "cpu",
+    "quantized": false,
+    "trees": 30,
+    "accuracy": 0.91,
+    "prediction_min": 0.11816383427878165,
+    "prediction_max": 0.8845804254200272,
+    "seconds": 0.030650753993541002
+  },
+  {
+    "device": "cpu",
+    "quantized": true,
+    "trees": 30,
+    "accuracy": 0.9116666666666666,
+    "prediction_min": 0.12311608748174055,
+    "prediction_max": 0.8863183578404269,
+    "seconds": 0.026680538896471262
+  },
+  {
+    "device": "cuda",
+    "quantized": false,
+    "trees": 30,
+    "accuracy": 0.915,
+    "prediction_min": 0.11841094168025665,
+    "prediction_max": 0.8846554669851258,
+    "seconds": 2.8856736067682505
+  },
+  {
+    "device": "cuda",
+    "quantized": true,
+    "trees": 1,
+    "accuracy": 0.48,
+    "prediction_min": 0.518125,
+    "prediction_max": 0.518125,
+    "seconds": 0.024323509074747562
+  }
+]

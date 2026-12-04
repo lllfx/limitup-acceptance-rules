@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7sMw19BjLPRxYocq5Kk",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_timing\", \"rationale\": \"Time of first and last seal plus the number of board openings measure seal strength, and this set was consistently positive in earlier rounds.\", \"features\": [{\"name\": \"first_secs\", \"expr\": \"first_secs\"}, {\"name\": \"last_secs\", \"expr\": \"last_secs\"}, {\"name\": \"open_times\", \"expr\": \"open_times\"}]},\n{\"name\": \"seal_duration\", \"rationale\": \"How long the stock stayed sealed, how late it resealed, and how often it broke capture fragility.\", \"features\": [{\"name\": \"late_seal\", \"expr\": \"54000 - last_secs\"}, {\"name\": \"seal_span\", \"expr\": \"last_secs - first_secs\"}, {\"name\": \"open_span\", \"expr\": \"open_times * (last_secs - first_secs)\"}]},\n{\"name\": \"size_turnover\", \"rationale\": \"Free-float size and relative turnover affect how easily speculators keep the stock pinned at the limit.\", \"features\": [{\"name\": \"z_turn\", \"expr\": \"zscore(turnover_ratio)\"}, {\"name\": \"log_fmv\", \"expr\": \"log(float_mv)\"}, {\"name\": \"rank_fmv\", \"expr\": \"rank(float_mv)\"}]},\n{\"name\": \"seal_cross_rank\", \"rationale\": \"Same-day rankings of seal strength and seal timing show leadership among the day's limit-up stocks.\", \"features\": [{\"name\": \"rank_fd_fmv\", \"expr\": \"rank(fd_amount / float_mv)\"}, {\"name\": \"rank_fd\", \"expr\": \"rank(fd_amount)\"}, {\"name\": \"rank_first\", \"expr\": \"rank(first_secs)\"}]},\n{\"name\": \"height_vs_market\", \"rationale\": \"A stock's consecutive-board height relative to the day's mean height and to market breadth signals whether it is a sentiment leader.\", \"features\": [{\"name\": \"lt_rel_mean\", \"expr\": \"limit_times - dmean(limit_times)\"}, {\"name\": \"lt_x_break\", \"expr\": \"limit_times * mkt_break\"}, {\"name\": \"lt_x_breakprev\", \"expr\": \"limit_times * mkt_break_prev\"}]},\n{\"name\": \"seal_per_turnover_time\", \"rationale\": \"A seal that is large relative to turnover and placed early implies dominant buyers.\", \"features\": [{\"name\": \"fd_turn_early\", \"expr\": \"(fd_amount / (amount * 1000)) / (1 + (first_secs - 34200) / 3600)\"}, {\"name\": \"fd_per_open\", \"expr\": \"(fd_amount / float_mv) / (1 + open_times)\"}, {\"name\": \"turn_x_open\", \"expr\": \"turnover_ratio * (1 + open_times)\"}]},\n{\"name\": \"first_board_breakout\", \"rationale\": \"For first boards, a breakout above the 60-day high and volume expansion matter differently than for consecutive boards.\", \"features\": [{\"name\": \"brk60\", \"expr\": \"close / (a_MAX60 * close + 1e-9)\"}, {\"name\": \"vol_exp\", \"expr\": \"where(limit_times <= 1, a_VMA5 / (a_VMA20 + 1e-9), -1)\"}, {\"name\": \"roc_first\", \"expr\": \"where(limit_times <= 1, a_ROC20, -1)\"}]},\n{\"name\": \"turnover_rank_vs_height\", \"rationale\": \"Turnover ratio relative to height peers shows whether high-height stocks are churning or locked tight.\", \"features\": [{\"name\": \"turn_per_lt\", \"expr\": \"turnover_ratio / limit_times\"}, {\"name\": \"rank_turn\", \"expr\": \"rank(turnover_ratio)\"}, {\"name\": \"fd_vs_max\", \"expr\": \"(fd_amount / float_mv) / dmax(fd_amount / float_mv)\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 3693,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1292,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

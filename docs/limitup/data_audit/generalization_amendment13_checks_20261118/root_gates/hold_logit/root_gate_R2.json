@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "task": "hold",
+ "model": "logit",
+ "root": "R2",
+ "table_id": "8ae218904117",
+ "table_path": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+ "table_size": 178962661,
+ "table_mtime_ns": 1794757939878477316,
+ "implementation": [
+  "hold",
+  "logit"
+ ],
+ "root_model_ids": [
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5",
+  "81826968f3c8e5e5dbd5"
+ ],
+ "smoke": false,
+ "at_utc": "2026-11-18T05:01:47.555808+00:00",
+ "thresholds": {
+  "spread": 0.01,
+  "level": 0.6931471805599453,
+  "tail": 0.001,
+  "repeat": 1e-09
+ },
+ "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+ "root_cache_sha256": {
+  "81826968f3c8e5e5dbd5_2024.npy": "0d2c52c69bb604f779727997934c990749d8c8b124a68a8ead5dfa78ff4af0e0",
+  "81826968f3c8e5e5dbd5_2025.npy": "d1b36d3f66a842196e01c6b943ae0544d2419e2f608a533747d1be382d1bcd56"
+ },
+ "mean_loss_by_year_and_seed_set": {
+  "2024": [
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724,
+   0.5335357748907724
+  ],
+  "2025": [
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495,
+   0.48508062947967495
+  ]
+ },
+ "max_deviation_from_median": {
+  "2024": 0.0,
+  "2025": 0.0
+ },
+ "max_share_of_losses_above_5": 0.0,
+ "max_abs_difference_on_refit": 0.0,
+ "checks": {
+  "spread": true,
+  "level": true,
+  "tail": true,
+  "repeat": true
+ },
+ "pass": true
+}

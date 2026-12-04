@@ -1,0 +1,78 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 6,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 44,
+ "rejected": {
+  "feature is constant on the training events": 2,
+  "feature is missing on more than 95% of the training events": 1,
+  "feature is identical to an existing base column": 1
+ },
+ "head": [
+  "log(float_mv)",
+  "log(1 + turnover_ratio)",
+  "rank(float_mv)",
+  "slog(fd_amount / float_mv * 10000)",
+  "slog(fd_amount / (amount * 1000))",
+  "log(maximum(limit_times, 1))",
+  "limit_times <= 1",
+  "rank(limit_times)",
+  "rank(turnover_ratio)",
+  "log(1 + turnover_ratio) - dmean(log(1 + turnover_ratio))",
+  "slog(a_VMA5)",
+  "low >= up_limit * 0.999",
+  "(low >= up_limit * 0.999) * log(1 + turnover_ratio)",
+  "(low >= up_limit * 0.999) * log(maximum(limit_times, 1))",
+  "slog(fd_amount / float_mv * 10000) * log(maximum(limit_times, 1))",
+  "slog(fd_amount / float_mv * 10000) * rank(first_secs)"
+ ],
+ "spend_usd": 0.269076,
+ "seconds": 436.5947301387787,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "log(float_mv)",
+    "log(1 + turnover_ratio)",
+    "rank(float_mv)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(maximum(limit_times, 1))",
+    "limit_times <= 1",
+    "rank(limit_times)",
+    "rank(turnover_ratio)",
+    "log(1 + turnover_ratio) - dmean(log(1 + turnover_ratio))",
+    "slog(a_VMA5)",
+    "low >= up_limit * 0.999",
+    "(low >= up_limit * 0.999) * log(1 + turnover_ratio)",
+    "(low >= up_limit * 0.999) * log(maximum(limit_times, 1))",
+    "slog(fd_amount / float_mv * 10000) * log(maximum(limit_times, 1))",
+    "slog(fd_amount / float_mv * 10000) * rank(first_secs)"
+   ],
+   "promo_gain_over_root": 0.00571068472793604
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "log(float_mv)",
+    "log(1 + turnover_ratio)",
+    "rank(float_mv)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "log(maximum(limit_times, 1))",
+    "limit_times <= 1",
+    "rank(limit_times)"
+   ],
+   "promo_gain_over_root": 0.004263723584557905
+  }
+ }
+}

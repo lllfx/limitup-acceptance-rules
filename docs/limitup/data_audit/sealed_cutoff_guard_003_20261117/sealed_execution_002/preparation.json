@@ -1,0 +1,30 @@
+{
+  "source_commit": "28301473acd41adeac256025e09cf753ce9d13cf",
+  "amendment": 1,
+  "started_at_utc": "2026-11-17T10:08:49.313187+00:00",
+  "steps": {
+    "step1_diagnose": {
+      "command": [
+        "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+        "-u",
+        "/tmp/recap_sealed_2830147/experiments/limitup_pilot/diagnose_code_conflict.py",
+        "/workspace/public/paper3/data/raw_sealed_2026_001"
+      ],
+      "started_at_utc": "2026-11-17T10:08:50.592028+00:00",
+      "pid": 2834688,
+      "returncode": 1,
+      "finished_at_utc": "2026-11-17T10:08:58.768195+00:00"
+    }
+  },
+  "formal_evaluation_started": false,
+  "raw_2026": "/workspace/public/paper3/data/raw_sealed_2026_001",
+  "sealed_table_directory": "/workspace/public/paper3/limitup_pilot/events_sealed_002",
+  "previous_failed_directory_preserved": true,
+  "no_2026_tick_data": true,
+  "ready_for_one_shot_evaluation": false,
+  "stopped_reason": "diagnostic failed",
+  "original_inputs_unchanged": true,
+  "input_files": 10254,
+  "finished_at_utc": "2026-11-17T10:08:59.968887+00:00",
+  "seconds": 10.655724701005965
+}

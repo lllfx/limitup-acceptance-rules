@@ -1,0 +1,81 @@
+{
+  "year": 2023,
+  "checked_at_utc": "2026-11-13T10:31:54.552438+00:00",
+  "checks": [
+    {
+      "api": "limit_list_d",
+      "parameters": {
+        "trade_date": "20230103",
+        "limit": 3000,
+        "offset": 0
+      },
+      "api_code": 0,
+      "status": "ok",
+      "rows": 108,
+      "local_rows": 108,
+      "fresh_only": 0,
+      "local_only": 0,
+      "counts": {
+        "U": 96,
+        "Z": 10,
+        "D": 2
+      },
+      "response_file": "tushare_requery_2023_limit_list_d_20230103.json"
+    },
+    {
+      "api": "limit_list_d",
+      "parameters": {
+        "trade_date": "20230630",
+        "limit": 3000,
+        "offset": 0
+      },
+      "api_code": 0,
+      "status": "ok",
+      "rows": 66,
+      "local_rows": 66,
+      "fresh_only": 0,
+      "local_only": 0,
+      "counts": {
+        "U": 50,
+        "Z": 15,
+        "D": 1
+      },
+      "response_file": "tushare_requery_2023_limit_list_d_20230630.json"
+    },
+    {
+      "api": "limit_list_d",
+      "parameters": {
+        "trade_date": "20231229",
+        "limit": 3000,
+        "offset": 0
+      },
+      "api_code": 0,
+      "status": "ok",
+      "rows": 72,
+      "local_rows": 72,
+      "fresh_only": 0,
+      "local_only": 0,
+      "counts": {
+        "U": 63,
+        "Z": 8,
+        "D": 1
+      },
+      "response_file": "tushare_requery_2023_limit_list_d_20231229.json"
+    },
+    {
+      "api": "daily",
+      "parameters": {
+        "ts_code": "302132.SZ",
+        "start_date": "20230101",
+        "end_date": "20231231",
+        "limit": 6000,
+        "offset": 0
+      },
+      "api_code": 0,
+      "status": "ok",
+      "rows": 232,
+      "response_file": "tushare_requery_2023_daily_302132.SZ.json"
+    }
+  ],
+  "credentials_logged": false
+}

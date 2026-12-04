@@ -1,0 +1,52 @@
+run                     ret valid   USD  deployed head moved (F naive ttest sign)
+loop_R1_llm_0            48    43  0.30  yes yes yes yes
+loop_R1_llm_1            48    45  0.27  yes yes yes yes
+loop_R1_llm_2            48    46  0.26  yes yes yes yes
+loop_R1_llm_3            48    43  0.31  yes yes yes yes
+loop_R1_llm_4            48    42  0.28  yes yes yes yes
+loop_R1_llm_5            48    44  0.29  yes yes yes yes
+loop_R1_llm_6            48    42  0.31  yes yes yes yes
+loop_R1_llm_7            48    42  0.30  yes yes yes no
+loop_R1_llm_8            48    46  0.30  yes yes yes yes
+loop_R1_llm_9            48    46  0.24  yes yes yes yes
+loop_R1_random_0         48    28  0.00  yes yes yes no
+loop_R1_random_1         48    33  0.00  no yes no yes
+loop_R1_random_2         48    32  0.00  yes yes yes no
+loop_R1_random_3         48    31  0.00  yes yes yes yes
+loop_R1_random_4         48    31  0.00  no yes no no
+loop_R1_random_5         48    32  0.00  yes yes yes yes
+loop_R1_random_6         48    37  0.00  yes yes yes no
+loop_R1_random_7         48    31  0.00  no yes no no
+loop_R1_random_8         48    30  0.00  no yes no no
+loop_R1_random_9         48    32  0.00  no yes yes yes
+loop_R2_llm_0            48    46  0.27  no yes yes no
+loop_R2_llm_1            48    47  0.28  no yes yes no
+loop_R2_llm_2            48    45  0.25  no yes yes yes
+loop_R2_llm_3            48    46  0.28  no yes yes no
+loop_R2_llm_4            48    47  0.24  no yes no yes
+loop_R2_llm_5            48    48  0.23  no yes yes no
+loop_R2_llm_6            48    44  0.27  no yes yes no
+loop_R2_llm_7            48    46  0.25  no yes yes no
+loop_R2_llm_8            48    46  0.26  no yes yes no
+loop_R2_llm_9            48    46  0.25  no yes no yes
+loop_R2_random_0         48    26  0.00  no yes yes yes
+loop_R2_random_1         48    33  0.00  no yes no no
+loop_R2_random_2         48    31  0.00  no yes yes no
+loop_R2_random_3         48    29  0.00  no yes no no
+loop_R2_random_4         48    31  0.00  no yes yes no
+loop_R2_random_5         48    30  0.00  no no no yes
+loop_R2_random_6         48    36  0.00  no yes no no
+loop_R2_random_7         48    30  0.00  no yes no no
+loop_R2_random_8         48    29  0.00  no yes no no
+loop_R2_random_9         48    32  0.00  no yes no no
+R1 llm   : 10 runs, rule F deployed head moved in 10, rule F accepted 64 of 439 valid proposals, spend 2.8665 USD
+R1 random: 10 runs, rule F deployed head moved in 5, rule F accepted 3 of 317 valid proposals, spend 0.0000 USD
+R2 llm   : 10 runs, rule F deployed head moved in 0, rule F accepted 0 of 461 valid proposals, spend 2.5828 USD
+R2 random: 10 runs, rule F deployed head moved in 0, rule F accepted 0 of 307 valid proposals, spend 0.0000 USD
+note: hold forecast sample: 2023: train 58850, test 12138, 2024: train 70988, test 24163, 2025: train 95151, test 21101
+note: R1: sigma0 recomputed 0.000104944
+note: R2: sigma0 recomputed 0.000310286
+note: level 2: 1524 evaluated proposals recomputed from cached losses, 0 without cache files
+note: level 3: 6 models refitted from scratch; largest per-event loss difference 0; registered hgb tolerance 1e-09
+
+40 ledgers replayed, 0 failed checks

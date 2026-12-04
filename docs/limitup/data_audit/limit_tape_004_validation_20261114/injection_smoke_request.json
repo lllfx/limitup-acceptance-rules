@@ -1,0 +1,17 @@
+{
+  "trade_date": "20230714",
+  "ts_code": "002355.SZ",
+  "first_seal_seq": "11562121",
+  "first_seal_time": "100945610",
+  "code6": "002355",
+  "latency_ms": "50",
+  "qty_shares": "100",
+  "arrival_time": "100945660",
+  "front_qty": "59894797",
+  "filled": "0",
+  "fill_kind": "",
+  "up_limit": "5.91",
+  "down_limit": "4.83",
+  "pre_close": "5.37",
+  "prev_vol_shares": "69093586.0"
+}

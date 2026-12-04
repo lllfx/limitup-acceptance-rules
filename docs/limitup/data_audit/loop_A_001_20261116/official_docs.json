@@ -1,0 +1,67 @@
+{
+  "official_pricing": {
+    "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "started_at_utc": "2026-11-15T16:20:52.015457+00:00",
+    "status": 200,
+    "final_url": "https://claude.com/app-unavailable-in-region",
+    "bytes": 301107,
+    "sha256": "bb41f989e6f2403edee5c2965aea09ca6f979fdf146b3070223e1439225a9bef",
+    "snippets": {
+      "claude-opus-5-5": [],
+      "Opus 5.5": [],
+      "Opus 4.": [],
+      "Claude Opus": [],
+      "per million": [],
+      "MTok": []
+    }
+  },
+  "official_models": {
+    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+    "started_at_utc": "2026-11-15T16:20:52.018230+00:00",
+    "status": 200,
+    "final_url": "https://claude.com/app-unavailable-in-region",
+    "bytes": 301107,
+    "sha256": "6b8598e0b28573aa7e58b4ecc84901311bb8671a568d72ef1ae6d071210653d2",
+    "snippets": {
+      "claude-opus-5-5": [],
+      "Opus 5.5": [],
+      "Opus 4.": [],
+      "Claude Opus": [],
+      "per million": [],
+      "MTok": []
+    }
+  },
+  "official_pricing_public": {
+    "url": "https://www.anthropic.com/pricing",
+    "started_at_utc": "2026-11-15T16:20:52.018813+00:00",
+    "status": 200,
+    "final_url": "https://claude.com/pricing",
+    "bytes": 1344079,
+    "sha256": "c4fa54c6f5126799b46a26bcd0e4614c00a5f2976f576c1e33337bf9e6f199a7",
+    "snippets": {
+      "claude-opus-5-5": [],
+      "Opus 5.5": [
+        "% with batch processing. Learn more Batch processing Fable 5.2 Next generation intelligence for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0.10 / MTo",
+        " tokens $2.50 / MTok For workloads that need to run in the US, US-only inference is available at 1.1x pricing for input and output tokens. Learn more . Get up to 2.5x faster speeds with fast mode for Opus 5.5 and Fable 5.2 at 2x standard pricing. Learn more . Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching . Explore detailed pricing (opens in new tab) Pricing for Claude Platform features Get more out of Claude with advanced features and capabilities. Learn more (opens in new tab) Managed Agents Build and deploy agents at scale with a suite of composable APIs. Standard token rates apply. Cost $0.08 per session-hour for active runtime Web search Give Claude access to "
+      ],
+      "Opus 4.": [
+        "ut $10 / MTok Opus 5 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Fable 5 Prompt caching Read $1 / MTok Write $12.50 / MTok Input $10 / MTok Output $50 / MTok Opus 4.8 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.6 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.7 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Opus 4.6 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.5 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.5 Prompt caching Read",
+        " / MTok Opus 4.8 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.6 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.7 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Opus 4.6 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.5 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.5 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching . FAQ Plans and usage Billing and payments ",
+        " / MTok Sonnet 4.6 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.7 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Opus 4.6 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.5 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.5 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching . FAQ Plans and usage Billing and payments Managing your plan Plans and usage What do I get with Claude Pro? The Pro plan gives you everyt",
+        " / MTok Opus 4.6 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Sonnet 4.5 Prompt caching Read $0.30 / MTok Write $3.75 / MTok Input $3 / MTok Output $15 / MTok Opus 4.5 Prompt caching Read $0.50 / MTok Write $6.25 / MTok Input $5 / MTok Output $25 / MTok Prompt caching pricing reflects 5-minute TTL. Learn about extended prompt caching . FAQ Plans and usage Billing and payments Managing your plan Plans and usage What do I get with Claude Pro? The Pro plan gives you everything in a Free plan with more usage and more of Claude&#x27;s capabilities. That includes Claude Code, along with projects to organize your chats and documents, access to more Claude models, a"
+      ],
+      "Claude Opus": [],
+      "per million": [],
+      "MTok": [
+        " Contact sales Start building (opens in new tab) Save 50% with batch processing. Learn more Batch processing Fable 5.2 Next generation intelligence for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok",
+        "art building (opens in new tab) Save 50% with batch processing. Learn more Batch processing Fable 5.2 Next generation intelligence for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / M",
+        "ens in new tab) Save 50% with batch processing. Learn more Batch processing Fable 5.2 Next generation intelligence for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompt",
+        "ve 50% with batch processing. Learn more Batch processing Fable 5.2 Next generation intelligence for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0",
+        "ce for long-running agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0.10 / MTok Prompts &gt; 100K tokens $0.50 / MTok Output Prompts ≤ 100K tokens $0.50 / MTok Pro",
+        "ing agents Prompt caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0.10 / MTok Prompts &gt; 100K tokens $0.50 / MTok Output Prompts ≤ 100K tokens $0.50 / MTok Prompts &gt; 100K t",
+        "t caching Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0.10 / MTok Prompts &gt; 100K tokens $0.50 / MTok Output Prompts ≤ 100K tokens $0.50 / MTok Prompts &gt; 100K tokens $2.50 / MT",
+        "20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok Opus 5.5 Daily driver for agentic coding and enterprise work Prompt caching Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok Sonnet 5.5 High-performance model for coding and agents Prompt caching Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok Haiku 5.5 Fastest, most cost-efficient model Prompt caching Prompts ≤ 100K tokens Read $0.01 / MTok Write $0.125 / MTok Prompts &gt; 100K tokens Read $0.05 / MTok Write $0.625 / MTok Input Prompts ≤ 100K tokens $0.10 / MTok Prompts &gt; 100K tokens $0.50 / MTok Output Prompts ≤ 100K tokens $0.50 / MTok Prompts &gt; 100K tokens $2.50 / MTok For workloads t"
+      ]
+    }
+  }
+}

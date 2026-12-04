@@ -1,0 +1,10 @@
+{
+  "1": {
+    "max_same_device_loss_diff": 0.004437286425432313,
+    "mean_loss_diff": 1.3153390371789187e-05
+  },
+  "2": {
+    "max_same_device_loss_diff": 0.004437285856823514,
+    "mean_loss_diff": 1.315336199594534e-05
+  }
+}

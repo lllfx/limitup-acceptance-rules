@@ -1,0 +1,33 @@
+{
+  "model": "claude-opus-5-5",
+  "id": "msg_011Ch7qtgLibe5PVo3o3TqNW",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"proposals\": [\n{\"name\": \"seal_strength\", \"rationale\": \"Seal amount relative to float market value and day turnover measures unfilled demand at the limit, a classic predictor of continuation.\", \"features\": [\n{\"name\": \"fd_over_fmv\", \"expr\": \"fd_amount / float_mv\"},\n{\"name\": \"fd_over_amount\", \"expr\": \"fd_amount / (amount * 1000)\"}]},\n{\"name\": \"seal_timing\", \"rationale\": \"Early first seals and few reopenings indicate strong conviction, while late last seals indicate weakness.\", \"features\": [\n{\"name\": \"first_secs\", \"expr\": \"first_secs\"},\n{\"name\": \"last_minus_first\", \"expr\": \"last_secs - first_secs\"},\n{\"name\": \"open_times\", \"expr\": \"open_times\"}]},\n{\"name\": \"board_height\", \"rationale\": \"The consecutive limit-up count and its rank within the day capture where the stock sits in the speculative ladder.\", \"features\": [\n{\"name\": \"limit_times\", \"expr\": \"limit_times\"},\n{\"name\": \"limit_times_rank\", \"expr\": \"rank(limit_times)\"}]},\n{\"name\": \"market_sentiment\", \"rationale\": \"Market-wide limit-up breadth and the broken-board rate, plus their change from the prior day, set the regime for next-day continuation.\", \"features\": [\n{\"name\": \"mkt_break\", \"expr\": \"mkt_break\"},\n{\"name\": \"mkt_u_chg\", \"expr\": \"mkt_u / (mkt_u_prev + 1)\"},\n{\"name\": \"mkt_break_chg\", \"expr\": \"mkt_break - mkt_break_prev\"}]},\n{\"name\": \"one_word_board\", \"rationale\": \"Stocks that open at the limit with no range (one-word boards) behave very differently from stocks that rallied to the limit intraday.\", \"features\": [\n{\"name\": \"open_at_limit\", \"expr\": \"open >= up_limit * 0.999\"},\n{\"name\": \"low_gap\", \"expr\": \"(close - low) / pre_close\"}]},\n{\"name\": \"size_turnover\", \"rationale\": \"Small free-float size and turnover relative to peers on the same day affect how easily the next limit-up can be achieved.\", \"features\": [\n{\"name\": \"log_fmv_z\", \"expr\": \"zscore(log(float_mv))\"},\n{\"name\": \"turnover_rank\", \"expr\": \"rank(turnover_ratio)\"},\n{\"name\": \"float_share\", \"expr\": \"float_mv / total_mv\"}]},\n{\"name\": \"seal_rank_cross\", \"rationale\": \"Seal strength ranked within the day captures relative capital preference among the limit-up stocks.\", \"features\": [\n{\"name\": \"fd_rank\", \"expr\": \"rank(fd_amount / float_mv)\"},\n{\"name\": \"first_secs_rank\", \"expr\": \"rank(first_secs)\"}]},\n{\"name\": \"limit_pct_and_volume\", \"rationale\": \"Limit width (10% vs 20% boards) and volume relative to its 5-day average distinguish board types and volume shocks.\", \"features\": [\n{\"name\": \"pct_chg\", \"expr\": \"pct_chg\"},\n{\"name\": \"limit_amt_share\", \"expr\": \"limit_amount / (amount * 1000)\"},\n{\"name\": \"vol_ratio5\", \"expr\": \"turnover_ratio * a_VMA5\"}]}\n]}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 2312,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1109,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

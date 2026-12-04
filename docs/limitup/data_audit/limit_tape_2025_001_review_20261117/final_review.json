@@ -1,0 +1,18 @@
+{
+  "accepted_r4_delivery": true,
+  "independent_validation_byte_identical": true,
+  "eligible_failures": 0,
+  "requested": 9889,
+  "produced": 9843,
+  "source_unusable": 46,
+  "excluded": 644,
+  "eligible": 9199,
+  "source_footer_audit_pass": true,
+  "metadata_complete": true,
+  "source_truncated_stock_days_already_isolated": 68,
+  "cpp_executed": false,
+  "models_fitted": false,
+  "market_data_2026_read": false,
+  "original_files_modified": false,
+  "fresh_output_after_preflight_path_error": true
+}

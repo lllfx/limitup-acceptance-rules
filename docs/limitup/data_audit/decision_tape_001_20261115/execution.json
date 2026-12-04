@@ -1,0 +1,51 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_decision_tape_cc5644c/experiments/limitup_tick/decision_tape.py",
+    "--raw",
+    "/workspace/public/paper3/data/raw",
+    "--fills",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004_r4_001/fills.csv",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/decision_tape_001",
+    "--test-years",
+    "2023"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 319.7250245560426,
+  "started_at_utc": "2026-11-15T09:54:56.276723+00:00",
+  "finished_at_utc": "2026-11-15T10:00:16.001748+00:00",
+  "commit": "cc5644c66f518181b2558bb00ba49bbb8fc2b6e9",
+  "fills_path": "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004_r4_001/fills.csv",
+  "fills_sha256": "cb77ba97ecc54f86e5d17a5db2cd6b55535fd4670c5b0aa9783f2ffcc2ff5734",
+  "fills_unchanged": true,
+  "source_sha256": {
+    "experiments/limitup_tick/decision_tape.py": "d10dafea14bb9ffe64fe9d0d539126862304ec6880de17a48e2d37b6cfcb3136",
+    "experiments/limitup_pilot/decision_pilot.py": "c93416df70d2076cd5aef80fbf84e2e96ef6b91b4adb8ac9a9b58d585dbc4161",
+    "experiments/limitup_pilot/limitup_pilot.py": "8072ea9b787c900db3a031325c1c3f6b54d509fe7b4aaeda2ee14308a295063a",
+    "experiments/limitup_pilot/alpha158.py": "7f451fca3a6ab785c964ff04d1cf264415f2ee487cc9c746488d36b723cca724",
+    "docs/limitup/STAGE2B_TAPE_PLAN_20261115.md": "fdebd6461b0013ac1962761459cefbe4a784167770e4d56c6cb61c500a522b1e"
+  },
+  "sources_unchanged": true,
+  "raw_path": "/workspace/public/paper3/data/raw",
+  "raw_files": 4437,
+  "raw_selected_files_stat_unchanged": true,
+  "environment": {
+    "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+    "executable": "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.31",
+    "packages": {
+      "numpy": "1.23.5",
+      "pandas": "1.5.3",
+      "scikit-learn": "1.4.1.post1"
+    },
+    "thread_env": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null
+    },
+    "affinity_cpus": 128
+  },
+  "first_real_run": true,
+  "extra_model_seed_cost_or_threshold_options": false
+}

@@ -1,0 +1,450 @@
+{
+  "started_utc": "2026-11-17T15:13:50.281189+00:00",
+  "status": "completed_with_postprocess_failure",
+  "scheduler_pid": 2852266,
+  "scheduling_change": "scheduling_change.json",
+  "jobs": {
+    "loop_R1_planted00_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted10_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted20_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted00_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted10_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted20_0": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted00_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted10_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted20_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted00_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted10_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted20_1": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted00_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted10_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R1_planted20_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted00_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted10_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "loop_R2_planted20_2": {
+      "status": "completed",
+      "preserved": true
+    },
+    "calib_R1": {
+      "pid": 2847904,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:45:59.892399+00:00"
+    },
+    "calib_R2": {
+      "pid": 2847905,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:07:36.319237+00:00"
+    },
+    "loop_R1_planted00_3": {
+      "pid": 2851386,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:26:45.317900+00:00"
+    },
+    "loop_R1_planted10_3": {
+      "pid": 2851452,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:27:20.392364+00:00"
+    },
+    "loop_R1_planted20_3": {
+      "pid": 2851552,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:27:50.524828+00:00"
+    },
+    "loop_R2_planted00_3": {
+      "pid": 2851877,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:39:02.994833+00:00"
+    },
+    "loop_R2_planted10_3": {
+      "pid": 2851959,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:39:38.153388+00:00"
+    },
+    "loop_R2_planted20_3": {
+      "pid": 2852065,
+      "status": "completed",
+      "workers": 16,
+      "preserved": true,
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:40:13.263521+00:00"
+    },
+    "loop_R1_planted00_4": {
+      "pid": 2852446,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:26:45.319787+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:54:38.194532+00:00"
+    },
+    "loop_R1_planted10_4": {
+      "pid": 2852447,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:26:45.320717+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:56:59.083851+00:00"
+    },
+    "loop_R1_planted20_4": {
+      "pid": 2852556,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:27:20.395186+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T16:57:59.514086+00:00"
+    },
+    "loop_R2_planted00_4": {
+      "pid": 2852557,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:27:20.396742+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:01:55.913865+00:00"
+    },
+    "loop_R2_planted10_4": {
+      "pid": 2852663,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:27:50.526475+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:04:21.576074+00:00"
+    },
+    "loop_R2_planted20_4": {
+      "pid": 2852664,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:27:50.527269+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:05:01.674080+00:00"
+    },
+    "loop_R1_planted00_5": {
+      "pid": 2853118,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:39:02.996463+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:08:22.758034+00:00"
+    },
+    "loop_R1_planted10_5": {
+      "pid": 2853119,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:39:02.997535+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:09:02.906026+00:00"
+    },
+    "loop_R1_planted20_5": {
+      "pid": 2853207,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:39:38.155132+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:10:53.742287+00:00"
+    },
+    "loop_R2_planted00_5": {
+      "pid": 2853208,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:39:38.156033+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:16:00.186302+00:00"
+    },
+    "loop_R2_planted10_5": {
+      "pid": 2853296,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:40:13.264790+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:16:45.368401+00:00"
+    },
+    "loop_R2_planted20_5": {
+      "pid": 2853297,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:40:13.265745+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:18:10.813984+00:00"
+    },
+    "loop_R1_planted00_6": {
+      "pid": 2853807,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:54:38.195838+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:23:47.557704+00:00"
+    },
+    "loop_R1_planted10_6": {
+      "pid": 2853923,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:56:59.085156+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:26:03.189070+00:00"
+    },
+    "loop_R1_planted20_6": {
+      "pid": 2853985,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T16:57:59.515356+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:27:48.549650+00:00"
+    },
+    "loop_R2_planted00_6": {
+      "pid": 2854142,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:01:55.914951+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:37:57.185596+00:00"
+    },
+    "loop_R2_planted10_6": {
+      "pid": 2854257,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:04:21.577465+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:38:47.277737+00:00"
+    },
+    "loop_R2_planted20_6": {
+      "pid": 2854312,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:05:01.675417+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:40:38.149186+00:00"
+    },
+    "loop_R1_planted00_7": {
+      "pid": 2854450,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:08:22.759460+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:37:41.977899+00:00"
+    },
+    "loop_R1_planted10_7": {
+      "pid": 2854504,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:09:02.907390+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:38:37.258066+00:00"
+    },
+    "loop_R1_planted20_7": {
+      "pid": 2854587,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:10:53.743992+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:40:53.185964+00:00"
+    },
+    "loop_R2_planted00_7": {
+      "pid": 2854752,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:16:00.187858+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:53:07.482731+00:00"
+    },
+    "loop_R2_planted10_7": {
+      "pid": 2854810,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:16:45.369708+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:54:17.986347+00:00"
+    },
+    "loop_R2_planted20_7": {
+      "pid": 2854882,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:18:10.818813+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:54:53.105090+00:00"
+    },
+    "loop_R1_planted00_8": {
+      "pid": 2855128,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:23:47.559094+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:53:42.764944+00:00"
+    },
+    "loop_R1_planted10_8": {
+      "pid": 2855309,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:26:03.189985+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:54:58.121741+00:00"
+    },
+    "loop_R1_planted20_8": {
+      "pid": 2855428,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:27:48.550982+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T17:56:43.585090+00:00"
+    },
+    "loop_R2_planted00_8": {
+      "pid": 2855903,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:37:41.980916+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:09:56.811369+00:00"
+    },
+    "loop_R2_planted10_8": {
+      "pid": 2855946,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:37:57.186818+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:10:46.955630+00:00"
+    },
+    "loop_R2_planted20_8": {
+      "pid": 2856000,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:38:37.259344+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:11:32.153781+00:00"
+    },
+    "loop_R1_planted00_9": {
+      "pid": 2856041,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:38:47.278998+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:05:45.996689+00:00"
+    },
+    "loop_R1_planted10_9": {
+      "pid": 2856135,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:40:38.150272+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:06:46.189376+00:00"
+    },
+    "loop_R1_planted20_9": {
+      "pid": 2856181,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:40:53.187406+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:07:56.364743+00:00"
+    },
+    "loop_R2_planted00_9": {
+      "pid": 2856360,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:45:59.894121+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:14:52.587930+00:00"
+    },
+    "loop_R2_planted10_9": {
+      "pid": 2856361,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:45:59.895378+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:15:52.705186+00:00"
+    },
+    "loop_R2_planted20_9": {
+      "pid": 2856635,
+      "status": "completed",
+      "workers": 8,
+      "started_utc": "2026-11-17T17:53:07.484057+00:00",
+      "exitcode": 0,
+      "ended_utc": "2026-11-17T18:16:57.821666+00:00"
+    }
+  },
+  "queue": {
+    "pending": [],
+    "running": 0,
+    "worker_slots": 0,
+    "updated_utc": "2026-11-17T18:16:57.821721+00:00"
+  },
+  "postprocess": {
+    "calibration_summary": {
+      "exitcode": 0
+    },
+    "planted_summary": {
+      "exitcode": 0
+    },
+    "audit_original": {
+      "exitcode": 1
+    }
+  },
+  "ended_utc": "2026-11-17T18:17:02.857060+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "README.md": "0ab65d82968ab07e155d810253a768906db71adf18ecc4b41feb2808e372fdd6",
+  "archive_format.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "archive_outputs.py": "bdd693f0cefe78ab416e310a7f80cbaa445f1cd4ab70629e32d0fd6a584d0008",
+  "audit_gate.json": "10efbc7da95605f27fbf432f3e6e24c816bd589e093455064e3e261b8b48456f",
+  "audit_hold_mlp.log": "1354b4a59e1cba5eb8ae7da289be803ddcee3c1b35df2608f27030a95176722b",
+  "audit_hold_mlp.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "delivery_checks.json": "7aa544e725c361e1be59c79ecb63396f2249bc672d8d1de9aa44347d09b0ad01",
+  "environment.json": "ea8173127702118e5ec66080dd76537657c0c3e102292b94a43931b836d73ef9",
+  "execution_driver.py": "bbfa4587c6d0ebdbadb4b930b47afc14ee9b94622760f2d3477acc2d744582a1",
+  "input_ledger_sha256_before.json": "f5e040937fd702a55d1a535d74c1d5bb980ee1aebc4394b43c1ebd28cc423d1c",
+  "input_preservation.json": "5618d4643027093a691ec6d23ab81b53817cc73814f87fdadd7b87f38ad71d53",
+  "source_hashes_after.json": "8ba9f8f774acc03ec1a55b50a31cdd2be4b1a2b0a9dabae6d918311dd0cf4d07",
+  "status.json": "18bfaff92b8b83702b69bd25024caf3905e72e76f9d5c0039b69fda56d63e171",
+  "transfer_cache_sha256.json": "0508f7357e70d5fdf336ef1ede75c303333d9dffca0d17b7f38ea52201c57f9d",
+  "transfer_hold_mlp.json": "5ddc6e5cfefda781e08d7640bda22ce7b1c8cb39b0b207793d89742117b8fc56",
+  "transfer_hold_mlp.log": "11cb0046f0173f5941c7037ec149e40683aab445ca234688f8a9bfafe04e5b96",
+  "transfer_hold_mlp.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "transfer_preflight.json": "ee2533aa50252457b4a08a959e9a2517f8b40430aec3f3ed62f85613fa30a05c"
+}

@@ -1,0 +1,46 @@
+{
+  "REPORT.md": {
+    "bytes": 33716,
+    "sha256": "043412080322c8652296711f825649065fd4e98954d5421aa2d811041dba4ea3"
+  },
+  "TERMINAL.md": {
+    "bytes": 2078,
+    "sha256": "37933bd0c129a3a49676aaba663a33e50e4d2302a579f7983d885ad73bef3ca0"
+  },
+  "audit_summary.json": {
+    "bytes": 1336,
+    "sha256": "a0f34c6c6368303b5b6367df8ea6ad6daf31b6d1baa56b2e6219890b5a90c63a"
+  },
+  "decision_tape.json": {
+    "bytes": 160198,
+    "sha256": "abed7dccc8acbc36239e2071ce53565c71648f31ed7bdafd881acd4935a43978"
+  },
+  "execution.json": {
+    "bytes": 2077,
+    "sha256": "28a5e99a912dda2d2362179e6ce678e461ec52c039660f2aeb02c003febfbc13"
+  },
+  "fills_2024_2025.csv.gz": {
+    "bytes": 863614,
+    "sha256": "31aecabc58e465e8eb57d906871481d537ecc377a388718b51674a016bc62f8c"
+  },
+  "merge_manifest.json": {
+    "bytes": 813,
+    "sha256": "6f2f9e7567af8ccc94b59631ac574c26e8486f152e2d664666c1aa8ef57ce3b9"
+  },
+  "raw_input_sha256.json.gz": {
+    "bytes": 241838,
+    "sha256": "a9609d28d6188d90b697143bf242e52f971d75d0e2263affab63b235886b0d7c"
+  },
+  "report_decision_tape_002.py": {
+    "bytes": 8761,
+    "sha256": "c9315191fb64c4342f5246fd6e360d73154fc7d39b3c763ee99093ac856058bc"
+  },
+  "run_decision_tape_002.py": {
+    "bytes": 4990,
+    "sha256": "ff4cde40ce92d98b87a09c1ef3a69ca63ada0cabc793a54e49ae5195e049ccfd"
+  },
+  "run_plan.json": {
+    "bytes": 1771,
+    "sha256": "4282ec30802085f5ccb36466096dd95c0bdbcda758adaf01e443cd602c8b7f97"
+  }
+}

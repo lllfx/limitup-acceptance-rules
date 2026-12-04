@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-11-17",
+  "kdd2027": {
+    "source": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+    "status": 403,
+    "verified": false,
+    "note": "No authoritative 2027 venue/date/deadline established. SIGKDD conferences page returned 200 but displayed 2026, not 2027. No extrapolation from 2026."
+  },
+  "kdd2026_reference_only": {
+    "source": "https://kdd2026.kdd.org/research-track-call-for-papers/",
+    "status": 200,
+    "not_a_2027_requirement": true,
+    "excerpts": [
+      "The important dates for the KDD 2026 Cycle 2 are: Abstract Deadline: Feb 1, 2026 Paper Deadline: Feb 8, 2026 Author Rebuttal Period: Apr 4-17, 2026 Notification: May 16, 2026 Camera-ready: June 1, 2026 All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone. Submission Site We will use OpenReview to manage the submissions and reviewing. Submissions will not be made public on OpenReview during the reviewing period. All listed authors must have an up-to-date OpenReview profile. Here is information on how to create an OpenReview profile. Note OpenReview’s moderation policy for newly created profiles: New profiles created without an",
+      "w]{acmart} Submissions must be a single PDF file: 8 (eight) content pages as main paper, followed by references and an optional Appendix that has no page limits. The Appendix can contain details on reproducibility, proofs, pseudo-code, etc. The first 8 pages should be self-contained , since reviewers are not required to read past that. Note that different limits will apply to camera-ready (see below). Originality and Concurrent Submissions . Submissions must present original work—this means that papers under review at or published/accepted to any peer-reviewed conference/journal with published proceedings cannot be submitted. Submissions that",
+      " Template. The recommended setting for LaTeX is: \\documentclass[sigconf,anonymous,review]{acmart} Submissions must be a single PDF file: 8 (eight) content pages as main paper, followed by references and an optional Appendix that has no page limits. The Appendix can contain details on reproducibility, proofs, pseudo-code, etc. The first 8 pages should be self-contained , since reviewers are not required to read past that. Note that different limits will apply to camera-ready (see below). Originality and Concurrent Submissions . Submissions must present original work—this means that papers under review at or published/accepted to any peer-revie"
+    ]
+  },
+  "model_cutoff": {
+    "source": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
+    "redirected_to": "https://claude.com/app-unavailable-in-region",
+    "verified_in_this_review": false,
+    "registered_value": "June 2026",
+    "note": "Kept the preregistered July+ window; no endpoint or boundary changed. Manuscript attributes cutoff to the source cited in the registration; cannot independently confirm it from the redirected page."
+  },
+  "retrieved_files_sha256": {
+    "kdd-root.html": "6592f5c2de5a8fb32e8d47733b08394f3f01fc0ed5cc08fe743ce4e855d5df92",
+    "kdd.html": "5c326428e35b4b9aa7b1ecadf31df3a5adcbbb91d27620bdb05a0c653a9ef513",
+    "kdd2026-cfp.html": "85a3f58d71cc2d70ef04ae2fff24cfe111fc0096b878eaa6c65ab872a2979f8f",
+    "kdd2026.html": "1b1dd2d4598bfa5b160d02e1c60db322af9b6425e6336e17c9917d983adde9ce",
+    "kdd2027-cfp.html": "44dce088f6f49fb3002e36b3669a56c47c9d663f3b68b40fe1e375e19a75695f",
+    "opus-docs.html": "26b18d111adadc5ae5835f4fb960263e3fc2e5d98cdbbdec1e3f7901ecbe3472",
+    "opus-specific.html": "44b53d6979fa4f074853642599462a092975669beb3e86b8ee6f09a9595914a1",
+    "opus.html": "00b2da96aed36a675c77904677bc157f5646641c8d7505e1296d807880d05857",
+    "price.html": "144507774229dde7182aeaf7d7c775a4fffb65be429d13bd9041afccd3b82f9c",
+    "qlib.html": "61967e119193817613c590a2beadfb6147467e173f1c6867e76b3ff0872d9383",
+    "sigkdd-upcoming.html": "d496099ac25ea49eef77f018aad3e614bbf2607255f687f18541014e88dbf7b9",
+    "sigkdd.html": "68ed32ed6b55ea47f9fd24c9c96765d64bea42d8348206e83259b67532d6b8b1",
+    "sklearn-bib.html": "96fc66e8f72f9f5302ebaca515c94db942c49596d313ff2d43839b129cc95f93",
+    "sklearn.html": "a5e21a9621979e1b8d77aa6f322e6ef6512b81ad50b150579c9fcdf6ff346ae8"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "source_commit": "808561d4da1fa46d760572b01738069bd110218b",
+  "source_sha256": {
+    "experiments/limitup_loop/core.py": "b8a39288831c77f68e2d5629006d484ffa593061dd19a03655aa23c9c892901d",
+    "experiments/limitup_loop/dsl.py": "305a5e9bd910f959b7b80e44883f843c2e63adcd97396b531461a8938668cae3",
+    "experiments/limitup_loop/proposer.py": "6d40036a8cc15fa51d9f29fc3b9e0381e332505148b7343a35b085137ee23eb3",
+    "experiments/limitup_loop/run_loop.py": "53b7fd4c0e13c15231c39d8e6f26fe2cfeadacdff6b34a507c693096308b7745",
+    "experiments/limitup_loop/summarize.py": "24009f82c40d6d33957f53e96d7ad504cbbaefd0256d2bdb248794383aab9ba0",
+    "experiments/limitup_loop/test_loop.py": "6b58363c538c574e252314b7fbb159fe94a44d07ccd5ee1b9914b342e916ed63",
+    "experiments/limitup_loop/run_stage.sh": "1abd17848543b25f8ee0762c3d74ad00589662fbd904a06fff9cbb4c322922a4",
+    "docs/limitup/LOOP_PLAN_20261115.md": "758a67f82e2271f42827e00d414164200b3ff451efa4555f72eec81a1432e0cb"
+  },
+  "command": [
+    "bash",
+    "/tmp/recap_stage_B_808561d/experiments/limitup_loop/run_stage.sh",
+    "R1",
+    "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+    "/workspace/public/paper3/limitup_pilot/loop_B_001",
+    "4",
+    "20"
+  ],
+  "table": "/workspace/public/paper3/limitup_pilot/events_frozen_001/events.parquet",
+  "table_sha256": "3736119bd5574aafca6f2cac3fe0c3ad7b4237700096d8d1995130497ad97bdf",
+  "model": "claude-opus-5-5",
+  "official_api": "https://api.anthropic.com/v1/messages",
+  "proxy_enabled": true,
+  "credentials_source": "Private external JSON; contents not logged",
+  "budget_cap_combined_usd": 200,
+  "stage_A_budget_file": "/workspace/public/paper3/limitup_pilot/loop_budget.json",
+  "stage_A_budget_sha256": "498ae2ca79c35c75855ee7b0372bf845a5ef0d5d0c77b63b4e85242686d29c34",
+  "stage_A_usd": 0.11047599999999999,
+  "stage_B_budget_file": "/workspace/public/paper3/limitup_pilot/loop_B_001/loop_budget.json",
+  "prices_usd_per_million": {
+    "input": 4,
+    "output": 20,
+    "source": "Frozen command 808561d and official pricing snapshot from stage A (2026-11-16 local)"
+  },
+  "configuration": {
+    "root": "R1",
+    "random_runs": 10,
+    "llm_runs": 10,
+    "rounds": 6,
+    "per_round": 8,
+    "n_jobs": 32
+  },
+  "instrumentation_sha256": "f71da52e728184c2a3f1d55cfa0eafc8505df09bce6645de7f7168655892a90d",
+  "instrumentation_scope": "External timers, API request bodies without headers, responses and combined A+B budget guard; frozen source unchanged",
+  "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+  "packages": {
+    "numpy": "1.23.5",
+    "pandas": "1.5.3",
+    "scikit-learn": "1.4.1.post1",
+    "joblib": "1.3.2",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.3.0"
+  },
+  "started_at_utc": "2026-11-17T02:41:22.252038+00:00"
+}

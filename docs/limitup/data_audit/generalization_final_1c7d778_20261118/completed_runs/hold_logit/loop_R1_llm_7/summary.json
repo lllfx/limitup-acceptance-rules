@@ -1,0 +1,72 @@
+{
+ "root": "R1",
+ "proposer": "llm",
+ "run_id": 7,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 45,
+ "rejected": {
+  "feature is constant on the training events": 2,
+  "feature is missing on more than 95% of the training events": 1
+ },
+ "head": [
+  "log(float_mv)",
+  "log(turnover_ratio + 0.01)",
+  "slog(fd_amount / float_mv * 10000)",
+  "slog(fd_amount / (amount * 1000))",
+  "up_limit / pre_close - 1",
+  "open / pre_close - 1",
+  "(up_limit - open) / pre_close",
+  "log(total_mv / float_mv)",
+  "slog(amount * 1000 / float_mv * 100)",
+  "slog(limit_times)",
+  "(limit_times >= 2) * 1",
+  "(limit_times >= 4) * 1",
+  "slog(n_sealed_before)",
+  "n_sealed_before / (mkt_u + mkt_z + 1)"
+ ],
+ "spend_usd": 0.289404,
+ "seconds": 503.34880805015564,
+ "sigma0": 0.0,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "log(float_mv)",
+    "log(turnover_ratio + 0.01)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "up_limit / pre_close - 1",
+    "open / pre_close - 1",
+    "(up_limit - open) / pre_close",
+    "log(total_mv / float_mv)",
+    "slog(amount * 1000 / float_mv * 100)",
+    "slog(limit_times)",
+    "(limit_times >= 2) * 1",
+    "(limit_times >= 4) * 1",
+    "slog(n_sealed_before)",
+    "n_sealed_before / (mkt_u + mkt_z + 1)"
+   ],
+   "promo_gain_over_root": 0.007625550157223377
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "log(float_mv)",
+    "log(turnover_ratio + 0.01)",
+    "slog(fd_amount / float_mv * 10000)",
+    "slog(fd_amount / (amount * 1000))",
+    "up_limit / pre_close - 1",
+    "open / pre_close - 1",
+    "(up_limit - open) / pre_close"
+   ],
+   "promo_gain_over_root": 0.005076614815207148
+  }
+ }
+}

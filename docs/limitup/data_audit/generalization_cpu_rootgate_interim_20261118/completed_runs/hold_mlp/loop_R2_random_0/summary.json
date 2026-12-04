@@ -1,0 +1,46 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 0,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 34,
+ "rejected": {
+  "feature is identical to an existing base column": 12,
+  "feature is missing on more than 95% of the training events": 2
+ },
+ "head": [
+  "rank(ret20)",
+  "a_MA60/a_MAX10",
+  "a_VSUMP5*a_RANK20"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 694.7486577033997,
+ "sigma0": 0.0017387363136004508,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "rank(ret20)",
+    "a_MA60/a_MAX10",
+    "a_VSUMP5*a_RANK20"
+   ],
+   "promo_gain_over_root": 0.001549145205335552
+  },
+  "ttest": {
+   "features": [
+    "rank(ret20)",
+    "a_MA60/a_MAX10",
+    "a_VSUMP5*a_RANK20"
+   ],
+   "promo_gain_over_root": 0.001549145205335552
+  },
+  "sign": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  }
+ }
+}

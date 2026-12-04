@@ -1,0 +1,11 @@
+{
+  "old": [
+    27.212405717000365,
+    32.066566907800734
+  ],
+  "pipeline": [
+    23.64257413102314,
+    18.21409041574225
+  ],
+  "purpose": "Timing only, same actual 2025 root and parameters, no cache write or score selection"
+}

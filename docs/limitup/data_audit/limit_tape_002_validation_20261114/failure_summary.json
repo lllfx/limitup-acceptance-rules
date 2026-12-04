@@ -1,0 +1,31 @@
+{
+  "failed_stock_days": 48,
+  "by_date": {
+    "20230530": 4,
+    "20230913": 2,
+    "20230914": 2,
+    "20230925": 2,
+    "20231009": 4,
+    "20231117": 21,
+    "20231221": 13
+  },
+  "by_problem": {
+    "X row inside continuous trading": 5,
+    "queue left at the close but close price is below the limit": 4,
+    "negative quantity": 27,
+    "F/C/X row refers to an order without an A row": 11,
+    "F/C/X row precedes the A row of its order": 11,
+    "limit_bid_qty differs from the sum of order remainders": 40,
+    "seq not strictly increasing": 31
+  },
+  "failed_source_qc": {
+    "bad": 48
+  },
+  "source_bad_total": 172,
+  "source_bad_that_passed_structure": 124,
+  "sequence_detail": {
+    "bad_stock_days_with_duplicate_seq": 31,
+    "bad_stock_days_with_seq_regression": 0,
+    "bad_stock_days_with_time_regression": 0
+  }
+}

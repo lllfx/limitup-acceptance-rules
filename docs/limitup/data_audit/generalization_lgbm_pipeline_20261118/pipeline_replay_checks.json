@@ -1,0 +1,16 @@
+[
+  {
+    "run": "hold_lgbm/loop_R2_random_2",
+    "old_proposals": 8,
+    "new_proposals": 8,
+    "exact": true,
+    "complete": true
+  },
+  {
+    "run": "hold_lgbm/loop_R1_random_2",
+    "old_proposals": 0,
+    "new_proposals": 0,
+    "exact": true,
+    "complete": true
+  }
+]

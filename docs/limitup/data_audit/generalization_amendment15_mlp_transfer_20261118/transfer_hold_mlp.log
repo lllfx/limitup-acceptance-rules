@@ -1,0 +1,13 @@
+sealed events 12929 on 188 days (20260202..20261113), base rate 0.179, 75 models
+R1/llm/naive/all_runs      runs 10  promo +0.00328  sealed full +0.01149 (z +7.4, lower +0.00894)  post-cutoff +0.01618 (z +7.7, lower +0.01273)  positive in 10 runs
+R2/llm/naive/all_runs      runs 10  promo +0.00805  sealed full +0.00259 (z +2.5, lower +0.00091)  post-cutoff +0.00448 (z +2.8, lower +0.00184)  positive in 10 runs
+R2/random/naive/all_runs   runs 10  promo +0.00201  sealed full +0.00058 (z +1.0, lower -0.00039)  post-cutoff +0.00059 (z +0.6, lower -0.00097)  positive in 6 runs
+R1/F/llm_minus_random              full +0.00000 (z +0.0, lower +0.00000)  post-cutoff +0.00000 (z +0.0, lower +0.00000)
+R1/naive/llm_minus_random          full +0.00928 (z +7.7, lower +0.00730)  post-cutoff +0.01119 (z +6.5, lower +0.00838)
+R1/ttest/llm_minus_random          full +0.00000 (z +0.0, lower +0.00000)  post-cutoff +0.00000 (z +0.0, lower +0.00000)
+R1/sign/llm_minus_random           full +0.00910 (z +7.0, lower +0.00695)  post-cutoff +0.01193 (z +6.3, lower +0.00881)
+R2/F/llm_minus_random              full +0.00064 (z +1.4, lower -0.00011)  post-cutoff +0.00122 (z +1.7, lower +0.00002)
+R2/naive/llm_minus_random          full +0.00201 (z +2.5, lower +0.00070)  post-cutoff +0.00389 (z +3.3, lower +0.00198)
+R2/ttest/llm_minus_random          full +0.00217 (z +2.2, lower +0.00052)  post-cutoff +0.00386 (z +2.3, lower +0.00110)
+R2/sign/llm_minus_random           full +0.00162 (z +1.9, lower +0.00023)  post-cutoff +0.00337 (z +2.9, lower +0.00147)
+R2_root_over_R1_root               full +0.00859 (z +4.1, lower +0.00517)  post-cutoff +0.01303 (z +3.9, lower +0.00759)

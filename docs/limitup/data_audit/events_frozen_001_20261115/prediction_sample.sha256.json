@@ -1,0 +1,29 @@
+{
+  "scope": "Supplementary audit only: prior prediction pilot mask hold_sample & next_ok, target cont; not a new loop protocol.",
+  "full_features": 177,
+  "alpha158_features": 158,
+  "by_year": {
+    "2023": {
+      "train_rows": 43575,
+      "test_rows": 8764,
+      "train_keys": "8483e2384cf0ec2f444211f3af8aae2509219ed1358f610e5d94a0560dd5c91c",
+      "test_keys": "c81acaf4ebf94e96d9cd31d2b79e67b12fbcd98614bebf119cecec4fab4172d6",
+      "test_cont": "dce4a6185df9c997dab3878e786d9baca7d9799b558254ff4937c5100670ddd7"
+    },
+    "2024": {
+      "train_rows": 52322,
+      "test_rows": 17503,
+      "train_keys": "77d9f5fbbe592d4556fbf0f9ac0016a1f9280f872e5479658952a355a5c752ba",
+      "test_keys": "44212fac8fa7b7e9d488a48dce35fe93826a1b1cac88bb52b17d349286bef09a",
+      "test_cont": "7c27746590827f74aeebf6f8654db48c30b54ef1696b7053d06a8fea18fb239c"
+    },
+    "2025": {
+      "train_rows": 69841,
+      "test_rows": 15272,
+      "train_keys": "8c2e4d7e0e7bd481a1a1eb15361641b850fa3bd6b32f3c85a03dfbd0b883c243",
+      "test_keys": "1d3bff7dab8fc5531ee9e55621e1795470671953ed7edb22a5b542de83070351",
+      "test_cont": "6c0f9481513959bd9a44166b8a0867f90e8b5d7eb83a739185f662e07f47838a"
+    }
+  },
+  "prior_pilot_counts_match": true
+}

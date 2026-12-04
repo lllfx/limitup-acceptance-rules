@@ -1,0 +1,54 @@
+{
+  "status": "proposal arithmetic only, no r4 model/simulation run",
+  "rule": "the 22 existing emptied_without_ask rows cannot support a known-nonfill assertion",
+  "by_latency": [
+    {
+      "latency_ms": 10,
+      "n": 4922,
+      "r3_undetermined": 7,
+      "unresolved_queue_empty_rows": 11,
+      "r4_proposed_undetermined": 18,
+      "r4_proposed_undetermined_fraction": 0.0036570499796830555,
+      "r3_lower": 0.7212515237708249,
+      "proposed_lower_unchanged": 0.7212515237708249,
+      "r3_upper": 0.7226737098740349,
+      "proposed_upper": 0.7249085737505079
+    },
+    {
+      "latency_ms": 50,
+      "n": 4922,
+      "r3_undetermined": 24,
+      "unresolved_queue_empty_rows": 6,
+      "r4_proposed_undetermined": 30,
+      "r4_proposed_undetermined_fraction": 0.006095083299471759,
+      "r3_lower": 0.7025599349857782,
+      "proposed_lower_unchanged": 0.7025599349857782,
+      "r3_upper": 0.7074360016253556,
+      "proposed_upper": 0.7086550182852499
+    },
+    {
+      "latency_ms": 200,
+      "n": 4922,
+      "r3_undetermined": 24,
+      "unresolved_queue_empty_rows": 4,
+      "r4_proposed_undetermined": 28,
+      "r4_proposed_undetermined_fraction": 0.005688744412840309,
+      "r3_lower": 0.6978870377895164,
+      "proposed_lower_unchanged": 0.6978870377895164,
+      "r3_upper": 0.7027631044290938,
+      "proposed_upper": 0.7035757822023567
+    },
+    {
+      "latency_ms": 1000,
+      "n": 4922,
+      "r3_undetermined": 25,
+      "unresolved_queue_empty_rows": 1,
+      "r4_proposed_undetermined": 26,
+      "r4_proposed_undetermined_fraction": 0.005282405526208858,
+      "r3_lower": 0.6832588378707842,
+      "proposed_lower_unchanged": 0.6832588378707842,
+      "r3_upper": 0.6883380739536774,
+      "proposed_upper": 0.6885412433969931
+    }
+  ]
+}

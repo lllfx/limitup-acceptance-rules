@@ -1,0 +1,116 @@
+{
+  "mechanical_checks": {
+    "returncode_zero": true,
+    "r4_default": true,
+    "eligible_zero_failures": true,
+    "checks_match_delivered_exactly": true,
+    "fills_match_delivered_exactly": true,
+    "fills_file_sha256_equal": true,
+    "expected_stock_day_keys": true,
+    "no_excluded_fills": true,
+    "no_duplicate_stock_date_latency": true,
+    "all_four_delays_each_event": true,
+    "fill_values_valid": true,
+    "all_uncertainty_below_1pct": true,
+    "input_tape_sha256_unchanged": true
+  },
+  "mechanical_passed": true,
+  "source_duplicate_metadata_complete": false,
+  "missing_duplicate_counters_rows": 243,
+  "missing_duplicate_counters_eligible_rows": 170,
+  "missing_counter_source_dates": {
+    "20241008": 243
+  },
+  "review_status": "r4 output reproduced; source deduplication metadata incomplete",
+  "stock_days": 11322,
+  "excluded": 903,
+  "eligible": 10419,
+  "failed_checks_raw": 643,
+  "failed_checks_eligible": 0,
+  "qualifying_stock_days": 8063,
+  "fills_rows": 32252,
+  "fill_rates": {
+    "10": {
+      "n": 8063,
+      "filled": 6017,
+      "unfilled": 2004,
+      "undetermined": 42,
+      "undetermined_rate": 0.005208979288106164,
+      "lower": 0.7462482946793997,
+      "upper": 0.751457273967506,
+      "kind": {
+        "behind_filled": 6017,
+        "": 2004,
+        "undetermined": 23,
+        "undetermined_after_queue_empty": 19
+      }
+    },
+    "50": {
+      "n": 8063,
+      "filled": 5879,
+      "unfilled": 2147,
+      "undetermined": 37,
+      "undetermined_rate": 0.004588862706188764,
+      "lower": 0.7291330770184795,
+      "upper": 0.7337219397246683,
+      "kind": {
+        "behind_filled": 5879,
+        "": 2147,
+        "undetermined": 28,
+        "undetermined_after_queue_empty": 9
+      }
+    },
+    "200": {
+      "n": 8063,
+      "filled": 5834,
+      "unfilled": 2182,
+      "undetermined": 47,
+      "undetermined_rate": 0.005829095870023565,
+      "lower": 0.7235520277812229,
+      "upper": 0.7293811236512464,
+      "kind": {
+        "behind_filled": 5834,
+        "": 2182,
+        "undetermined": 38,
+        "undetermined_after_queue_empty": 9
+      }
+    },
+    "1000": {
+      "n": 8063,
+      "filled": 5744,
+      "unfilled": 2266,
+      "undetermined": 53,
+      "undetermined_rate": 0.006573235768324445,
+      "lower": 0.7123899293067096,
+      "upper": 0.7189631650750341,
+      "kind": {
+        "behind_filled": 5744,
+        "": 2266,
+        "undetermined": 44,
+        "undetermined_after_queue_empty": 9
+      }
+    }
+  },
+  "eligible_diagnostic_by_reason": {
+    "record_U": 5630,
+    "record_Z": 2421,
+    "price_only": 12
+  },
+  "eligible_open_at_limit": 1436,
+  "eligible_no_first_seal": 1048,
+  "qc_ok_mean_snap_match_tol1s": 0.9973602734427488,
+  "qc_ok_mean_limit_queue_match_tol1s": 0.99999995872199,
+  "fill_kind_all_delays": {
+    "behind_filled": 23474,
+    "": 8599,
+    "undetermined": 133,
+    "undetermined_after_queue_empty": 46
+  },
+  "no_new_exclusions": true,
+  "no_cpp_or_models_or_raw_ticks": true,
+  "independent_raw_root_cause_or_149_equivalence_test": false,
+  "output_sha256": {
+    "checks.json": "cc52548cbe45def7f6c70c111a5bea46de9392131d0755985c02460c0381c491",
+    "fills.csv": "1ef0fcac64bec6081c23da82768accaca22e58c392f8f652cbb2e2804ec5ae6b"
+  }
+}

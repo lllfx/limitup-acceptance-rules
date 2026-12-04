@@ -1,0 +1,230 @@
+{
+  "X row inside continuous trading": {
+    "trade_date": "20230530",
+    "ts_code": "000977.SZ",
+    "tape_data_row_1based": 49,
+    "csv_line_1based": 50,
+    "row": {
+      "seq": 18398315,
+      "time": 111952140,
+      "kind": "X",
+      "order_seq": 18398314,
+      "qty": 284,
+      "aggr": "S",
+      "order_rest": 1516,
+      "limit_bid_qty": 1816,
+      "ask1_px": 0,
+      "ask1_qty": 0
+    },
+    "previous_row": {
+      "seq": 18398314,
+      "time": 111952140,
+      "kind": "A",
+      "order_seq": 18398314,
+      "qty": 1800,
+      "aggr": "",
+      "order_rest": 1800,
+      "limit_bid_qty": 2100,
+      "ask1_px": 0,
+      "ask1_qty": 0
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "crossed_bid|snap_tol1s<0.95"
+  },
+  "queue left at the close but close price is below the limit": {
+    "trade_date": "20230530",
+    "ts_code": "002395.SZ",
+    "tape_data_row_1based": 8963,
+    "csv_line_1based": 8964,
+    "row": {
+      "seq": 34994117,
+      "time": 150000000,
+      "kind": "X",
+      "order_seq": 34956196,
+      "qty": 500,
+      "aggr": "S",
+      "order_rest": 0,
+      "limit_bid_qty": 4300,
+      "ask1_px": 100600,
+      "ask1_qty": 40600
+    },
+    "previous_row": {
+      "seq": 34994116,
+      "time": 150000000,
+      "kind": "X",
+      "order_seq": 34947111,
+      "qty": 100,
+      "aggr": "S",
+      "order_rest": 0,
+      "limit_bid_qty": 4800,
+      "ask1_px": 100600,
+      "ask1_qty": 41100
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "crossed_bid|snap_tol1s<0.95",
+    "close_px": "121000",
+    "upper": "123000"
+  },
+  "negative quantity": {
+    "trade_date": "20230913",
+    "ts_code": "000592.SZ",
+    "tape_data_row_1based": 3114,
+    "csv_line_1based": 3115,
+    "row": {
+      "seq": 431674,
+      "time": 92500000,
+      "kind": "F",
+      "order_seq": 1,
+      "qty": 6000,
+      "aggr": "S",
+      "order_rest": -1,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "previous_row": {
+      "seq": 425083,
+      "time": 92459980,
+      "kind": "A",
+      "order_seq": 425083,
+      "qty": 400,
+      "aggr": "",
+      "order_rest": 400,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "unknown_ref|snap_tol1s<0.95"
+  },
+  "F/C/X row refers to an order without an A row": {
+    "trade_date": "20230913",
+    "ts_code": "000592.SZ",
+    "tape_data_row_1based": 3114,
+    "csv_line_1based": 3115,
+    "row": {
+      "seq": 431674,
+      "time": 92500000,
+      "kind": "F",
+      "order_seq": 1,
+      "qty": 6000,
+      "aggr": "S",
+      "order_rest": -1,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "previous_row": {
+      "seq": 425083,
+      "time": 92459980,
+      "kind": "A",
+      "order_seq": 425083,
+      "qty": 400,
+      "aggr": "",
+      "order_rest": 400,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "unknown_ref|snap_tol1s<0.95"
+  },
+  "F/C/X row precedes the A row of its order": {
+    "trade_date": "20230913",
+    "ts_code": "000592.SZ",
+    "tape_data_row_1based": 3114,
+    "csv_line_1based": 3115,
+    "row": {
+      "seq": 431674,
+      "time": 92500000,
+      "kind": "F",
+      "order_seq": 1,
+      "qty": 6000,
+      "aggr": "S",
+      "order_rest": -1,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "previous_row": {
+      "seq": 425083,
+      "time": 92459980,
+      "kind": "A",
+      "order_seq": 425083,
+      "qty": 400,
+      "aggr": "",
+      "order_rest": 400,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "unknown_ref|snap_tol1s<0.95"
+  },
+  "limit_bid_qty differs from the sum of order remainders": {
+    "trade_date": "20230913",
+    "ts_code": "000592.SZ",
+    "tape_data_row_1based": 3114,
+    "csv_line_1based": 3115,
+    "row": {
+      "seq": 431674,
+      "time": 92500000,
+      "kind": "F",
+      "order_seq": 1,
+      "qty": 6000,
+      "aggr": "S",
+      "order_rest": -1,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "previous_row": {
+      "seq": 425083,
+      "time": 92459980,
+      "kind": "A",
+      "order_seq": 425083,
+      "qty": 400,
+      "aggr": "",
+      "order_rest": 400,
+      "limit_bid_qty": 34975800,
+      "ask1_px": 23700,
+      "ask1_qty": 133700
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "unknown_ref|snap_tol1s<0.95",
+    "sum_latest_order_remainders": 34975799,
+    "reported_limit_bid_qty": 34975800
+  },
+  "seq not strictly increasing": {
+    "trade_date": "20231117",
+    "ts_code": "000572.SZ",
+    "tape_data_row_1based": 15974,
+    "csv_line_1based": 15975,
+    "row": {
+      "seq": 24364212,
+      "time": 133526390,
+      "kind": "F",
+      "order_seq": 16599803,
+      "qty": 4500,
+      "aggr": "S",
+      "order_rest": 1100,
+      "limit_bid_qty": 35998900,
+      "ask1_px": 0,
+      "ask1_qty": 0
+    },
+    "previous_row": {
+      "seq": 24364212,
+      "time": 133526390,
+      "kind": "F",
+      "order_seq": 16599803,
+      "qty": 4500,
+      "aggr": "S",
+      "order_rest": 5600,
+      "limit_bid_qty": 36003400,
+      "ask1_px": 0,
+      "ask1_qty": 0
+    },
+    "source_qc": "bad",
+    "source_qc_reasons": "unknown_ref|crossed_bid|snap_tol1s<0.95"
+  }
+}

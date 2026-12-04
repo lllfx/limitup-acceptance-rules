@@ -1,0 +1,9 @@
+{
+  "status": "void",
+  "scope": "all CUDA G3 runs and caches in this directory",
+  "amendment_commit": "c4678fc",
+  "reason": "Root losses themselves are numerically invalid; independent of proposal gains",
+  "at_utc": "2026-11-18T04:46:15.107675+00:00",
+  "files": "preserved; no CUDA model may count in experiment tables",
+  "llm_calls": 0
+}

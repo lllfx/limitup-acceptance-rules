@@ -1,0 +1,313 @@
+{
+  "updated_utc": "2026-11-17T18:17:23.599575+00:00",
+  "elapsed_seconds": 11013.318386,
+  "status": "completed_with_postprocess_failure",
+  "single_edits": {
+    "R1": 390,
+    "R2": 390
+  },
+  "runs_completed": 60,
+  "proposals_evaluated": 2880,
+  "runs": [
+    {
+      "run": "loop_R1_planted00_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted00_9",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted10_9",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R1_planted20_9",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted00_9",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted10_9",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_0",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_1",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_2",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_3",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_4",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_5",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_6",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_7",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_8",
+      "proposals": 48,
+      "complete": true
+    },
+    {
+      "run": "loop_R2_planted20_9",
+      "proposals": 48,
+      "complete": true
+    }
+  ]
+}

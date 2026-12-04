@@ -1,0 +1,12 @@
+{
+  "inspection": "gzip first line only; no data rows or labels inspected",
+  "empty_first_line": [
+    {
+      "kind": "limit_list_d",
+      "file": "20261117.csv.gz",
+      "bytes": 48,
+      "path": "/workspace/public/paper3/data/raw_sealed_2026_001/limit_list_d/20261117.csv.gz"
+    }
+  ],
+  "read_errors": []
+}

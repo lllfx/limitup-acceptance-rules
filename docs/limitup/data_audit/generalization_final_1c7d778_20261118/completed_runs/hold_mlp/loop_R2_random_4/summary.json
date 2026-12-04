@@ -1,0 +1,54 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 4,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 39,
+ "rejected": {
+  "feature is identical to an existing base column": 9
+ },
+ "head": [
+  "(a_RSQR60-a_VSUMP10)/a_ROC20",
+  "a_RSQR20/a_ROC5",
+  "rank(a_BETA5)",
+  "(a_SUMP20-a_MIN30)/a_IMXD60",
+  "rank(a_MAX5)-rank(a_VSTD10)",
+  "a_ROC60/a_RSQR5"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 1026.8640143871307,
+ "sigma0": 0.0017387363136004508,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "(a_RSQR60-a_VSUMP10)/a_ROC20",
+    "a_RSQR20/a_ROC5",
+    "rank(a_BETA5)",
+    "(a_SUMP20-a_MIN30)/a_IMXD60",
+    "rank(a_MAX5)-rank(a_VSTD10)",
+    "a_ROC60/a_RSQR5"
+   ],
+   "promo_gain_over_root": 0.0008886021541239902
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "(a_RSQR60-a_VSUMP10)/a_ROC20",
+    "a_RSQR20/a_ROC5",
+    "rank(a_BETA5)",
+    "(a_SUMP20-a_MIN30)/a_IMXD60",
+    "rank(a_MAX5)-rank(a_VSTD10)",
+    "a_ROC60/a_RSQR5"
+   ],
+   "promo_gain_over_root": 0.0008886021541239902
+  }
+ }
+}

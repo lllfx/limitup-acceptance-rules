@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/root/mambaforge/envs/mamba_qlib_26/bin/python",
+    "/tmp/recap_limit_tape_r3_327b163/experiments/limitup_tick/limit_tape.py",
+    "--root",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_004",
+    "--out",
+    "/workspace/public/paper3/limitup_pilot/tick_tape_validation_004",
+    "--exclude",
+    "/tmp/recap_limit_tape_r3_327b163/docs/limitup/data_audit/limit_tape_003_review_20261114/excluded_stock_days.csv"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 259.73013582103886,
+  "started_at_utc": "2026-11-14T15:00:45.333882+00:00",
+  "finished_at_utc": "2026-11-14T15:05:05.064019+00:00",
+  "commit": "327b163aa279e5e3ec8f3a8f37fc64bb42ca3999",
+  "source_sha256": {
+    "experiments/limitup_tick/limit_tape.py": "6362ca0b4cddee72d1e7e6812b92bd091439a78b02e2b9a73c87222251d3a43a",
+    "experiments/limitup_tick/test_limit_tape.py": "58452bf21d8c1e98319140bf8a619c587e4893596ed7439aea835610ebc5da77",
+    "docs/limitup/LIMIT_TAPE_FORMAT_20261114.md": "4033307a139d24f1ce45cabce37cef1c34485b05eb8ee48da5366ad90668368f"
+  },
+  "sources_unchanged": true,
+  "exclude_sha256": "286fda917159e305a42a78b6f99823a1f354e12f3fe7360d2455fd13061c1a82",
+  "input_metadata_sha256": {
+    "days_2023.csv": "3c5099ce2d47a916560f4cb20eed6ccdd72e7d8ed5caea5d662738f6affb7703",
+    "manifest_2023.json": "4403f4e6b361eb1a7b8981b9beb21254f96b50c13c06bb0bebad19c547f8dd6d"
+  }
+}

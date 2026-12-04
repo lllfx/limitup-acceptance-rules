@@ -1,0 +1,10 @@
+{
+  "method": "First 200 ascending SHA256(namespace|trade_date|ts_code); no model/fill results used for selection",
+  "namespace": "limit-tape-r3-order-injection-20261114",
+  "sampling_frame": 4922,
+  "sample_size": 200,
+  "latency_ms": 50,
+  "qty_shares": 100,
+  "same_timestamp_rule": "After all market events with time <= arrival_time",
+  "sample_csv_sha256": "c03d11a640f11ecd2a448cf5acee917343dc54480e68a465d2e6f868b30da7f1"
+}

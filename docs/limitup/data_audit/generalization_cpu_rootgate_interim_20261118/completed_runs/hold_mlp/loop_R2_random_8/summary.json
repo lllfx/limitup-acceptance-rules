@@ -1,0 +1,50 @@
+{
+ "root": "R2",
+ "proposer": "random",
+ "run_id": 8,
+ "rounds": 6,
+ "returned": 48,
+ "valid": 38,
+ "rejected": {
+  "feature is identical to an existing base column": 9,
+  "feature is constant on the training events": 1
+ },
+ "head": [
+  "rank(a_STD30)",
+  "(a_QTLU5-a_RSV30)/a_CNTP20",
+  "rank(a_IMXD10)-rank(a_KMID2)",
+  "a_CNTP30/dmean(a_CNTP30)",
+  "a_MA20*a_CNTP5",
+  "rank(a_RSV30)"
+ ],
+ "spend_usd": 0.0,
+ "seconds": 632.1991074085236,
+ "sigma0": 0.0017387363136004508,
+ "deployed": {
+  "F": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "naive": {
+   "features": [
+    "rank(a_STD30)",
+    "(a_QTLU5-a_RSV30)/a_CNTP20",
+    "rank(a_IMXD10)-rank(a_KMID2)",
+    "a_CNTP30/dmean(a_CNTP30)",
+    "a_MA20*a_CNTP5",
+    "rank(a_RSV30)"
+   ],
+   "promo_gain_over_root": 0.00014551782873050624
+  },
+  "ttest": {
+   "features": [],
+   "promo_gain_over_root": 0.0
+  },
+  "sign": {
+   "features": [
+    "rank(a_STD30)"
+   ],
+   "promo_gain_over_root": -0.001892293882655654
+  }
+ }
+}

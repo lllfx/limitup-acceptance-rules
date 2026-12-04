@@ -1,0 +1,27 @@
+{
+  "reviewed_baseline": "8db2747",
+  "concurrent_author_commits": [
+    "87c0799",
+    "c3c8526"
+  ],
+  "files": {
+    "docs/limitup/MANUSCRIPT_REVIEW_001_20261117.md": "c74d8ac1cc04e47ba094240c969bd107154ad165074dbcef0b9b33cbbae56adc",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/CHECKS.md": "d2c1286e3785cd9ee843e1e97d9599167c694d0523fe54fbd5e8f73b83d7cc33",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/build_checks.json": "81c324788a4b91068f4831ed81d23fa87a45e5062d9daece41e24537fae59bd1",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/external_checks.json": "87a37af0cc829b3a5538d3c2a283bc966c1e85d83238985a5cac4542785981db",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/latex_warnings.txt": "b3fa29d7ada650411cbc44a0d693b735930dda0e17057d8fb2fe87e02f14597c",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/latexmk.exitcode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/latexmk.stderr.txt": "3d66008c48bb89c760b194eb2610bae7a6ac3f1e61921e4fb89c9deb2b943c3f",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/latexmk.stdout.txt": "4aa6e4bb44b7fef12194df89bddccc8a68f0d6dcf7dabcb1d7f827d58a050dc7",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/ledger_checks.json": "db46d8f66f4d92ea36d2f9720734801f5e01925cf01f6857aa252b2c91c096f0",
+    "docs/limitup/data_audit/manuscript_review_001_20261117/references.json": "829f97f500ecf07fa7bc298438dedb66ef48c4174668d90032f3d37c73bb3c77",
+    "paper/figures/promotion_sealed.csv": "23095ba28c0b1c64f1b69b0e7e2453f23ab5dbf0c1e167271d2e5efdd983f70b",
+    "paper/figures/promotion_sealed.pdf": "b2576ec56e93b0eec97afe605f1154b8b669a8c3cd7d4ba55b00b922e9c2ef86",
+    "paper/figures/promotion_sealed.png": "3d03937bb148fc615ffbad66ee71cd37d3286d9974ad217692bf860e39ee7171",
+    "paper/figures/promotion_sealed.svg": "aee1a494ca418c60f41a28a6a25e41f6c14552ad273d103845e1b844aed34506",
+    "paper/main_limitup.pdf": "9dabf3dbb9b67846dcd36acd3c16b641d7c0ccc16974d529373b4959117ca923",
+    "paper/main_limitup.tex": "5f16052d5f823b4895cb6fd903e197a7a7329fffd812c16b5aff7ea7bd470a7d",
+    "paper/refs_limitup.bib": "d254b9d510691539265e677dd9c7fbfb70aa7692f3efc5f58611e2a733629d18",
+    "paper/tools/review_limitup.py": "e09b9b9d861f4f9e9f04bd1d34366ceb1c307c665f53ed2bef016fe9363e6961"
+  }
+}
